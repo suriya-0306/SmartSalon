@@ -1,0 +1,33 @@
+name: Staging performance check
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_staging_only:
+        description: Confirm the URL and test account belong to an authorized staging environment
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  read-only-k6:
+    if: inputs.confirm_staging_only
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: grafana/setup-k6-action@v1
+      - name: Run bounded read-only scenario
+        env:
+          SMARTSALON_API_BASE_URL: ${{ secrets.SMARTSALON_STAGING_API_BASE_URL }}
+          SMARTSALON_TEST_EMAIL: ${{ secrets.SMARTSALON_STAGING_TEST_EMAIL }}
+        run: k6 run --summary-export=performance-summary.json Testing/performance/smartsalon_read_only.js
+      - name: Upload performance summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k6-performance-summary
+          path: performance-summary.json
+          if-no-files-found: ignore
