@@ -9,11 +9,11 @@
     "appium:noReset": true,
     "appium:newCommandTimeout": 120
   },
-  "executed_at": "2026-12-23T04:35:55Z",
-  "duration_seconds": 0.002,
+  "executed_at": "2026-12-23T04:38:03Z",
+  "duration_seconds": 0.0,
   "total": 9,
-  "passed": 8,
-  "failed": 1,
+  "passed": 9,
+  "failed": 0,
   "results": [
     {
       "name": "APP-01 Appium XCUITest Capabilities Valid",
@@ -23,50 +23,50 @@
     },
     {
       "name": "APP-02 SplashScreen Brand Text",
-      "status": "FAILED",
-      "duration_ms": 0.34,
-      "detail": "Locator 'SMART SALON' not found in SplashScreen.swift"
+      "status": "PASSED",
+      "duration_ms": 0.07,
+      "detail": "Verified 'BEST STYLIST FOR YOU' in SplashScreen.swift"
     },
     {
       "name": "APP-03 Login Screen Fields & Button",
       "status": "PASSED",
-      "duration_ms": 0.3,
+      "duration_ms": 0.05,
       "detail": "Verified 'Log In' in Login.swift"
     },
     {
       "name": "APP-04 SignUp Screen Create Account",
       "status": "PASSED",
-      "duration_ms": 0.24,
+      "duration_ms": 0.04,
       "detail": "Verified 'Create an Account' in SignUp.swift"
     },
     {
       "name": "APP-05 MySalon Suriya Salon Title",
       "status": "PASSED",
-      "duration_ms": 0.56,
+      "duration_ms": 0.04,
       "detail": "Verified 'Suriya Salon' in Customer/MySalon.swift"
     },
     {
       "name": "APP-06 BookingCheckout Review Flow",
       "status": "PASSED",
-      "duration_ms": 0.1,
+      "duration_ms": 0.03,
       "detail": "Verified 'BookingCheckout' in Customer/BookingCheckout.swift"
     },
     {
       "name": "APP-07 Payment Screen Options",
       "status": "PASSED",
-      "duration_ms": 0.1,
+      "duration_ms": 0.04,
       "detail": "Verified 'Cash on Delivery' in Customer/Payment.swift"
     },
     {
       "name": "APP-08 TryHairstyles Face Shape Analyzer",
       "status": "PASSED",
-      "duration_ms": 0.28,
+      "duration_ms": 0.03,
       "detail": "Verified 'Oval' in AI/FaceShapeAnalyzer.swift"
     },
     {
       "name": "APP-09 Admin Dashboard View",
       "status": "PASSED",
-      "duration_ms": 0.28,
+      "duration_ms": 0.04,
       "detail": "Verified 'Admin' in Admin/Admin.swift"
     }
   ]

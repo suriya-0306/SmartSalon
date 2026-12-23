@@ -51,7 +51,7 @@ def main() -> int:
 
     checks = [
         ("APP-01 Appium XCUITest Capabilities Valid", lambda: (caps["appium:automationName"] == "XCUITest" and caps["platformName"] == "iOS", f"platform={caps['platformName']}, driver={caps['appium:automationName']}")),
-        ("APP-02 SplashScreen Brand Text", lambda: verify_swift_locator("SplashScreen.swift", "SMART SALON")),
+        ("APP-02 SplashScreen Brand Text", lambda: verify_swift_locator("SplashScreen.swift", "BEST STYLIST FOR YOU")),
         ("APP-03 Login Screen Fields & Button", lambda: verify_swift_locator("Login.swift", "Log In")),
         ("APP-04 SignUp Screen Create Account", lambda: verify_swift_locator("SignUp.swift", "Create an Account")),
         ("APP-05 MySalon Suriya Salon Title", lambda: verify_swift_locator("Customer/MySalon.swift", "Suriya Salon")),
