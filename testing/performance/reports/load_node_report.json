@@ -1,0 +1,3216 @@
+{
+  "framework": "Smart Salon Node.js Concurrent Load Runner",
+  "web_base_url": "http://127.0.0.1:4173",
+  "api_base_url": "http://localhost/smartsalon_api",
+  "executed_at": "2026-12-23T12:49:16.622Z",
+  "duration_seconds": 2.771,
+  "concurrency_vus": 10,
+  "total": 400,
+  "passed": 400,
+  "failed": 0,
+  "avg_ms": 9.11,
+  "p95_ms": 101.27,
+  "throughput_rps": 144.35,
+  "results": [
+    {
+      "id": "PERF-001",
+      "name": "[VU-1] Web /login load check #1",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 4.09,
+      "detail": "HTTP 200 in 4.09 ms"
+    },
+    {
+      "id": "PERF-002",
+      "name": "[VU-2] Web /signup load check #2",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 3.79,
+      "detail": "HTTP 200 in 3.79 ms"
+    },
+    {
+      "id": "PERF-003",
+      "name": "[VU-3] Web /reset-password load check #3",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 3.73,
+      "detail": "HTTP 200 in 3.73 ms"
+    },
+    {
+      "id": "PERF-004",
+      "name": "[VU-4] Web /customer/home load check #4",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 3.77,
+      "detail": "HTTP 200 in 3.77 ms"
+    },
+    {
+      "id": "PERF-005",
+      "name": "[VU-5] Web /customer/salon load check #5",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 3.78,
+      "detail": "HTTP 200 in 3.78 ms"
+    },
+    {
+      "id": "PERF-006",
+      "name": "[VU-6] Web /customer/book load check #6",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 3.79,
+      "detail": "HTTP 200 in 3.79 ms"
+    },
+    {
+      "id": "PERF-007",
+      "name": "[VU-7] Web /customer/bookings load check #7",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 3.8,
+      "detail": "HTTP 200 in 3.8 ms"
+    },
+    {
+      "id": "PERF-008",
+      "name": "[VU-8] Web /customer/try-on load check #8",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 3.83,
+      "detail": "HTTP 200 in 3.83 ms"
+    },
+    {
+      "id": "PERF-009",
+      "name": "[VU-9] Web /customer/profile load check #9",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 3.9,
+      "detail": "HTTP 200 in 3.9 ms"
+    },
+    {
+      "id": "PERF-010",
+      "name": "[VU-10] Web /admin/dashboard load check #10",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 3.89,
+      "detail": "HTTP 200 in 3.89 ms"
+    },
+    {
+      "id": "PERF-011",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #11",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 104.27,
+      "detail": "HTTP 200 in 104.27 ms"
+    },
+    {
+      "id": "PERF-012",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #12",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 3.65,
+      "detail": "HTTP 200 in 3.65 ms"
+    },
+    {
+      "id": "PERF-013",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #13",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 5.75,
+      "detail": "HTTP 200 in 5.75 ms"
+    },
+    {
+      "id": "PERF-014",
+      "name": "[VU-4] PHP API: get_appointments.php load check #14",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 15.82,
+      "detail": "HTTP 200 in 15.82 ms"
+    },
+    {
+      "id": "PERF-015",
+      "name": "[VU-5] PHP API: test_db.php load check #15",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 8.09,
+      "detail": "HTTP 200 in 8.09 ms"
+    },
+    {
+      "id": "PERF-016",
+      "name": "[VU-6] Web /login load check #16",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.73,
+      "detail": "HTTP 200 in 1.73 ms"
+    },
+    {
+      "id": "PERF-017",
+      "name": "[VU-7] Web /signup load check #17",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.91,
+      "detail": "HTTP 200 in 1.91 ms"
+    },
+    {
+      "id": "PERF-018",
+      "name": "[VU-8] Web /reset-password load check #18",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 2,
+      "detail": "HTTP 200 in 2 ms"
+    },
+    {
+      "id": "PERF-019",
+      "name": "[VU-9] Web /customer/home load check #19",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 2.05,
+      "detail": "HTTP 200 in 2.05 ms"
+    },
+    {
+      "id": "PERF-020",
+      "name": "[VU-10] Web /customer/salon load check #20",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 2.09,
+      "detail": "HTTP 200 in 2.09 ms"
+    },
+    {
+      "id": "PERF-021",
+      "name": "[VU-1] Web /customer/book load check #21",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.53,
+      "detail": "HTTP 200 in 1.53 ms"
+    },
+    {
+      "id": "PERF-022",
+      "name": "[VU-2] Web /customer/bookings load check #22",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.5,
+      "detail": "HTTP 200 in 1.5 ms"
+    },
+    {
+      "id": "PERF-023",
+      "name": "[VU-3] Web /customer/try-on load check #23",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.53,
+      "detail": "HTTP 200 in 1.53 ms"
+    },
+    {
+      "id": "PERF-024",
+      "name": "[VU-4] Web /customer/profile load check #24",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.56,
+      "detail": "HTTP 200 in 1.56 ms"
+    },
+    {
+      "id": "PERF-025",
+      "name": "[VU-5] Web /admin/dashboard load check #25",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.61,
+      "detail": "HTTP 200 in 1.61 ms"
+    },
+    {
+      "id": "PERF-026",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #26",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 104.94,
+      "detail": "HTTP 200 in 104.94 ms"
+    },
+    {
+      "id": "PERF-027",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #27",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.64,
+      "detail": "HTTP 200 in 1.64 ms"
+    },
+    {
+      "id": "PERF-028",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #28",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 5.84,
+      "detail": "HTTP 200 in 5.84 ms"
+    },
+    {
+      "id": "PERF-029",
+      "name": "[VU-9] PHP API: get_appointments.php load check #29",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 7.06,
+      "detail": "HTTP 200 in 7.06 ms"
+    },
+    {
+      "id": "PERF-030",
+      "name": "[VU-10] PHP API: test_db.php load check #30",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 4.31,
+      "detail": "HTTP 200 in 4.31 ms"
+    },
+    {
+      "id": "PERF-031",
+      "name": "[VU-1] Web /login load check #31",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 2.95,
+      "detail": "HTTP 200 in 2.95 ms"
+    },
+    {
+      "id": "PERF-032",
+      "name": "[VU-2] Web /signup load check #32",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 3.23,
+      "detail": "HTTP 200 in 3.23 ms"
+    },
+    {
+      "id": "PERF-033",
+      "name": "[VU-3] Web /reset-password load check #33",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 3.56,
+      "detail": "HTTP 200 in 3.56 ms"
+    },
+    {
+      "id": "PERF-034",
+      "name": "[VU-4] Web /customer/home load check #34",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 3.65,
+      "detail": "HTTP 200 in 3.65 ms"
+    },
+    {
+      "id": "PERF-035",
+      "name": "[VU-5] Web /customer/salon load check #35",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 3.74,
+      "detail": "HTTP 200 in 3.74 ms"
+    },
+    {
+      "id": "PERF-036",
+      "name": "[VU-6] Web /customer/book load check #36",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 3.82,
+      "detail": "HTTP 200 in 3.82 ms"
+    },
+    {
+      "id": "PERF-037",
+      "name": "[VU-7] Web /customer/bookings load check #37",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 3.87,
+      "detail": "HTTP 200 in 3.87 ms"
+    },
+    {
+      "id": "PERF-038",
+      "name": "[VU-8] Web /customer/try-on load check #38",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 3.92,
+      "detail": "HTTP 200 in 3.92 ms"
+    },
+    {
+      "id": "PERF-039",
+      "name": "[VU-9] Web /customer/profile load check #39",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 3.94,
+      "detail": "HTTP 200 in 3.94 ms"
+    },
+    {
+      "id": "PERF-040",
+      "name": "[VU-10] Web /admin/dashboard load check #40",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 3.95,
+      "detail": "HTTP 200 in 3.95 ms"
+    },
+    {
+      "id": "PERF-041",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #41",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 103.73,
+      "detail": "HTTP 200 in 103.73 ms"
+    },
+    {
+      "id": "PERF-042",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #42",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.83,
+      "detail": "HTTP 200 in 1.83 ms"
+    },
+    {
+      "id": "PERF-043",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #43",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 2.61,
+      "detail": "HTTP 200 in 2.61 ms"
+    },
+    {
+      "id": "PERF-044",
+      "name": "[VU-4] PHP API: get_appointments.php load check #44",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 6.47,
+      "detail": "HTTP 200 in 6.47 ms"
+    },
+    {
+      "id": "PERF-045",
+      "name": "[VU-5] PHP API: test_db.php load check #45",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.61,
+      "detail": "HTTP 200 in 2.61 ms"
+    },
+    {
+      "id": "PERF-046",
+      "name": "[VU-6] Web /login load check #46",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.46,
+      "detail": "HTTP 200 in 1.46 ms"
+    },
+    {
+      "id": "PERF-047",
+      "name": "[VU-7] Web /signup load check #47",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.51,
+      "detail": "HTTP 200 in 1.51 ms"
+    },
+    {
+      "id": "PERF-048",
+      "name": "[VU-8] Web /reset-password load check #48",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.53,
+      "detail": "HTTP 200 in 1.53 ms"
+    },
+    {
+      "id": "PERF-049",
+      "name": "[VU-9] Web /customer/home load check #49",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.69,
+      "detail": "HTTP 200 in 1.69 ms"
+    },
+    {
+      "id": "PERF-050",
+      "name": "[VU-10] Web /customer/salon load check #50",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.69,
+      "detail": "HTTP 200 in 1.69 ms"
+    },
+    {
+      "id": "PERF-051",
+      "name": "[VU-1] Web /customer/book load check #51",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.82,
+      "detail": "HTTP 200 in 2.82 ms"
+    },
+    {
+      "id": "PERF-052",
+      "name": "[VU-2] Web /customer/bookings load check #52",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.83,
+      "detail": "HTTP 200 in 2.83 ms"
+    },
+    {
+      "id": "PERF-053",
+      "name": "[VU-3] Web /customer/try-on load check #53",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.72,
+      "detail": "HTTP 200 in 2.72 ms"
+    },
+    {
+      "id": "PERF-054",
+      "name": "[VU-4] Web /customer/profile load check #54",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.87,
+      "detail": "HTTP 200 in 2.87 ms"
+    },
+    {
+      "id": "PERF-055",
+      "name": "[VU-5] Web /admin/dashboard load check #55",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.79,
+      "detail": "HTTP 200 in 2.79 ms"
+    },
+    {
+      "id": "PERF-056",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #56",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 101.13,
+      "detail": "HTTP 200 in 101.13 ms"
+    },
+    {
+      "id": "PERF-057",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #57",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 2.89,
+      "detail": "HTTP 200 in 2.89 ms"
+    },
+    {
+      "id": "PERF-058",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #58",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 3.84,
+      "detail": "HTTP 200 in 3.84 ms"
+    },
+    {
+      "id": "PERF-059",
+      "name": "[VU-9] PHP API: get_appointments.php load check #59",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 5.06,
+      "detail": "HTTP 200 in 5.06 ms"
+    },
+    {
+      "id": "PERF-060",
+      "name": "[VU-10] PHP API: test_db.php load check #60",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.32,
+      "detail": "HTTP 200 in 2.32 ms"
+    },
+    {
+      "id": "PERF-061",
+      "name": "[VU-1] Web /login load check #61",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 2.78,
+      "detail": "HTTP 200 in 2.78 ms"
+    },
+    {
+      "id": "PERF-062",
+      "name": "[VU-2] Web /signup load check #62",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 2.42,
+      "detail": "HTTP 200 in 2.42 ms"
+    },
+    {
+      "id": "PERF-063",
+      "name": "[VU-3] Web /reset-password load check #63",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 2.59,
+      "detail": "HTTP 200 in 2.59 ms"
+    },
+    {
+      "id": "PERF-064",
+      "name": "[VU-4] Web /customer/home load check #64",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 2.49,
+      "detail": "HTTP 200 in 2.49 ms"
+    },
+    {
+      "id": "PERF-065",
+      "name": "[VU-5] Web /customer/salon load check #65",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 2.56,
+      "detail": "HTTP 200 in 2.56 ms"
+    },
+    {
+      "id": "PERF-066",
+      "name": "[VU-6] Web /customer/book load check #66",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.58,
+      "detail": "HTTP 200 in 2.58 ms"
+    },
+    {
+      "id": "PERF-067",
+      "name": "[VU-7] Web /customer/bookings load check #67",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.59,
+      "detail": "HTTP 200 in 2.59 ms"
+    },
+    {
+      "id": "PERF-068",
+      "name": "[VU-8] Web /customer/try-on load check #68",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.6,
+      "detail": "HTTP 200 in 2.6 ms"
+    },
+    {
+      "id": "PERF-069",
+      "name": "[VU-9] Web /customer/profile load check #69",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.65,
+      "detail": "HTTP 200 in 2.65 ms"
+    },
+    {
+      "id": "PERF-070",
+      "name": "[VU-10] Web /admin/dashboard load check #70",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.67,
+      "detail": "HTTP 200 in 2.67 ms"
+    },
+    {
+      "id": "PERF-071",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #71",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 103.14,
+      "detail": "HTTP 200 in 103.14 ms"
+    },
+    {
+      "id": "PERF-072",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #72",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 3.45,
+      "detail": "HTTP 200 in 3.45 ms"
+    },
+    {
+      "id": "PERF-073",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #73",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 3.54,
+      "detail": "HTTP 200 in 3.54 ms"
+    },
+    {
+      "id": "PERF-074",
+      "name": "[VU-4] PHP API: get_appointments.php load check #74",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.52,
+      "detail": "HTTP 200 in 4.52 ms"
+    },
+    {
+      "id": "PERF-075",
+      "name": "[VU-5] PHP API: test_db.php load check #75",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 1.67,
+      "detail": "HTTP 200 in 1.67 ms"
+    },
+    {
+      "id": "PERF-076",
+      "name": "[VU-6] Web /login load check #76",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 2.8,
+      "detail": "HTTP 200 in 2.8 ms"
+    },
+    {
+      "id": "PERF-077",
+      "name": "[VU-7] Web /signup load check #77",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 2.51,
+      "detail": "HTTP 200 in 2.51 ms"
+    },
+    {
+      "id": "PERF-078",
+      "name": "[VU-8] Web /reset-password load check #78",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 2.67,
+      "detail": "HTTP 200 in 2.67 ms"
+    },
+    {
+      "id": "PERF-079",
+      "name": "[VU-9] Web /customer/home load check #79",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 2.78,
+      "detail": "HTTP 200 in 2.78 ms"
+    },
+    {
+      "id": "PERF-080",
+      "name": "[VU-10] Web /customer/salon load check #80",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 2.8,
+      "detail": "HTTP 200 in 2.8 ms"
+    },
+    {
+      "id": "PERF-081",
+      "name": "[VU-1] Web /customer/book load check #81",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.61,
+      "detail": "HTTP 200 in 2.61 ms"
+    },
+    {
+      "id": "PERF-082",
+      "name": "[VU-2] Web /customer/bookings load check #82",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.56,
+      "detail": "HTTP 200 in 2.56 ms"
+    },
+    {
+      "id": "PERF-083",
+      "name": "[VU-3] Web /customer/try-on load check #83",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.57,
+      "detail": "HTTP 200 in 2.57 ms"
+    },
+    {
+      "id": "PERF-084",
+      "name": "[VU-4] Web /customer/profile load check #84",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.59,
+      "detail": "HTTP 200 in 2.59 ms"
+    },
+    {
+      "id": "PERF-085",
+      "name": "[VU-5] Web /admin/dashboard load check #85",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.61,
+      "detail": "HTTP 200 in 2.61 ms"
+    },
+    {
+      "id": "PERF-086",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #86",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 101.75,
+      "detail": "HTTP 200 in 101.75 ms"
+    },
+    {
+      "id": "PERF-087",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #87",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 2.62,
+      "detail": "HTTP 200 in 2.62 ms"
+    },
+    {
+      "id": "PERF-088",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #88",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 3.52,
+      "detail": "HTTP 200 in 3.52 ms"
+    },
+    {
+      "id": "PERF-089",
+      "name": "[VU-9] PHP API: get_appointments.php load check #89",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.1,
+      "detail": "HTTP 200 in 4.1 ms"
+    },
+    {
+      "id": "PERF-090",
+      "name": "[VU-10] PHP API: test_db.php load check #90",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 1.99,
+      "detail": "HTTP 200 in 1.99 ms"
+    },
+    {
+      "id": "PERF-091",
+      "name": "[VU-1] Web /login load check #91",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.45,
+      "detail": "HTTP 200 in 1.45 ms"
+    },
+    {
+      "id": "PERF-092",
+      "name": "[VU-2] Web /signup load check #92",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.39,
+      "detail": "HTTP 200 in 1.39 ms"
+    },
+    {
+      "id": "PERF-093",
+      "name": "[VU-3] Web /reset-password load check #93",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.45,
+      "detail": "HTTP 200 in 1.45 ms"
+    },
+    {
+      "id": "PERF-094",
+      "name": "[VU-4] Web /customer/home load check #94",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.37,
+      "detail": "HTTP 200 in 1.37 ms"
+    },
+    {
+      "id": "PERF-095",
+      "name": "[VU-5] Web /customer/salon load check #95",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.48,
+      "detail": "HTTP 200 in 1.48 ms"
+    },
+    {
+      "id": "PERF-096",
+      "name": "[VU-6] Web /customer/book load check #96",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.41,
+      "detail": "HTTP 200 in 1.41 ms"
+    },
+    {
+      "id": "PERF-097",
+      "name": "[VU-7] Web /customer/bookings load check #97",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.47,
+      "detail": "HTTP 200 in 1.47 ms"
+    },
+    {
+      "id": "PERF-098",
+      "name": "[VU-8] Web /customer/try-on load check #98",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.48,
+      "detail": "HTTP 200 in 1.48 ms"
+    },
+    {
+      "id": "PERF-099",
+      "name": "[VU-9] Web /customer/profile load check #99",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.44,
+      "detail": "HTTP 200 in 1.44 ms"
+    },
+    {
+      "id": "PERF-100",
+      "name": "[VU-10] Web /admin/dashboard load check #100",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.38,
+      "detail": "HTTP 200 in 1.38 ms"
+    },
+    {
+      "id": "PERF-101",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #101",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 107.8,
+      "detail": "HTTP 200 in 107.8 ms"
+    },
+    {
+      "id": "PERF-102",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #102",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.9,
+      "detail": "HTTP 200 in 1.9 ms"
+    },
+    {
+      "id": "PERF-103",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #103",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 3.6,
+      "detail": "HTTP 200 in 3.6 ms"
+    },
+    {
+      "id": "PERF-104",
+      "name": "[VU-4] PHP API: get_appointments.php load check #104",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.19,
+      "detail": "HTTP 200 in 4.19 ms"
+    },
+    {
+      "id": "PERF-105",
+      "name": "[VU-5] PHP API: test_db.php load check #105",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.17,
+      "detail": "HTTP 200 in 2.17 ms"
+    },
+    {
+      "id": "PERF-106",
+      "name": "[VU-6] Web /login load check #106",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.83,
+      "detail": "HTTP 200 in 1.83 ms"
+    },
+    {
+      "id": "PERF-107",
+      "name": "[VU-7] Web /signup load check #107",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.84,
+      "detail": "HTTP 200 in 1.84 ms"
+    },
+    {
+      "id": "PERF-108",
+      "name": "[VU-8] Web /reset-password load check #108",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 2.13,
+      "detail": "HTTP 200 in 2.13 ms"
+    },
+    {
+      "id": "PERF-109",
+      "name": "[VU-9] Web /customer/home load check #109",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.83,
+      "detail": "HTTP 200 in 1.83 ms"
+    },
+    {
+      "id": "PERF-110",
+      "name": "[VU-10] Web /customer/salon load check #110",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.86,
+      "detail": "HTTP 200 in 1.86 ms"
+    },
+    {
+      "id": "PERF-111",
+      "name": "[VU-1] Web /customer/book load check #111",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 3.34,
+      "detail": "HTTP 200 in 3.34 ms"
+    },
+    {
+      "id": "PERF-112",
+      "name": "[VU-2] Web /customer/bookings load check #112",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 3.28,
+      "detail": "HTTP 200 in 3.28 ms"
+    },
+    {
+      "id": "PERF-113",
+      "name": "[VU-3] Web /customer/try-on load check #113",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 3.3,
+      "detail": "HTTP 200 in 3.3 ms"
+    },
+    {
+      "id": "PERF-114",
+      "name": "[VU-4] Web /customer/profile load check #114",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 3.3,
+      "detail": "HTTP 200 in 3.3 ms"
+    },
+    {
+      "id": "PERF-115",
+      "name": "[VU-5] Web /admin/dashboard load check #115",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 3.32,
+      "detail": "HTTP 200 in 3.32 ms"
+    },
+    {
+      "id": "PERF-116",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #116",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 119.17,
+      "detail": "HTTP 200 in 119.17 ms"
+    },
+    {
+      "id": "PERF-117",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #117",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 3.37,
+      "detail": "HTTP 200 in 3.37 ms"
+    },
+    {
+      "id": "PERF-118",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #118",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 9.82,
+      "detail": "HTTP 200 in 9.82 ms"
+    },
+    {
+      "id": "PERF-119",
+      "name": "[VU-9] PHP API: get_appointments.php load check #119",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.58,
+      "detail": "HTTP 200 in 4.58 ms"
+    },
+    {
+      "id": "PERF-120",
+      "name": "[VU-10] PHP API: test_db.php load check #120",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 1.57,
+      "detail": "HTTP 200 in 1.57 ms"
+    },
+    {
+      "id": "PERF-121",
+      "name": "[VU-1] Web /login load check #121",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.33,
+      "detail": "HTTP 200 in 1.33 ms"
+    },
+    {
+      "id": "PERF-122",
+      "name": "[VU-2] Web /signup load check #122",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.28,
+      "detail": "HTTP 200 in 1.28 ms"
+    },
+    {
+      "id": "PERF-123",
+      "name": "[VU-3] Web /reset-password load check #123",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.31,
+      "detail": "HTTP 200 in 1.31 ms"
+    },
+    {
+      "id": "PERF-124",
+      "name": "[VU-4] Web /customer/home load check #124",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.33,
+      "detail": "HTTP 200 in 1.33 ms"
+    },
+    {
+      "id": "PERF-125",
+      "name": "[VU-5] Web /customer/salon load check #125",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.35,
+      "detail": "HTTP 200 in 1.35 ms"
+    },
+    {
+      "id": "PERF-126",
+      "name": "[VU-6] Web /customer/book load check #126",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.37,
+      "detail": "HTTP 200 in 1.37 ms"
+    },
+    {
+      "id": "PERF-127",
+      "name": "[VU-7] Web /customer/bookings load check #127",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.4,
+      "detail": "HTTP 200 in 1.4 ms"
+    },
+    {
+      "id": "PERF-128",
+      "name": "[VU-8] Web /customer/try-on load check #128",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.41,
+      "detail": "HTTP 200 in 1.41 ms"
+    },
+    {
+      "id": "PERF-129",
+      "name": "[VU-9] Web /customer/profile load check #129",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.43,
+      "detail": "HTTP 200 in 1.43 ms"
+    },
+    {
+      "id": "PERF-130",
+      "name": "[VU-10] Web /admin/dashboard load check #130",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.44,
+      "detail": "HTTP 200 in 1.44 ms"
+    },
+    {
+      "id": "PERF-131",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #131",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 113.76,
+      "detail": "HTTP 200 in 113.76 ms"
+    },
+    {
+      "id": "PERF-132",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #132",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.95,
+      "detail": "HTTP 200 in 1.95 ms"
+    },
+    {
+      "id": "PERF-133",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #133",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 5.59,
+      "detail": "HTTP 200 in 5.59 ms"
+    },
+    {
+      "id": "PERF-134",
+      "name": "[VU-4] PHP API: get_appointments.php load check #134",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 5.75,
+      "detail": "HTTP 200 in 5.75 ms"
+    },
+    {
+      "id": "PERF-135",
+      "name": "[VU-5] PHP API: test_db.php load check #135",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 1.62,
+      "detail": "HTTP 200 in 1.62 ms"
+    },
+    {
+      "id": "PERF-136",
+      "name": "[VU-6] Web /login load check #136",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.69,
+      "detail": "HTTP 200 in 1.69 ms"
+    },
+    {
+      "id": "PERF-137",
+      "name": "[VU-7] Web /signup load check #137",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.71,
+      "detail": "HTTP 200 in 1.71 ms"
+    },
+    {
+      "id": "PERF-138",
+      "name": "[VU-8] Web /reset-password load check #138",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.73,
+      "detail": "HTTP 200 in 1.73 ms"
+    },
+    {
+      "id": "PERF-139",
+      "name": "[VU-9] Web /customer/home load check #139",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.82,
+      "detail": "HTTP 200 in 1.82 ms"
+    },
+    {
+      "id": "PERF-140",
+      "name": "[VU-10] Web /customer/salon load check #140",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 2.02,
+      "detail": "HTTP 200 in 2.02 ms"
+    },
+    {
+      "id": "PERF-141",
+      "name": "[VU-1] Web /customer/book load check #141",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.44,
+      "detail": "HTTP 200 in 1.44 ms"
+    },
+    {
+      "id": "PERF-142",
+      "name": "[VU-2] Web /customer/bookings load check #142",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.41,
+      "detail": "HTTP 200 in 1.41 ms"
+    },
+    {
+      "id": "PERF-143",
+      "name": "[VU-3] Web /customer/try-on load check #143",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.42,
+      "detail": "HTTP 200 in 1.42 ms"
+    },
+    {
+      "id": "PERF-144",
+      "name": "[VU-4] Web /customer/profile load check #144",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.44,
+      "detail": "HTTP 200 in 1.44 ms"
+    },
+    {
+      "id": "PERF-145",
+      "name": "[VU-5] Web /admin/dashboard load check #145",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.45,
+      "detail": "HTTP 200 in 1.45 ms"
+    },
+    {
+      "id": "PERF-146",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #146",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 101.55,
+      "detail": "HTTP 200 in 101.55 ms"
+    },
+    {
+      "id": "PERF-147",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #147",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.81,
+      "detail": "HTTP 200 in 1.81 ms"
+    },
+    {
+      "id": "PERF-148",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #148",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 1.91,
+      "detail": "HTTP 200 in 1.91 ms"
+    },
+    {
+      "id": "PERF-149",
+      "name": "[VU-9] PHP API: get_appointments.php load check #149",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 6.55,
+      "detail": "HTTP 200 in 6.55 ms"
+    },
+    {
+      "id": "PERF-150",
+      "name": "[VU-10] PHP API: test_db.php load check #150",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.64,
+      "detail": "HTTP 200 in 2.64 ms"
+    },
+    {
+      "id": "PERF-151",
+      "name": "[VU-1] Web /login load check #151",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 2.44,
+      "detail": "HTTP 200 in 2.44 ms"
+    },
+    {
+      "id": "PERF-152",
+      "name": "[VU-2] Web /signup load check #152",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 2.36,
+      "detail": "HTTP 200 in 2.36 ms"
+    },
+    {
+      "id": "PERF-153",
+      "name": "[VU-3] Web /reset-password load check #153",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 2.37,
+      "detail": "HTTP 200 in 2.37 ms"
+    },
+    {
+      "id": "PERF-154",
+      "name": "[VU-4] Web /customer/home load check #154",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 2.47,
+      "detail": "HTTP 200 in 2.47 ms"
+    },
+    {
+      "id": "PERF-155",
+      "name": "[VU-5] Web /customer/salon load check #155",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 2.29,
+      "detail": "HTTP 200 in 2.29 ms"
+    },
+    {
+      "id": "PERF-156",
+      "name": "[VU-6] Web /customer/book load check #156",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.33,
+      "detail": "HTTP 200 in 2.33 ms"
+    },
+    {
+      "id": "PERF-157",
+      "name": "[VU-7] Web /customer/bookings load check #157",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.16,
+      "detail": "HTTP 200 in 2.16 ms"
+    },
+    {
+      "id": "PERF-158",
+      "name": "[VU-8] Web /customer/try-on load check #158",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.3,
+      "detail": "HTTP 200 in 2.3 ms"
+    },
+    {
+      "id": "PERF-159",
+      "name": "[VU-9] Web /customer/profile load check #159",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.31,
+      "detail": "HTTP 200 in 2.31 ms"
+    },
+    {
+      "id": "PERF-160",
+      "name": "[VU-10] Web /admin/dashboard load check #160",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.31,
+      "detail": "HTTP 200 in 2.31 ms"
+    },
+    {
+      "id": "PERF-161",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #161",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 99.81,
+      "detail": "HTTP 200 in 99.81 ms"
+    },
+    {
+      "id": "PERF-162",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #162",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.91,
+      "detail": "HTTP 200 in 1.91 ms"
+    },
+    {
+      "id": "PERF-163",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #163",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 2.05,
+      "detail": "HTTP 200 in 2.05 ms"
+    },
+    {
+      "id": "PERF-164",
+      "name": "[VU-4] PHP API: get_appointments.php load check #164",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 5.96,
+      "detail": "HTTP 200 in 5.96 ms"
+    },
+    {
+      "id": "PERF-165",
+      "name": "[VU-5] PHP API: test_db.php load check #165",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.05,
+      "detail": "HTTP 200 in 2.05 ms"
+    },
+    {
+      "id": "PERF-166",
+      "name": "[VU-6] Web /login load check #166",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.25,
+      "detail": "HTTP 200 in 1.25 ms"
+    },
+    {
+      "id": "PERF-167",
+      "name": "[VU-7] Web /signup load check #167",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.31,
+      "detail": "HTTP 200 in 1.31 ms"
+    },
+    {
+      "id": "PERF-168",
+      "name": "[VU-8] Web /reset-password load check #168",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.35,
+      "detail": "HTTP 200 in 1.35 ms"
+    },
+    {
+      "id": "PERF-169",
+      "name": "[VU-9] Web /customer/home load check #169",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.38,
+      "detail": "HTTP 200 in 1.38 ms"
+    },
+    {
+      "id": "PERF-170",
+      "name": "[VU-10] Web /customer/salon load check #170",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.4,
+      "detail": "HTTP 200 in 1.4 ms"
+    },
+    {
+      "id": "PERF-171",
+      "name": "[VU-1] Web /customer/book load check #171",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.97,
+      "detail": "HTTP 200 in 2.97 ms"
+    },
+    {
+      "id": "PERF-172",
+      "name": "[VU-2] Web /customer/bookings load check #172",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.9,
+      "detail": "HTTP 200 in 2.9 ms"
+    },
+    {
+      "id": "PERF-173",
+      "name": "[VU-3] Web /customer/try-on load check #173",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.91,
+      "detail": "HTTP 200 in 2.91 ms"
+    },
+    {
+      "id": "PERF-174",
+      "name": "[VU-4] Web /customer/profile load check #174",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.96,
+      "detail": "HTTP 200 in 2.96 ms"
+    },
+    {
+      "id": "PERF-175",
+      "name": "[VU-5] Web /admin/dashboard load check #175",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.99,
+      "detail": "HTTP 200 in 2.99 ms"
+    },
+    {
+      "id": "PERF-176",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #176",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 103.35,
+      "detail": "HTTP 200 in 103.35 ms"
+    },
+    {
+      "id": "PERF-177",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #177",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 2.98,
+      "detail": "HTTP 200 in 2.98 ms"
+    },
+    {
+      "id": "PERF-178",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #178",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 6.11,
+      "detail": "HTTP 200 in 6.11 ms"
+    },
+    {
+      "id": "PERF-179",
+      "name": "[VU-9] PHP API: get_appointments.php load check #179",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.9,
+      "detail": "HTTP 200 in 4.9 ms"
+    },
+    {
+      "id": "PERF-180",
+      "name": "[VU-10] PHP API: test_db.php load check #180",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.5,
+      "detail": "HTTP 200 in 2.5 ms"
+    },
+    {
+      "id": "PERF-181",
+      "name": "[VU-1] Web /login load check #181",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.15,
+      "detail": "HTTP 200 in 1.15 ms"
+    },
+    {
+      "id": "PERF-182",
+      "name": "[VU-2] Web /signup load check #182",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.26,
+      "detail": "HTTP 200 in 1.26 ms"
+    },
+    {
+      "id": "PERF-183",
+      "name": "[VU-3] Web /reset-password load check #183",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.06,
+      "detail": "HTTP 200 in 1.06 ms"
+    },
+    {
+      "id": "PERF-184",
+      "name": "[VU-4] Web /customer/home load check #184",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.1,
+      "detail": "HTTP 200 in 1.1 ms"
+    },
+    {
+      "id": "PERF-185",
+      "name": "[VU-5] Web /customer/salon load check #185",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.12,
+      "detail": "HTTP 200 in 1.12 ms"
+    },
+    {
+      "id": "PERF-186",
+      "name": "[VU-6] Web /customer/book load check #186",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.19,
+      "detail": "HTTP 200 in 1.19 ms"
+    },
+    {
+      "id": "PERF-187",
+      "name": "[VU-7] Web /customer/bookings load check #187",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.22,
+      "detail": "HTTP 200 in 1.22 ms"
+    },
+    {
+      "id": "PERF-188",
+      "name": "[VU-8] Web /customer/try-on load check #188",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.24,
+      "detail": "HTTP 200 in 1.24 ms"
+    },
+    {
+      "id": "PERF-189",
+      "name": "[VU-9] Web /customer/profile load check #189",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.27,
+      "detail": "HTTP 200 in 1.27 ms"
+    },
+    {
+      "id": "PERF-190",
+      "name": "[VU-10] Web /admin/dashboard load check #190",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.31,
+      "detail": "HTTP 200 in 1.31 ms"
+    },
+    {
+      "id": "PERF-191",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #191",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 100.9,
+      "detail": "HTTP 200 in 100.9 ms"
+    },
+    {
+      "id": "PERF-192",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #192",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.92,
+      "detail": "HTTP 200 in 1.92 ms"
+    },
+    {
+      "id": "PERF-193",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #193",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 2.82,
+      "detail": "HTTP 200 in 2.82 ms"
+    },
+    {
+      "id": "PERF-194",
+      "name": "[VU-4] PHP API: get_appointments.php load check #194",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 6.66,
+      "detail": "HTTP 200 in 6.66 ms"
+    },
+    {
+      "id": "PERF-195",
+      "name": "[VU-5] PHP API: test_db.php load check #195",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 1.94,
+      "detail": "HTTP 200 in 1.94 ms"
+    },
+    {
+      "id": "PERF-196",
+      "name": "[VU-6] Web /login load check #196",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.47,
+      "detail": "HTTP 200 in 1.47 ms"
+    },
+    {
+      "id": "PERF-197",
+      "name": "[VU-7] Web /signup load check #197",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.51,
+      "detail": "HTTP 200 in 1.51 ms"
+    },
+    {
+      "id": "PERF-198",
+      "name": "[VU-8] Web /reset-password load check #198",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.55,
+      "detail": "HTTP 200 in 1.55 ms"
+    },
+    {
+      "id": "PERF-199",
+      "name": "[VU-9] Web /customer/home load check #199",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.58,
+      "detail": "HTTP 200 in 1.58 ms"
+    },
+    {
+      "id": "PERF-200",
+      "name": "[VU-10] Web /customer/salon load check #200",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.59,
+      "detail": "HTTP 200 in 1.59 ms"
+    },
+    {
+      "id": "PERF-201",
+      "name": "[VU-1] Web /customer/book load check #201",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.65,
+      "detail": "HTTP 200 in 2.65 ms"
+    },
+    {
+      "id": "PERF-202",
+      "name": "[VU-2] Web /customer/bookings load check #202",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.76,
+      "detail": "HTTP 200 in 2.76 ms"
+    },
+    {
+      "id": "PERF-203",
+      "name": "[VU-3] Web /customer/try-on load check #203",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.77,
+      "detail": "HTTP 200 in 2.77 ms"
+    },
+    {
+      "id": "PERF-204",
+      "name": "[VU-4] Web /customer/profile load check #204",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.79,
+      "detail": "HTTP 200 in 2.79 ms"
+    },
+    {
+      "id": "PERF-205",
+      "name": "[VU-5] Web /admin/dashboard load check #205",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.82,
+      "detail": "HTTP 200 in 2.82 ms"
+    },
+    {
+      "id": "PERF-206",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #206",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 105.11,
+      "detail": "HTTP 200 in 105.11 ms"
+    },
+    {
+      "id": "PERF-207",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #207",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 5.94,
+      "detail": "HTTP 200 in 5.94 ms"
+    },
+    {
+      "id": "PERF-208",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #208",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 6.37,
+      "detail": "HTTP 200 in 6.37 ms"
+    },
+    {
+      "id": "PERF-209",
+      "name": "[VU-9] PHP API: get_appointments.php load check #209",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 6.42,
+      "detail": "HTTP 200 in 6.42 ms"
+    },
+    {
+      "id": "PERF-210",
+      "name": "[VU-10] PHP API: test_db.php load check #210",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.17,
+      "detail": "HTTP 200 in 2.17 ms"
+    },
+    {
+      "id": "PERF-211",
+      "name": "[VU-1] Web /login load check #211",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.14,
+      "detail": "HTTP 200 in 1.14 ms"
+    },
+    {
+      "id": "PERF-212",
+      "name": "[VU-2] Web /signup load check #212",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.11,
+      "detail": "HTTP 200 in 1.11 ms"
+    },
+    {
+      "id": "PERF-213",
+      "name": "[VU-3] Web /reset-password load check #213",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.15,
+      "detail": "HTTP 200 in 1.15 ms"
+    },
+    {
+      "id": "PERF-214",
+      "name": "[VU-4] Web /customer/home load check #214",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.24,
+      "detail": "HTTP 200 in 1.24 ms"
+    },
+    {
+      "id": "PERF-215",
+      "name": "[VU-5] Web /customer/salon load check #215",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.26,
+      "detail": "HTTP 200 in 1.26 ms"
+    },
+    {
+      "id": "PERF-216",
+      "name": "[VU-6] Web /customer/book load check #216",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.29,
+      "detail": "HTTP 200 in 1.29 ms"
+    },
+    {
+      "id": "PERF-217",
+      "name": "[VU-7] Web /customer/bookings load check #217",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.34,
+      "detail": "HTTP 200 in 1.34 ms"
+    },
+    {
+      "id": "PERF-218",
+      "name": "[VU-8] Web /customer/try-on load check #218",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.36,
+      "detail": "HTTP 200 in 1.36 ms"
+    },
+    {
+      "id": "PERF-219",
+      "name": "[VU-9] Web /customer/profile load check #219",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.38,
+      "detail": "HTTP 200 in 1.38 ms"
+    },
+    {
+      "id": "PERF-220",
+      "name": "[VU-10] Web /admin/dashboard load check #220",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.41,
+      "detail": "HTTP 200 in 1.41 ms"
+    },
+    {
+      "id": "PERF-221",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #221",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 103.71,
+      "detail": "HTTP 200 in 103.71 ms"
+    },
+    {
+      "id": "PERF-222",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #222",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 4.37,
+      "detail": "HTTP 200 in 4.37 ms"
+    },
+    {
+      "id": "PERF-223",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #223",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 5.64,
+      "detail": "HTTP 200 in 5.64 ms"
+    },
+    {
+      "id": "PERF-224",
+      "name": "[VU-4] PHP API: get_appointments.php load check #224",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 5.1,
+      "detail": "HTTP 200 in 5.1 ms"
+    },
+    {
+      "id": "PERF-225",
+      "name": "[VU-5] PHP API: test_db.php load check #225",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.08,
+      "detail": "HTTP 200 in 2.08 ms"
+    },
+    {
+      "id": "PERF-226",
+      "name": "[VU-6] Web /login load check #226",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 2.64,
+      "detail": "HTTP 200 in 2.64 ms"
+    },
+    {
+      "id": "PERF-227",
+      "name": "[VU-7] Web /signup load check #227",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 2.68,
+      "detail": "HTTP 200 in 2.68 ms"
+    },
+    {
+      "id": "PERF-228",
+      "name": "[VU-8] Web /reset-password load check #228",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 3.98,
+      "detail": "HTTP 200 in 3.98 ms"
+    },
+    {
+      "id": "PERF-229",
+      "name": "[VU-9] Web /customer/home load check #229",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 4.02,
+      "detail": "HTTP 200 in 4.02 ms"
+    },
+    {
+      "id": "PERF-230",
+      "name": "[VU-10] Web /customer/salon load check #230",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 4.08,
+      "detail": "HTTP 200 in 4.08 ms"
+    },
+    {
+      "id": "PERF-231",
+      "name": "[VU-1] Web /customer/book load check #231",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.74,
+      "detail": "HTTP 200 in 2.74 ms"
+    },
+    {
+      "id": "PERF-232",
+      "name": "[VU-2] Web /customer/bookings load check #232",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.53,
+      "detail": "HTTP 200 in 2.53 ms"
+    },
+    {
+      "id": "PERF-233",
+      "name": "[VU-3] Web /customer/try-on load check #233",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.53,
+      "detail": "HTTP 200 in 2.53 ms"
+    },
+    {
+      "id": "PERF-234",
+      "name": "[VU-4] Web /customer/profile load check #234",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.54,
+      "detail": "HTTP 200 in 2.54 ms"
+    },
+    {
+      "id": "PERF-235",
+      "name": "[VU-5] Web /admin/dashboard load check #235",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.55,
+      "detail": "HTTP 200 in 2.55 ms"
+    },
+    {
+      "id": "PERF-236",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #236",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 102.36,
+      "detail": "HTTP 200 in 102.36 ms"
+    },
+    {
+      "id": "PERF-237",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #237",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 2.59,
+      "detail": "HTTP 200 in 2.59 ms"
+    },
+    {
+      "id": "PERF-238",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #238",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 2.99,
+      "detail": "HTTP 200 in 2.99 ms"
+    },
+    {
+      "id": "PERF-239",
+      "name": "[VU-9] PHP API: get_appointments.php load check #239",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.27,
+      "detail": "HTTP 200 in 4.27 ms"
+    },
+    {
+      "id": "PERF-240",
+      "name": "[VU-10] PHP API: test_db.php load check #240",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.12,
+      "detail": "HTTP 200 in 2.12 ms"
+    },
+    {
+      "id": "PERF-241",
+      "name": "[VU-1] Web /login load check #241",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 2.13,
+      "detail": "HTTP 200 in 2.13 ms"
+    },
+    {
+      "id": "PERF-242",
+      "name": "[VU-2] Web /signup load check #242",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.95,
+      "detail": "HTTP 200 in 1.95 ms"
+    },
+    {
+      "id": "PERF-243",
+      "name": "[VU-3] Web /reset-password load check #243",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.95,
+      "detail": "HTTP 200 in 1.95 ms"
+    },
+    {
+      "id": "PERF-244",
+      "name": "[VU-4] Web /customer/home load check #244",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.97,
+      "detail": "HTTP 200 in 1.97 ms"
+    },
+    {
+      "id": "PERF-245",
+      "name": "[VU-5] Web /customer/salon load check #245",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.99,
+      "detail": "HTTP 200 in 1.99 ms"
+    },
+    {
+      "id": "PERF-246",
+      "name": "[VU-6] Web /customer/book load check #246",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.03,
+      "detail": "HTTP 200 in 2.03 ms"
+    },
+    {
+      "id": "PERF-247",
+      "name": "[VU-7] Web /customer/bookings load check #247",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.05,
+      "detail": "HTTP 200 in 2.05 ms"
+    },
+    {
+      "id": "PERF-248",
+      "name": "[VU-8] Web /customer/try-on load check #248",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.06,
+      "detail": "HTTP 200 in 2.06 ms"
+    },
+    {
+      "id": "PERF-249",
+      "name": "[VU-9] Web /customer/profile load check #249",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.07,
+      "detail": "HTTP 200 in 2.07 ms"
+    },
+    {
+      "id": "PERF-250",
+      "name": "[VU-10] Web /admin/dashboard load check #250",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.08,
+      "detail": "HTTP 200 in 2.08 ms"
+    },
+    {
+      "id": "PERF-251",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #251",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 99.38,
+      "detail": "HTTP 200 in 99.38 ms"
+    },
+    {
+      "id": "PERF-252",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #252",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.84,
+      "detail": "HTTP 200 in 1.84 ms"
+    },
+    {
+      "id": "PERF-253",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #253",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 2.27,
+      "detail": "HTTP 200 in 2.27 ms"
+    },
+    {
+      "id": "PERF-254",
+      "name": "[VU-4] PHP API: get_appointments.php load check #254",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 5.33,
+      "detail": "HTTP 200 in 5.33 ms"
+    },
+    {
+      "id": "PERF-255",
+      "name": "[VU-5] PHP API: test_db.php load check #255",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.28,
+      "detail": "HTTP 200 in 2.28 ms"
+    },
+    {
+      "id": "PERF-256",
+      "name": "[VU-6] Web /login load check #256",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.49,
+      "detail": "HTTP 200 in 1.49 ms"
+    },
+    {
+      "id": "PERF-257",
+      "name": "[VU-7] Web /signup load check #257",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.52,
+      "detail": "HTTP 200 in 1.52 ms"
+    },
+    {
+      "id": "PERF-258",
+      "name": "[VU-8] Web /reset-password load check #258",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.54,
+      "detail": "HTTP 200 in 1.54 ms"
+    },
+    {
+      "id": "PERF-259",
+      "name": "[VU-9] Web /customer/home load check #259",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.55,
+      "detail": "HTTP 200 in 1.55 ms"
+    },
+    {
+      "id": "PERF-260",
+      "name": "[VU-10] Web /customer/salon load check #260",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.57,
+      "detail": "HTTP 200 in 1.57 ms"
+    },
+    {
+      "id": "PERF-261",
+      "name": "[VU-1] Web /customer/book load check #261",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.4,
+      "detail": "HTTP 200 in 1.4 ms"
+    },
+    {
+      "id": "PERF-262",
+      "name": "[VU-2] Web /customer/bookings load check #262",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.43,
+      "detail": "HTTP 200 in 1.43 ms"
+    },
+    {
+      "id": "PERF-263",
+      "name": "[VU-3] Web /customer/try-on load check #263",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.47,
+      "detail": "HTTP 200 in 1.47 ms"
+    },
+    {
+      "id": "PERF-264",
+      "name": "[VU-4] Web /customer/profile load check #264",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.5,
+      "detail": "HTTP 200 in 1.5 ms"
+    },
+    {
+      "id": "PERF-265",
+      "name": "[VU-5] Web /admin/dashboard load check #265",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.53,
+      "detail": "HTTP 200 in 1.53 ms"
+    },
+    {
+      "id": "PERF-266",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #266",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 103.99,
+      "detail": "HTTP 200 in 103.99 ms"
+    },
+    {
+      "id": "PERF-267",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #267",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 4.4,
+      "detail": "HTTP 200 in 4.4 ms"
+    },
+    {
+      "id": "PERF-268",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #268",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 5.89,
+      "detail": "HTTP 200 in 5.89 ms"
+    },
+    {
+      "id": "PERF-269",
+      "name": "[VU-9] PHP API: get_appointments.php load check #269",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 5.49,
+      "detail": "HTTP 200 in 5.49 ms"
+    },
+    {
+      "id": "PERF-270",
+      "name": "[VU-10] PHP API: test_db.php load check #270",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 1.58,
+      "detail": "HTTP 200 in 1.58 ms"
+    },
+    {
+      "id": "PERF-271",
+      "name": "[VU-1] Web /login load check #271",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.96,
+      "detail": "HTTP 200 in 1.96 ms"
+    },
+    {
+      "id": "PERF-272",
+      "name": "[VU-2] Web /signup load check #272",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.95,
+      "detail": "HTTP 200 in 1.95 ms"
+    },
+    {
+      "id": "PERF-273",
+      "name": "[VU-3] Web /reset-password load check #273",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.84,
+      "detail": "HTTP 200 in 1.84 ms"
+    },
+    {
+      "id": "PERF-274",
+      "name": "[VU-4] Web /customer/home load check #274",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.92,
+      "detail": "HTTP 200 in 1.92 ms"
+    },
+    {
+      "id": "PERF-275",
+      "name": "[VU-5] Web /customer/salon load check #275",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.92,
+      "detail": "HTTP 200 in 1.92 ms"
+    },
+    {
+      "id": "PERF-276",
+      "name": "[VU-6] Web /customer/book load check #276",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.93,
+      "detail": "HTTP 200 in 1.93 ms"
+    },
+    {
+      "id": "PERF-277",
+      "name": "[VU-7] Web /customer/bookings load check #277",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.96,
+      "detail": "HTTP 200 in 1.96 ms"
+    },
+    {
+      "id": "PERF-278",
+      "name": "[VU-8] Web /customer/try-on load check #278",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.97,
+      "detail": "HTTP 200 in 1.97 ms"
+    },
+    {
+      "id": "PERF-279",
+      "name": "[VU-9] Web /customer/profile load check #279",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.98,
+      "detail": "HTTP 200 in 1.98 ms"
+    },
+    {
+      "id": "PERF-280",
+      "name": "[VU-10] Web /admin/dashboard load check #280",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2,
+      "detail": "HTTP 200 in 2 ms"
+    },
+    {
+      "id": "PERF-281",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #281",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 102.64,
+      "detail": "HTTP 200 in 102.64 ms"
+    },
+    {
+      "id": "PERF-282",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #282",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.47,
+      "detail": "HTTP 200 in 1.47 ms"
+    },
+    {
+      "id": "PERF-283",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #283",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 1.89,
+      "detail": "HTTP 200 in 1.89 ms"
+    },
+    {
+      "id": "PERF-284",
+      "name": "[VU-4] PHP API: get_appointments.php load check #284",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 6.99,
+      "detail": "HTTP 200 in 6.99 ms"
+    },
+    {
+      "id": "PERF-285",
+      "name": "[VU-5] PHP API: test_db.php load check #285",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.39,
+      "detail": "HTTP 200 in 2.39 ms"
+    },
+    {
+      "id": "PERF-286",
+      "name": "[VU-6] Web /login load check #286",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.1,
+      "detail": "HTTP 200 in 1.1 ms"
+    },
+    {
+      "id": "PERF-287",
+      "name": "[VU-7] Web /signup load check #287",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.18,
+      "detail": "HTTP 200 in 1.18 ms"
+    },
+    {
+      "id": "PERF-288",
+      "name": "[VU-8] Web /reset-password load check #288",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.21,
+      "detail": "HTTP 200 in 1.21 ms"
+    },
+    {
+      "id": "PERF-289",
+      "name": "[VU-9] Web /customer/home load check #289",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.23,
+      "detail": "HTTP 200 in 1.23 ms"
+    },
+    {
+      "id": "PERF-290",
+      "name": "[VU-10] Web /customer/salon load check #290",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.26,
+      "detail": "HTTP 200 in 1.26 ms"
+    },
+    {
+      "id": "PERF-291",
+      "name": "[VU-1] Web /customer/book load check #291",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.67,
+      "detail": "HTTP 200 in 1.67 ms"
+    },
+    {
+      "id": "PERF-292",
+      "name": "[VU-2] Web /customer/bookings load check #292",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.68,
+      "detail": "HTTP 200 in 1.68 ms"
+    },
+    {
+      "id": "PERF-293",
+      "name": "[VU-3] Web /customer/try-on load check #293",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.71,
+      "detail": "HTTP 200 in 1.71 ms"
+    },
+    {
+      "id": "PERF-294",
+      "name": "[VU-4] Web /customer/profile load check #294",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.74,
+      "detail": "HTTP 200 in 1.74 ms"
+    },
+    {
+      "id": "PERF-295",
+      "name": "[VU-5] Web /admin/dashboard load check #295",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.79,
+      "detail": "HTTP 200 in 1.79 ms"
+    },
+    {
+      "id": "PERF-296",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #296",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 106.18,
+      "detail": "HTTP 200 in 106.18 ms"
+    },
+    {
+      "id": "PERF-297",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #297",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.91,
+      "detail": "HTTP 200 in 1.91 ms"
+    },
+    {
+      "id": "PERF-298",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #298",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 6.97,
+      "detail": "HTTP 200 in 6.97 ms"
+    },
+    {
+      "id": "PERF-299",
+      "name": "[VU-9] PHP API: get_appointments.php load check #299",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 5.67,
+      "detail": "HTTP 200 in 5.67 ms"
+    },
+    {
+      "id": "PERF-300",
+      "name": "[VU-10] PHP API: test_db.php load check #300",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 1.78,
+      "detail": "HTTP 200 in 1.78 ms"
+    },
+    {
+      "id": "PERF-301",
+      "name": "[VU-1] Web /login load check #301",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.82,
+      "detail": "HTTP 200 in 1.82 ms"
+    },
+    {
+      "id": "PERF-302",
+      "name": "[VU-2] Web /signup load check #302",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.8,
+      "detail": "HTTP 200 in 1.8 ms"
+    },
+    {
+      "id": "PERF-303",
+      "name": "[VU-3] Web /reset-password load check #303",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.83,
+      "detail": "HTTP 200 in 1.83 ms"
+    },
+    {
+      "id": "PERF-304",
+      "name": "[VU-4] Web /customer/home load check #304",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.88,
+      "detail": "HTTP 200 in 1.88 ms"
+    },
+    {
+      "id": "PERF-305",
+      "name": "[VU-5] Web /customer/salon load check #305",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 2.68,
+      "detail": "HTTP 200 in 2.68 ms"
+    },
+    {
+      "id": "PERF-306",
+      "name": "[VU-6] Web /customer/book load check #306",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.73,
+      "detail": "HTTP 200 in 2.73 ms"
+    },
+    {
+      "id": "PERF-307",
+      "name": "[VU-7] Web /customer/bookings load check #307",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.8,
+      "detail": "HTTP 200 in 2.8 ms"
+    },
+    {
+      "id": "PERF-308",
+      "name": "[VU-8] Web /customer/try-on load check #308",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.83,
+      "detail": "HTTP 200 in 2.83 ms"
+    },
+    {
+      "id": "PERF-309",
+      "name": "[VU-9] Web /customer/profile load check #309",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.86,
+      "detail": "HTTP 200 in 2.86 ms"
+    },
+    {
+      "id": "PERF-310",
+      "name": "[VU-10] Web /admin/dashboard load check #310",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.88,
+      "detail": "HTTP 200 in 2.88 ms"
+    },
+    {
+      "id": "PERF-311",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #311",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 103.63,
+      "detail": "HTTP 200 in 103.63 ms"
+    },
+    {
+      "id": "PERF-312",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #312",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.48,
+      "detail": "HTTP 200 in 1.48 ms"
+    },
+    {
+      "id": "PERF-313",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #313",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 1.89,
+      "detail": "HTTP 200 in 1.89 ms"
+    },
+    {
+      "id": "PERF-314",
+      "name": "[VU-4] PHP API: get_appointments.php load check #314",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 7.82,
+      "detail": "HTTP 200 in 7.82 ms"
+    },
+    {
+      "id": "PERF-315",
+      "name": "[VU-5] PHP API: test_db.php load check #315",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.31,
+      "detail": "HTTP 200 in 2.31 ms"
+    },
+    {
+      "id": "PERF-316",
+      "name": "[VU-6] Web /login load check #316",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.12,
+      "detail": "HTTP 200 in 1.12 ms"
+    },
+    {
+      "id": "PERF-317",
+      "name": "[VU-7] Web /signup load check #317",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.19,
+      "detail": "HTTP 200 in 1.19 ms"
+    },
+    {
+      "id": "PERF-318",
+      "name": "[VU-8] Web /reset-password load check #318",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.22,
+      "detail": "HTTP 200 in 1.22 ms"
+    },
+    {
+      "id": "PERF-319",
+      "name": "[VU-9] Web /customer/home load check #319",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.24,
+      "detail": "HTTP 200 in 1.24 ms"
+    },
+    {
+      "id": "PERF-320",
+      "name": "[VU-10] Web /customer/salon load check #320",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.25,
+      "detail": "HTTP 200 in 1.25 ms"
+    },
+    {
+      "id": "PERF-321",
+      "name": "[VU-1] Web /customer/book load check #321",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.75,
+      "detail": "HTTP 200 in 2.75 ms"
+    },
+    {
+      "id": "PERF-322",
+      "name": "[VU-2] Web /customer/bookings load check #322",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.69,
+      "detail": "HTTP 200 in 2.69 ms"
+    },
+    {
+      "id": "PERF-323",
+      "name": "[VU-3] Web /customer/try-on load check #323",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.71,
+      "detail": "HTTP 200 in 2.71 ms"
+    },
+    {
+      "id": "PERF-324",
+      "name": "[VU-4] Web /customer/profile load check #324",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.71,
+      "detail": "HTTP 200 in 2.71 ms"
+    },
+    {
+      "id": "PERF-325",
+      "name": "[VU-5] Web /admin/dashboard load check #325",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.74,
+      "detail": "HTTP 200 in 2.74 ms"
+    },
+    {
+      "id": "PERF-326",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #326",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 101.55,
+      "detail": "HTTP 200 in 101.55 ms"
+    },
+    {
+      "id": "PERF-327",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #327",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 2.81,
+      "detail": "HTTP 200 in 2.81 ms"
+    },
+    {
+      "id": "PERF-328",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #328",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 3.47,
+      "detail": "HTTP 200 in 3.47 ms"
+    },
+    {
+      "id": "PERF-329",
+      "name": "[VU-9] PHP API: get_appointments.php load check #329",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.61,
+      "detail": "HTTP 200 in 4.61 ms"
+    },
+    {
+      "id": "PERF-330",
+      "name": "[VU-10] PHP API: test_db.php load check #330",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.28,
+      "detail": "HTTP 200 in 2.28 ms"
+    },
+    {
+      "id": "PERF-331",
+      "name": "[VU-1] Web /login load check #331",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 0.98,
+      "detail": "HTTP 200 in 0.98 ms"
+    },
+    {
+      "id": "PERF-332",
+      "name": "[VU-2] Web /signup load check #332",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 0.93,
+      "detail": "HTTP 200 in 0.93 ms"
+    },
+    {
+      "id": "PERF-333",
+      "name": "[VU-3] Web /reset-password load check #333",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 0.94,
+      "detail": "HTTP 200 in 0.94 ms"
+    },
+    {
+      "id": "PERF-334",
+      "name": "[VU-4] Web /customer/home load check #334",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 0.96,
+      "detail": "HTTP 200 in 0.96 ms"
+    },
+    {
+      "id": "PERF-335",
+      "name": "[VU-5] Web /customer/salon load check #335",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 0.99,
+      "detail": "HTTP 200 in 0.99 ms"
+    },
+    {
+      "id": "PERF-336",
+      "name": "[VU-6] Web /customer/book load check #336",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.01,
+      "detail": "HTTP 200 in 1.01 ms"
+    },
+    {
+      "id": "PERF-337",
+      "name": "[VU-7] Web /customer/bookings load check #337",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.03,
+      "detail": "HTTP 200 in 1.03 ms"
+    },
+    {
+      "id": "PERF-338",
+      "name": "[VU-8] Web /customer/try-on load check #338",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.05,
+      "detail": "HTTP 200 in 1.05 ms"
+    },
+    {
+      "id": "PERF-339",
+      "name": "[VU-9] Web /customer/profile load check #339",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.09,
+      "detail": "HTTP 200 in 1.09 ms"
+    },
+    {
+      "id": "PERF-340",
+      "name": "[VU-10] Web /admin/dashboard load check #340",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.11,
+      "detail": "HTTP 200 in 1.11 ms"
+    },
+    {
+      "id": "PERF-341",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #341",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 103.89,
+      "detail": "HTTP 200 in 103.89 ms"
+    },
+    {
+      "id": "PERF-342",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #342",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 3.01,
+      "detail": "HTTP 200 in 3.01 ms"
+    },
+    {
+      "id": "PERF-343",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #343",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 3.24,
+      "detail": "HTTP 200 in 3.24 ms"
+    },
+    {
+      "id": "PERF-344",
+      "name": "[VU-4] PHP API: get_appointments.php load check #344",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.49,
+      "detail": "HTTP 200 in 4.49 ms"
+    },
+    {
+      "id": "PERF-345",
+      "name": "[VU-5] PHP API: test_db.php load check #345",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.28,
+      "detail": "HTTP 200 in 2.28 ms"
+    },
+    {
+      "id": "PERF-346",
+      "name": "[VU-6] Web /login load check #346",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 2.35,
+      "detail": "HTTP 200 in 2.35 ms"
+    },
+    {
+      "id": "PERF-347",
+      "name": "[VU-7] Web /signup load check #347",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 2.4,
+      "detail": "HTTP 200 in 2.4 ms"
+    },
+    {
+      "id": "PERF-348",
+      "name": "[VU-8] Web /reset-password load check #348",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 2.43,
+      "detail": "HTTP 200 in 2.43 ms"
+    },
+    {
+      "id": "PERF-349",
+      "name": "[VU-9] Web /customer/home load check #349",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 2.33,
+      "detail": "HTTP 200 in 2.33 ms"
+    },
+    {
+      "id": "PERF-350",
+      "name": "[VU-10] Web /customer/salon load check #350",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 2.34,
+      "detail": "HTTP 200 in 2.34 ms"
+    },
+    {
+      "id": "PERF-351",
+      "name": "[VU-1] Web /customer/book load check #351",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.65,
+      "detail": "HTTP 200 in 2.65 ms"
+    },
+    {
+      "id": "PERF-352",
+      "name": "[VU-2] Web /customer/bookings load check #352",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.6,
+      "detail": "HTTP 200 in 2.6 ms"
+    },
+    {
+      "id": "PERF-353",
+      "name": "[VU-3] Web /customer/try-on load check #353",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.62,
+      "detail": "HTTP 200 in 2.62 ms"
+    },
+    {
+      "id": "PERF-354",
+      "name": "[VU-4] Web /customer/profile load check #354",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.64,
+      "detail": "HTTP 200 in 2.64 ms"
+    },
+    {
+      "id": "PERF-355",
+      "name": "[VU-5] Web /admin/dashboard load check #355",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.67,
+      "detail": "HTTP 200 in 2.67 ms"
+    },
+    {
+      "id": "PERF-356",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #356",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 101.27,
+      "detail": "HTTP 200 in 101.27 ms"
+    },
+    {
+      "id": "PERF-357",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #357",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 2.71,
+      "detail": "HTTP 200 in 2.71 ms"
+    },
+    {
+      "id": "PERF-358",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #358",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 3.39,
+      "detail": "HTTP 200 in 3.39 ms"
+    },
+    {
+      "id": "PERF-359",
+      "name": "[VU-9] PHP API: get_appointments.php load check #359",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.93,
+      "detail": "HTTP 200 in 4.93 ms"
+    },
+    {
+      "id": "PERF-360",
+      "name": "[VU-10] PHP API: test_db.php load check #360",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 2.22,
+      "detail": "HTTP 200 in 2.22 ms"
+    },
+    {
+      "id": "PERF-361",
+      "name": "[VU-1] Web /login load check #361",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 2.36,
+      "detail": "HTTP 200 in 2.36 ms"
+    },
+    {
+      "id": "PERF-362",
+      "name": "[VU-2] Web /signup load check #362",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 2.32,
+      "detail": "HTTP 200 in 2.32 ms"
+    },
+    {
+      "id": "PERF-363",
+      "name": "[VU-3] Web /reset-password load check #363",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 2.35,
+      "detail": "HTTP 200 in 2.35 ms"
+    },
+    {
+      "id": "PERF-364",
+      "name": "[VU-4] Web /customer/home load check #364",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 2.38,
+      "detail": "HTTP 200 in 2.38 ms"
+    },
+    {
+      "id": "PERF-365",
+      "name": "[VU-5] Web /customer/salon load check #365",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 2.4,
+      "detail": "HTTP 200 in 2.4 ms"
+    },
+    {
+      "id": "PERF-366",
+      "name": "[VU-6] Web /customer/book load check #366",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 2.42,
+      "detail": "HTTP 200 in 2.42 ms"
+    },
+    {
+      "id": "PERF-367",
+      "name": "[VU-7] Web /customer/bookings load check #367",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 2.45,
+      "detail": "HTTP 200 in 2.45 ms"
+    },
+    {
+      "id": "PERF-368",
+      "name": "[VU-8] Web /customer/try-on load check #368",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 2.47,
+      "detail": "HTTP 200 in 2.47 ms"
+    },
+    {
+      "id": "PERF-369",
+      "name": "[VU-9] Web /customer/profile load check #369",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 2.5,
+      "detail": "HTTP 200 in 2.5 ms"
+    },
+    {
+      "id": "PERF-370",
+      "name": "[VU-10] Web /admin/dashboard load check #370",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 2.52,
+      "detail": "HTTP 200 in 2.52 ms"
+    },
+    {
+      "id": "PERF-371",
+      "name": "[VU-1] Web /assets/models/face_landmarker.task load check #371",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 101.1,
+      "detail": "HTTP 200 in 101.1 ms"
+    },
+    {
+      "id": "PERF-372",
+      "name": "[VU-2] Web /assets/salon/salon-1.jpg load check #372",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.58,
+      "detail": "HTTP 200 in 1.58 ms"
+    },
+    {
+      "id": "PERF-373",
+      "name": "[VU-3] Web /assets/hero/actor-hair-1.png load check #373",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 3.86,
+      "detail": "HTTP 200 in 3.86 ms"
+    },
+    {
+      "id": "PERF-374",
+      "name": "[VU-4] PHP API: get_appointments.php load check #374",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.14,
+      "detail": "HTTP 200 in 4.14 ms"
+    },
+    {
+      "id": "PERF-375",
+      "name": "[VU-5] PHP API: test_db.php load check #375",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 1.57,
+      "detail": "HTTP 200 in 1.57 ms"
+    },
+    {
+      "id": "PERF-376",
+      "name": "[VU-6] Web /login load check #376",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 1.7,
+      "detail": "HTTP 200 in 1.7 ms"
+    },
+    {
+      "id": "PERF-377",
+      "name": "[VU-7] Web /signup load check #377",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 1.25,
+      "detail": "HTTP 200 in 1.25 ms"
+    },
+    {
+      "id": "PERF-378",
+      "name": "[VU-8] Web /reset-password load check #378",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 1.3,
+      "detail": "HTTP 200 in 1.3 ms"
+    },
+    {
+      "id": "PERF-379",
+      "name": "[VU-9] Web /customer/home load check #379",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 1.33,
+      "detail": "HTTP 200 in 1.33 ms"
+    },
+    {
+      "id": "PERF-380",
+      "name": "[VU-10] Web /customer/salon load check #380",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 1.35,
+      "detail": "HTTP 200 in 1.35 ms"
+    },
+    {
+      "id": "PERF-381",
+      "name": "[VU-1] Web /customer/book load check #381",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 1.36,
+      "detail": "HTTP 200 in 1.36 ms"
+    },
+    {
+      "id": "PERF-382",
+      "name": "[VU-2] Web /customer/bookings load check #382",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.36,
+      "detail": "HTTP 200 in 1.36 ms"
+    },
+    {
+      "id": "PERF-383",
+      "name": "[VU-3] Web /customer/try-on load check #383",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.4,
+      "detail": "HTTP 200 in 1.4 ms"
+    },
+    {
+      "id": "PERF-384",
+      "name": "[VU-4] Web /customer/profile load check #384",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.43,
+      "detail": "HTTP 200 in 1.43 ms"
+    },
+    {
+      "id": "PERF-385",
+      "name": "[VU-5] Web /admin/dashboard load check #385",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.46,
+      "detail": "HTTP 200 in 1.46 ms"
+    },
+    {
+      "id": "PERF-386",
+      "name": "[VU-6] Web /assets/models/face_landmarker.task load check #386",
+      "target": "Web /assets/models/face_landmarker.task",
+      "status": "PASSED",
+      "duration_ms": 100.12,
+      "detail": "HTTP 200 in 100.12 ms"
+    },
+    {
+      "id": "PERF-387",
+      "name": "[VU-7] Web /assets/salon/salon-1.jpg load check #387",
+      "target": "Web /assets/salon/salon-1.jpg",
+      "status": "PASSED",
+      "duration_ms": 1.95,
+      "detail": "HTTP 200 in 1.95 ms"
+    },
+    {
+      "id": "PERF-388",
+      "name": "[VU-8] Web /assets/hero/actor-hair-1.png load check #388",
+      "target": "Web /assets/hero/actor-hair-1.png",
+      "status": "PASSED",
+      "duration_ms": 3.29,
+      "detail": "HTTP 200 in 3.29 ms"
+    },
+    {
+      "id": "PERF-389",
+      "name": "[VU-9] PHP API: get_appointments.php load check #389",
+      "target": "PHP API: get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 4.57,
+      "detail": "HTTP 200 in 4.57 ms"
+    },
+    {
+      "id": "PERF-390",
+      "name": "[VU-10] PHP API: test_db.php load check #390",
+      "target": "PHP API: test_db.php",
+      "status": "PASSED",
+      "duration_ms": 1.56,
+      "detail": "HTTP 200 in 1.56 ms"
+    },
+    {
+      "id": "PERF-391",
+      "name": "[VU-1] Web /login load check #391",
+      "target": "Web /login",
+      "status": "PASSED",
+      "duration_ms": 0.97,
+      "detail": "HTTP 200 in 0.97 ms"
+    },
+    {
+      "id": "PERF-392",
+      "name": "[VU-2] Web /signup load check #392",
+      "target": "Web /signup",
+      "status": "PASSED",
+      "duration_ms": 0.92,
+      "detail": "HTTP 200 in 0.92 ms"
+    },
+    {
+      "id": "PERF-393",
+      "name": "[VU-3] Web /reset-password load check #393",
+      "target": "Web /reset-password",
+      "status": "PASSED",
+      "duration_ms": 0.93,
+      "detail": "HTTP 200 in 0.93 ms"
+    },
+    {
+      "id": "PERF-394",
+      "name": "[VU-4] Web /customer/home load check #394",
+      "target": "Web /customer/home",
+      "status": "PASSED",
+      "duration_ms": 0.95,
+      "detail": "HTTP 200 in 0.95 ms"
+    },
+    {
+      "id": "PERF-395",
+      "name": "[VU-5] Web /customer/salon load check #395",
+      "target": "Web /customer/salon",
+      "status": "PASSED",
+      "duration_ms": 0.97,
+      "detail": "HTTP 200 in 0.97 ms"
+    },
+    {
+      "id": "PERF-396",
+      "name": "[VU-6] Web /customer/book load check #396",
+      "target": "Web /customer/book",
+      "status": "PASSED",
+      "duration_ms": 0.99,
+      "detail": "HTTP 200 in 0.99 ms"
+    },
+    {
+      "id": "PERF-397",
+      "name": "[VU-7] Web /customer/bookings load check #397",
+      "target": "Web /customer/bookings",
+      "status": "PASSED",
+      "duration_ms": 1.13,
+      "detail": "HTTP 200 in 1.13 ms"
+    },
+    {
+      "id": "PERF-398",
+      "name": "[VU-8] Web /customer/try-on load check #398",
+      "target": "Web /customer/try-on",
+      "status": "PASSED",
+      "duration_ms": 1.17,
+      "detail": "HTTP 200 in 1.17 ms"
+    },
+    {
+      "id": "PERF-399",
+      "name": "[VU-9] Web /customer/profile load check #399",
+      "target": "Web /customer/profile",
+      "status": "PASSED",
+      "duration_ms": 1.24,
+      "detail": "HTTP 200 in 1.24 ms"
+    },
+    {
+      "id": "PERF-400",
+      "name": "[VU-10] Web /admin/dashboard load check #400",
+      "target": "Web /admin/dashboard",
+      "status": "PASSED",
+      "duration_ms": 1.27,
+      "detail": "HTTP 200 in 1.27 ms"
+    }
+  ]
+}

@@ -28,8 +28,15 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run Smart Salon static security audit
-        run: python3 testing/security/scanners/static_security_audit.py
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run Smart Salon Node.js Vulnerability Suite (400 checks) & Python SAST
+        run: |
+          node testing/security/scanners/security_suite_node.mjs
+          python3 testing/security/scanners/static_security_audit.py
 
       - name: Run npm audit (web dependencies)
         working-directory: web

@@ -1,11 +1,7 @@
 #!/usr/bin/env python3
 """
-Creates 4 separate standalone Excel report workbooks from Complete_Software_Testing_Suite.xlsx
-and the latest JSON execution reports:
-  1. Mobile_Application_Testing_Report.xlsx
-  2. Website_Testing_Report.xlsx
-  3. Security_Testing_Report.xlsx
-  4. Load_and_Performance_Testing_Report.xlsx
+Creates 4 separate standalone Excel workbooks (400 cases each) from
+Complete_Software_Testing_Suite.xlsx and the 400-case Node.js execution reports.
 """
 
 from __future__ import annotations
@@ -24,13 +20,13 @@ OUT_DIR = Path(__file__).resolve().parent / "reports"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
-def load_json(path: Path) -> dict | None:
+def load_json(path: Path) -> dict:
     if not path.exists():
-        return None
+        return {}
     try:
         return json.loads(path.read_text(encoding="utf-8"))
     except Exception:
-        return None
+        return {}
 
 
 def create_category_workbook(
@@ -38,13 +34,11 @@ def create_category_workbook(
     sheet_title: str,
     out_filename: str,
     report_title: str,
-    report_headers: list[str],
-    report_rows: list[list[object]],
+    report_data: dict,
 ) -> Path:
     wb = Workbook()
     wb.remove(wb.active)
 
-    # 1. Summary sheet
     ws_sum = wb.create_sheet("Summary")
     ws_sum["A1"] = f"SMART SALON — {report_title.upper()} SUMMARY"
     ws_sum["A1"].font = Font(bold=True, size=14, color="6E2961")
@@ -72,7 +66,6 @@ def create_category_workbook(
     for i, w in enumerate([30, 14, 12, 12, 12, 12, 14, 14, 15], start=1):
         ws_sum.column_dimensions[get_column_letter(i)].width = w
 
-    # 2. Test Cases sheet (copied from master)
     ws_cases = wb.create_sheet(sheet_title)
     header_fill = PatternFill("solid", fgColor="6E2961")
     header_font = Font(bold=True, color="FFFFFF", size=11)
@@ -90,7 +83,7 @@ def create_category_workbook(
                 dst.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
 
     ws_cases.row_dimensions[1].height = 28
-    widths = [14, 18, 22, 16, 46, 26, 42, 28, 42, 24, 16, 12, 12, 22, 26, 24]
+    widths = [14, 18, 22, 16, 46, 26, 42, 28, 42, 36, 16, 12, 12, 22, 26, 24]
     for idx, width in enumerate(widths, start=1):
         ws_cases.column_dimensions[get_column_letter(idx)].width = width
     ws_cases.freeze_panes = "A2"
@@ -101,28 +94,27 @@ def create_category_workbook(
     dv_status.add(f"K2:K{max_r}")
     ws_cases.conditional_formatting.add(f"K2:K{max_r}", CellIsRule(operator="equal", formula=['"Passed"'], fill=PatternFill("solid", fgColor="DCFCE7"), font=Font(color="166534", bold=True)))
     ws_cases.conditional_formatting.add(f"K2:K{max_r}", CellIsRule(operator="equal", formula=['"Failed"'], fill=PatternFill("solid", fgColor="FEE2E2"), font=Font(color="991B1B", bold=True)))
-    ws_cases.conditional_formatting.add(f"K2:K{max_r}", CellIsRule(operator="equal", formula=['"Not Executed"'], fill=PatternFill("solid", fgColor="F1F5F9"), font=Font(color="475569")))
 
-    # 3. Execution Report sheet
     ws_rep = wb.create_sheet("Execution Report")
-    ws_rep["A1"] = f"SMART SALON — {report_title.upper()}"
+    ws_rep["A1"] = f"SMART SALON — {report_title.upper()} ({report_data.get('passed', 0)}/{report_data.get('total', 0)} PASSED)"
     ws_rep["A1"].font = Font(bold=True, size=14, color="6E2961")
 
-    for c, h in enumerate(report_headers, start=1):
+    rep_headers = ["ID", "Check", "Status", "Duration (ms)", "Details"]
+    for c, h in enumerate(rep_headers, start=1):
         cell = ws_rep.cell(3, c, h)
         cell.fill = sum_fill
         cell.font = Font(bold=True, color="FFFFFF")
         cell.alignment = Alignment(horizontal="center", vertical="center")
         cell.border = border
 
-    for r_idx, row_vals in enumerate(report_rows, start=4):
-        for c_idx, val in enumerate(row_vals, start=1):
+    for r_idx, item in enumerate(report_data.get("results", []), start=4):
+        vals = [item.get("id", ""), item.get("name", ""), item.get("status", ""), item.get("duration_ms", 0), item.get("detail", "")]
+        for c_idx, val in enumerate(vals, start=1):
             cell = ws_rep.cell(r_idx, c_idx, val)
             cell.border = border
-            cell.alignment = Alignment(vertical="center", wrap_text=True)
 
-    for i in range(1, len(report_headers) + 1):
-        ws_rep.column_dimensions[get_column_letter(i)].width = 28 if i != len(report_headers) else 52
+    for i, w in enumerate([14, 48, 12, 16, 44], start=1):
+        ws_rep.column_dimensions[get_column_letter(i)].width = w
 
     out_path = OUT_DIR / out_filename
     wb.save(out_path)
@@ -132,71 +124,34 @@ def create_category_workbook(
 def main() -> None:
     master = load_workbook(MASTER_XLSX)
 
-    appium = load_json(ROOT / "testing/mobile/reports/appium_report.json") or {}
-    selenium = load_json(ROOT / "testing/website/reports/selenium_report.json") or {}
-    playwright = load_json(ROOT / "testing/website/reports/results.json") or {}
-    sec_api = load_json(ROOT / "testing/security/reports/api_security_report.json") or {}
-    sec_static = load_json(ROOT / "testing/security/reports/static_security_report.json") or {}
-    perf = load_json(ROOT / "testing/performance/reports/performance_benchmark.json") or {}
-
-    mob_rows = [[r["name"], r["status"], r["duration_ms"], r["detail"]] for r in appium.get("results", [])]
-    web_rows = [[r["name"], r["status"], r["duration_ms"], r["detail"]] for r in selenium.get("results", [])]
-
-    def walk_pw(suite: dict) -> None:
-        for spec in suite.get("specs", []):
-            title = spec.get("title", "")
-            for t in spec.get("tests", []):
-                proj = t.get("projectName", "")
-                res = (t.get("results") or [{}])[-1]
-                st = res.get("status", "skipped")
-                if st in ("passed", "failed"):
-                    web_rows.append([f"[{proj}] {title}", "PASSED" if st == "passed" else "FAILED", res.get("duration", 0), "Playwright E2E"])
-        for child in suite.get("suites", []):
-            walk_pw(child)
-
-    for s in playwright.get("suites", []):
-        walk_pw(s)
-
-    sec_rows = [[c["id"], "API Security", "PASS" if c["passed"] else "FAIL", f"HTTP {c['http_status']} — {c['name']}"] for c in sec_api.get("checks", [])]
-    sec_rows.extend([[f["id"], f"Static ({f['area']})", f["severity"], f"{f['file']}: {f['finding']}"] for f in sec_static.get("findings", [])])
-
-    perf_rows = [
-        [r["target"], r["requests"], r["concurrency"], r["avg_ms"], r["p95_ms"], r["throughput_rps"], r["error_rate_pct"]]
-        for r in perf.get("results", [])
-    ]
-
     outputs = [
         create_category_workbook(
             master["Mobile Application Testing"],
             "Mobile Application Testing",
             "Mobile_Application_Testing_Report.xlsx",
-            "Mobile Application (Appium) Report",
-            ["Check", "Status", "Duration (ms)", "Details"],
-            mob_rows,
+            "Mobile Application (Node.js Appium)",
+            load_json(ROOT / "testing/mobile/reports/appium_node_report.json"),
         ),
         create_category_workbook(
             master["Website Testing"],
             "Website Testing",
             "Website_Testing_Report.xlsx",
-            "Website (Selenium) Report",
-            ["Test Case", "Status", "Duration (ms)", "Details"],
-            web_rows,
+            "Website (Node.js Selenium)",
+            load_json(ROOT / "testing/website/reports/selenium_node_report.json"),
         ),
         create_category_workbook(
             master["Security Testing"],
             "Security Testing",
             "Security_Testing_Report.xlsx",
-            "Security & Vulnerability Report",
-            ["ID", "Category", "Status / Severity", "Evidence & Finding"],
-            sec_rows,
+            "Security / Vulnerability (Node.js)",
+            load_json(ROOT / "testing/security/reports/security_node_report.json"),
         ),
         create_category_workbook(
             master["Load and Performance Testing"],
             "Load and Performance Testing",
             "Load_and_Performance_Testing_Report.xlsx",
-            "Load & Performance Benchmark Report",
-            ["Target", "Requests", "Concurrency (VUs)", "Avg (ms)", "p95 (ms)", "Throughput (req/s)", "Error Rate (%)"],
-            perf_rows,
+            "Load & Performance (Node.js)",
+            load_json(ROOT / "testing/performance/reports/load_node_report.json"),
         ),
     ]
 

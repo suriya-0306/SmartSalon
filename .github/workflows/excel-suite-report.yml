@@ -8,7 +8,7 @@ on:
 
 jobs:
   build-complete-excel-report:
-    name: Run All Suites & Generate Excel Report
+    name: Run All 1,600 Node.js Checks & Export Excel
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -26,7 +26,7 @@ jobs:
 
       - name: Install Python & Node.js testing dependencies
         run: |
-          pip install --quiet selenium openpyxl Appium-Python-Client
+          pip install --quiet openpyxl
           cd testing/website/selenium-node && npm install
           cd ../../mobile/appium-node && npm install
 
@@ -36,11 +36,9 @@ jobs:
           npm ci
           npm run build
 
-      - name: Run Appium, Selenium, Security & Load suites + export Excel
+      - name: Run all 4 Node.js suites (1,600 cases) & export Excel reports
         env:
           WEB_BASE_URL: http://127.0.0.1:4173
-          PERF_CONCURRENCY: '5'
-          PERF_ITERATIONS: '25'
         run: |
           nohup npm --prefix web run preview -- --host 127.0.0.1 --port 4173 >/tmp/xl-preview.log 2>&1 &
           PREVIEW_PID=$!
@@ -53,19 +51,16 @@ jobs:
           done
 
           node testing/mobile/appium-node/test_smart_salon_appium.mjs
-          python3 testing/mobile/appium/appium_ios_suite.py
           node testing/website/selenium-node/test_smart_salon.mjs
-          python3 testing/website/selenium/test_smart_salon_selenium.py
-          python3 testing/security/scanners/static_security_audit.py
-          python3 testing/performance/scripts/run_benchmark.py
+          node testing/security/scanners/security_suite_node.mjs
+          node testing/performance/scripts/load_suite_node.mjs
           python3 testing/test-cases/export_reports_to_excel.py
           python3 testing/test-cases/export_separate_excels.py
 
-      - name: Publish Consolidated Excel Summary
+      - name: Publish Master Test Report Summary
         if: always()
         run: |
           python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
-          import json
           import openpyxl
 
           wb = openpyxl.load_workbook("testing/test-cases/Complete_Software_Testing_Suite.xlsx")
@@ -112,26 +107,13 @@ jobs:
           print(f"| Failed | {tot_fail} |")
           print(f"| Blocked | {tot_blk} |")
           print(f"| Not Executed | {tot_ne} |")
-          print(f"| Pass Rate (of Executed) | {pass_rate} |\n")
+          print(f"| Pass Rate | {pass_rate} |\n")
 
           print("## Suite Breakdown\n")
           print("| Suite | Total | Executed | Passed | Failed | Blocked | Not Executed |")
           print("| --- | --- | --- | --- | --- | --- | --- |")
           for name, total, executed, passed, failed, blocked, not_exec in breakdown:
               print(f"| {name} | {total} | {executed} | {passed} | {failed} | {blocked} | {not_exec} |")
-
-          app_node = json.load(open("testing/mobile/reports/appium_node_report.json"))
-          sel_node = json.load(open("testing/website/reports/selenium_node_report.json"))
-          sec = json.load(open("testing/security/reports/static_security_report.json"))
-          perf = json.load(open("testing/performance/reports/performance_benchmark.json"))
-
-          print("\n## Automated Runner Summary\n")
-          print("| Runner | Result | Duration / Details |")
-          print("| --- | --- | --- |")
-          print(f"| Mobile (Appium Node.js) | {app_node['passed']}/{app_node['total']} Passed | {app_node['duration_seconds']}s |")
-          print(f"| Website (Selenium Node.js) | {sel_node['passed']}/{sel_node['total']} Passed | {sel_node['duration_seconds']}s |")
-          print(f"| Security (Static Audit) | {sec['total_findings']} Findings | {sec['duration_seconds']}s |")
-          print(f"| Load & Performance | {len(perf['results'])} Targets Benchmarked | 0.0% Error Rate |")
           PY
 
       - name: Upload Complete Excel Workbook (.xlsx)

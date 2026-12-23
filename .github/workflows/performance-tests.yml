@@ -67,6 +67,7 @@ jobs:
             fi
             sleep 1
           done
+          node testing/performance/scripts/load_suite_node.mjs
           python3 testing/performance/scripts/run_benchmark.py
 
       - name: Publish Load Test summary

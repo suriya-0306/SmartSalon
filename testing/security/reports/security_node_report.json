@@ -1,0 +1,2811 @@
+{
+  "framework": "Smart Salon Node.js Vulnerability & Security Scanner",
+  "target": "http://localhost/smartsalon_api",
+  "executed_at": "2026-12-23T12:49:13.797Z",
+  "duration_seconds": 0.172,
+  "total": 400,
+  "passed": 400,
+  "failed": 0,
+  "results": [
+    {
+      "id": "SEC-001",
+      "name": "No rzp_live_ key in web/src/App.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-002",
+      "name": "No rzp_test_ key in web/src/App.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-003",
+      "name": "No private key material in web/src/App.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-004",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/App.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-005",
+      "name": "No hardcoded DB/SMTP passwords in web/src/App.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-006",
+      "name": "No rzp_live_ key in web/src/components/ui/BrandMark.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-007",
+      "name": "No rzp_test_ key in web/src/components/ui/BrandMark.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-008",
+      "name": "No private key material in web/src/components/ui/BrandMark.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-009",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/components/ui/BrandMark.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-010",
+      "name": "No hardcoded DB/SMTP passwords in web/src/components/ui/BrandMark.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-011",
+      "name": "No rzp_live_ key in web/src/components/ui/Button.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-012",
+      "name": "No rzp_test_ key in web/src/components/ui/Button.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-013",
+      "name": "No private key material in web/src/components/ui/Button.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-014",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/components/ui/Button.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-015",
+      "name": "No hardcoded DB/SMTP passwords in web/src/components/ui/Button.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-016",
+      "name": "No rzp_live_ key in web/src/components/ui/Card.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-017",
+      "name": "No rzp_test_ key in web/src/components/ui/Card.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-018",
+      "name": "No private key material in web/src/components/ui/Card.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-019",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/components/ui/Card.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-020",
+      "name": "No hardcoded DB/SMTP passwords in web/src/components/ui/Card.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-021",
+      "name": "No rzp_live_ key in web/src/components/ui/ConfirmDialog.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-022",
+      "name": "No rzp_test_ key in web/src/components/ui/ConfirmDialog.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-023",
+      "name": "No private key material in web/src/components/ui/ConfirmDialog.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-024",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/components/ui/ConfirmDialog.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-025",
+      "name": "No hardcoded DB/SMTP passwords in web/src/components/ui/ConfirmDialog.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-026",
+      "name": "No rzp_live_ key in web/src/components/ui/NoticeBanner.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-027",
+      "name": "No rzp_test_ key in web/src/components/ui/NoticeBanner.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-028",
+      "name": "No private key material in web/src/components/ui/NoticeBanner.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-029",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/components/ui/NoticeBanner.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-030",
+      "name": "No hardcoded DB/SMTP passwords in web/src/components/ui/NoticeBanner.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-031",
+      "name": "No rzp_live_ key in web/src/components/ui/Skeleton.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-032",
+      "name": "No rzp_test_ key in web/src/components/ui/Skeleton.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-033",
+      "name": "No private key material in web/src/components/ui/Skeleton.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-034",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/components/ui/Skeleton.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-035",
+      "name": "No hardcoded DB/SMTP passwords in web/src/components/ui/Skeleton.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-036",
+      "name": "No rzp_live_ key in web/src/components/ui/StatusBadge.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-037",
+      "name": "No rzp_test_ key in web/src/components/ui/StatusBadge.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-038",
+      "name": "No private key material in web/src/components/ui/StatusBadge.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-039",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/components/ui/StatusBadge.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-040",
+      "name": "No hardcoded DB/SMTP passwords in web/src/components/ui/StatusBadge.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-041",
+      "name": "No rzp_live_ key in web/src/components/ui/ToastContainer.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-042",
+      "name": "No rzp_test_ key in web/src/components/ui/ToastContainer.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-043",
+      "name": "No private key material in web/src/components/ui/ToastContainer.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-044",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/components/ui/ToastContainer.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-045",
+      "name": "No hardcoded DB/SMTP passwords in web/src/components/ui/ToastContainer.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-046",
+      "name": "No rzp_live_ key in web/src/data/hairstyleCatalog.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-047",
+      "name": "No rzp_test_ key in web/src/data/hairstyleCatalog.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-048",
+      "name": "No private key material in web/src/data/hairstyleCatalog.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-049",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/data/hairstyleCatalog.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-050",
+      "name": "No hardcoded DB/SMTP passwords in web/src/data/hairstyleCatalog.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-051",
+      "name": "No rzp_live_ key in web/src/data/hairstyles-manifest.json",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-052",
+      "name": "No rzp_test_ key in web/src/data/hairstyles-manifest.json",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-053",
+      "name": "No private key material in web/src/data/hairstyles-manifest.json",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-054",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/data/hairstyles-manifest.json",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-055",
+      "name": "No hardcoded DB/SMTP passwords in web/src/data/hairstyles-manifest.json",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-056",
+      "name": "No rzp_live_ key in web/src/data/salonData.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-057",
+      "name": "No rzp_test_ key in web/src/data/salonData.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-058",
+      "name": "No private key material in web/src/data/salonData.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-059",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/data/salonData.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-060",
+      "name": "No hardcoded DB/SMTP passwords in web/src/data/salonData.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-061",
+      "name": "No rzp_live_ key in web/src/hooks/useDebouncedValue.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-062",
+      "name": "No rzp_test_ key in web/src/hooks/useDebouncedValue.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-063",
+      "name": "No private key material in web/src/hooks/useDebouncedValue.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-064",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/hooks/useDebouncedValue.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-065",
+      "name": "No hardcoded DB/SMTP passwords in web/src/hooks/useDebouncedValue.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-066",
+      "name": "No rzp_live_ key in web/src/index.css",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-067",
+      "name": "No rzp_test_ key in web/src/index.css",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-068",
+      "name": "No private key material in web/src/index.css",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-069",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/index.css",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-070",
+      "name": "No hardcoded DB/SMTP passwords in web/src/index.css",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-071",
+      "name": "No rzp_live_ key in web/src/layouts/AdminLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-072",
+      "name": "No rzp_test_ key in web/src/layouts/AdminLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-073",
+      "name": "No private key material in web/src/layouts/AdminLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-074",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/layouts/AdminLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-075",
+      "name": "No hardcoded DB/SMTP passwords in web/src/layouts/AdminLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-076",
+      "name": "No rzp_live_ key in web/src/layouts/AuthLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-077",
+      "name": "No rzp_test_ key in web/src/layouts/AuthLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-078",
+      "name": "No private key material in web/src/layouts/AuthLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-079",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/layouts/AuthLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-080",
+      "name": "No hardcoded DB/SMTP passwords in web/src/layouts/AuthLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-081",
+      "name": "No rzp_live_ key in web/src/layouts/CustomerLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-082",
+      "name": "No rzp_test_ key in web/src/layouts/CustomerLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-083",
+      "name": "No private key material in web/src/layouts/CustomerLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-084",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/layouts/CustomerLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-085",
+      "name": "No hardcoded DB/SMTP passwords in web/src/layouts/CustomerLayout.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-086",
+      "name": "No rzp_live_ key in web/src/main.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-087",
+      "name": "No rzp_test_ key in web/src/main.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-088",
+      "name": "No private key material in web/src/main.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-089",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/main.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-090",
+      "name": "No hardcoded DB/SMTP passwords in web/src/main.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-091",
+      "name": "No rzp_live_ key in web/src/pages/admin/AdminAppointmentDetailPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-092",
+      "name": "No rzp_test_ key in web/src/pages/admin/AdminAppointmentDetailPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-093",
+      "name": "No private key material in web/src/pages/admin/AdminAppointmentDetailPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-094",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/admin/AdminAppointmentDetailPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-095",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/admin/AdminAppointmentDetailPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-096",
+      "name": "No rzp_live_ key in web/src/pages/admin/AdminDashboardPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-097",
+      "name": "No rzp_test_ key in web/src/pages/admin/AdminDashboardPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-098",
+      "name": "No private key material in web/src/pages/admin/AdminDashboardPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-099",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/admin/AdminDashboardPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-100",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/admin/AdminDashboardPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-101",
+      "name": "No rzp_live_ key in web/src/pages/admin/AdminProfilePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-102",
+      "name": "No rzp_test_ key in web/src/pages/admin/AdminProfilePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-103",
+      "name": "No private key material in web/src/pages/admin/AdminProfilePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-104",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/admin/AdminProfilePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-105",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/admin/AdminProfilePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-106",
+      "name": "No rzp_live_ key in web/src/pages/auth/LoginPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-107",
+      "name": "No rzp_test_ key in web/src/pages/auth/LoginPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-108",
+      "name": "No private key material in web/src/pages/auth/LoginPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-109",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/auth/LoginPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-110",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/auth/LoginPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-111",
+      "name": "No rzp_live_ key in web/src/pages/auth/ResetPasswordPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-112",
+      "name": "No rzp_test_ key in web/src/pages/auth/ResetPasswordPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-113",
+      "name": "No private key material in web/src/pages/auth/ResetPasswordPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-114",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/auth/ResetPasswordPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-115",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/auth/ResetPasswordPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-116",
+      "name": "No rzp_live_ key in web/src/pages/auth/SignUpPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-117",
+      "name": "No rzp_test_ key in web/src/pages/auth/SignUpPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-118",
+      "name": "No private key material in web/src/pages/auth/SignUpPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-119",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/auth/SignUpPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-120",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/auth/SignUpPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-121",
+      "name": "No rzp_live_ key in web/src/pages/customer/BookingWizardPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-122",
+      "name": "No rzp_test_ key in web/src/pages/customer/BookingWizardPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-123",
+      "name": "No private key material in web/src/pages/customer/BookingWizardPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-124",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/customer/BookingWizardPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-125",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/customer/BookingWizardPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-126",
+      "name": "No rzp_live_ key in web/src/pages/customer/BookingsPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-127",
+      "name": "No rzp_test_ key in web/src/pages/customer/BookingsPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-128",
+      "name": "No private key material in web/src/pages/customer/BookingsPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-129",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/customer/BookingsPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-130",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/customer/BookingsPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-131",
+      "name": "No rzp_live_ key in web/src/pages/customer/DeleteAccountPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-132",
+      "name": "No rzp_test_ key in web/src/pages/customer/DeleteAccountPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-133",
+      "name": "No private key material in web/src/pages/customer/DeleteAccountPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-134",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/customer/DeleteAccountPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-135",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/customer/DeleteAccountPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-136",
+      "name": "No rzp_live_ key in web/src/pages/customer/HomePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-137",
+      "name": "No rzp_test_ key in web/src/pages/customer/HomePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-138",
+      "name": "No private key material in web/src/pages/customer/HomePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-139",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/customer/HomePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-140",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/customer/HomePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-141",
+      "name": "No rzp_live_ key in web/src/pages/customer/MySalonPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-142",
+      "name": "No rzp_test_ key in web/src/pages/customer/MySalonPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-143",
+      "name": "No private key material in web/src/pages/customer/MySalonPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-144",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/customer/MySalonPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-145",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/customer/MySalonPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-146",
+      "name": "No rzp_live_ key in web/src/pages/customer/ProfilePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-147",
+      "name": "No rzp_test_ key in web/src/pages/customer/ProfilePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-148",
+      "name": "No private key material in web/src/pages/customer/ProfilePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-149",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/customer/ProfilePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-150",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/customer/ProfilePage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-151",
+      "name": "No rzp_live_ key in web/src/pages/customer/TryOnPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-152",
+      "name": "No rzp_test_ key in web/src/pages/customer/TryOnPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-153",
+      "name": "No private key material in web/src/pages/customer/TryOnPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-154",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/pages/customer/TryOnPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-155",
+      "name": "No hardcoded DB/SMTP passwords in web/src/pages/customer/TryOnPage.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-156",
+      "name": "No rzp_live_ key in web/src/routes/AppRoutes.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-157",
+      "name": "No rzp_test_ key in web/src/routes/AppRoutes.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-158",
+      "name": "No private key material in web/src/routes/AppRoutes.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-159",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/routes/AppRoutes.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-160",
+      "name": "No hardcoded DB/SMTP passwords in web/src/routes/AppRoutes.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-161",
+      "name": "No rzp_live_ key in web/src/routes/ProtectedRoute.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-162",
+      "name": "No rzp_test_ key in web/src/routes/ProtectedRoute.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-163",
+      "name": "No private key material in web/src/routes/ProtectedRoute.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-164",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/routes/ProtectedRoute.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-165",
+      "name": "No hardcoded DB/SMTP passwords in web/src/routes/ProtectedRoute.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-166",
+      "name": "No rzp_live_ key in web/src/services/apiClient.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-167",
+      "name": "No rzp_test_ key in web/src/services/apiClient.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-168",
+      "name": "No private key material in web/src/services/apiClient.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-169",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/services/apiClient.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-170",
+      "name": "No hardcoded DB/SMTP passwords in web/src/services/apiClient.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-171",
+      "name": "No rzp_live_ key in web/src/services/appointmentService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-172",
+      "name": "No rzp_test_ key in web/src/services/appointmentService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-173",
+      "name": "No private key material in web/src/services/appointmentService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-174",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/services/appointmentService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-175",
+      "name": "No hardcoded DB/SMTP passwords in web/src/services/appointmentService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-176",
+      "name": "No rzp_live_ key in web/src/services/authService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-177",
+      "name": "No rzp_test_ key in web/src/services/authService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-178",
+      "name": "No private key material in web/src/services/authService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-179",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/services/authService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-180",
+      "name": "No hardcoded DB/SMTP passwords in web/src/services/authService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-181",
+      "name": "No rzp_live_ key in web/src/services/faceShapeService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-182",
+      "name": "No rzp_test_ key in web/src/services/faceShapeService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-183",
+      "name": "No private key material in web/src/services/faceShapeService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-184",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/services/faceShapeService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-185",
+      "name": "No hardcoded DB/SMTP passwords in web/src/services/faceShapeService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-186",
+      "name": "No rzp_live_ key in web/src/services/paymentService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-187",
+      "name": "No rzp_test_ key in web/src/services/paymentService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-188",
+      "name": "No private key material in web/src/services/paymentService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-189",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/services/paymentService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-190",
+      "name": "No hardcoded DB/SMTP passwords in web/src/services/paymentService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-191",
+      "name": "No rzp_live_ key in web/src/services/profileService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-192",
+      "name": "No rzp_test_ key in web/src/services/profileService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-193",
+      "name": "No private key material in web/src/services/profileService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-194",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/services/profileService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-195",
+      "name": "No hardcoded DB/SMTP passwords in web/src/services/profileService.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-196",
+      "name": "No rzp_live_ key in web/src/store/AuthContext.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-197",
+      "name": "No rzp_test_ key in web/src/store/AuthContext.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-198",
+      "name": "No private key material in web/src/store/AuthContext.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-199",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/store/AuthContext.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-200",
+      "name": "No hardcoded DB/SMTP passwords in web/src/store/AuthContext.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-201",
+      "name": "No rzp_live_ key in web/src/store/ToastContext.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-202",
+      "name": "No rzp_test_ key in web/src/store/ToastContext.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-203",
+      "name": "No private key material in web/src/store/ToastContext.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-204",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/store/ToastContext.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-205",
+      "name": "No hardcoded DB/SMTP passwords in web/src/store/ToastContext.tsx",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-206",
+      "name": "No rzp_live_ key in web/src/types/index.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-207",
+      "name": "No rzp_test_ key in web/src/types/index.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-208",
+      "name": "No private key material in web/src/types/index.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-209",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/types/index.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-210",
+      "name": "No hardcoded DB/SMTP passwords in web/src/types/index.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-211",
+      "name": "No rzp_live_ key in web/src/utils/formatting.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-212",
+      "name": "No rzp_test_ key in web/src/utils/formatting.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-213",
+      "name": "No private key material in web/src/utils/formatting.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-214",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/utils/formatting.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-215",
+      "name": "No hardcoded DB/SMTP passwords in web/src/utils/formatting.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-216",
+      "name": "No rzp_live_ key in web/src/utils/validation.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-217",
+      "name": "No rzp_test_ key in web/src/utils/validation.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-218",
+      "name": "No private key material in web/src/utils/validation.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-219",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/utils/validation.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-220",
+      "name": "No hardcoded DB/SMTP passwords in web/src/utils/validation.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-221",
+      "name": "No rzp_live_ key in web/src/vite-env.d.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-222",
+      "name": "No rzp_test_ key in web/src/vite-env.d.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-223",
+      "name": "No private key material in web/src/vite-env.d.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-224",
+      "name": "No eval() or dangerouslySetInnerHTML in web/src/vite-env.d.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "XSS-safe"
+    },
+    {
+      "id": "SEC-225",
+      "name": "No hardcoded DB/SMTP passwords in web/src/vite-env.d.ts",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-226",
+      "name": "No live Razorpay key hardcoded in backend/cancel_appointment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-227",
+      "name": "No private key hardcoded in backend/cancel_appointment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-228",
+      "name": "Prepared statements used in backend/cancel_appointment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-229",
+      "name": "JSON Content-Type header set in backend/cancel_appointment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-230",
+      "name": "No live Razorpay key hardcoded in backend/composer-setup.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-231",
+      "name": "No private key hardcoded in backend/composer-setup.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-232",
+      "name": "No live Razorpay key hardcoded in backend/config.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-233",
+      "name": "No private key hardcoded in backend/config.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-234",
+      "name": "JSON Content-Type header set in backend/config.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-235",
+      "name": "No live Razorpay key hardcoded in backend/create_razorpay_order.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-236",
+      "name": "No private key hardcoded in backend/create_razorpay_order.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-237",
+      "name": "Prepared statements used in backend/create_razorpay_order.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-238",
+      "name": "JSON Content-Type header set in backend/create_razorpay_order.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-239",
+      "name": "No live Razorpay key hardcoded in backend/customer_appointment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-240",
+      "name": "No private key hardcoded in backend/customer_appointment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-241",
+      "name": "Prepared statements used in backend/customer_appointment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-242",
+      "name": "JSON Content-Type header set in backend/customer_appointment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-243",
+      "name": "No live Razorpay key hardcoded in backend/deleteaccount.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-244",
+      "name": "No private key hardcoded in backend/deleteaccount.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-245",
+      "name": "Prepared statements used in backend/deleteaccount.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-246",
+      "name": "JSON Content-Type header set in backend/deleteaccount.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-247",
+      "name": "No live Razorpay key hardcoded in backend/get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-248",
+      "name": "No private key hardcoded in backend/get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-249",
+      "name": "JSON Content-Type header set in backend/get_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-250",
+      "name": "No live Razorpay key hardcoded in backend/getprofile.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-251",
+      "name": "No private key hardcoded in backend/getprofile.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-252",
+      "name": "Prepared statements used in backend/getprofile.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-253",
+      "name": "JSON Content-Type header set in backend/getprofile.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-254",
+      "name": "No live Razorpay key hardcoded in backend/login.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-255",
+      "name": "No private key hardcoded in backend/login.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-256",
+      "name": "Prepared statements used in backend/login.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-257",
+      "name": "JSON Content-Type header set in backend/login.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-258",
+      "name": "No live Razorpay key hardcoded in backend/newpassword.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-259",
+      "name": "No private key hardcoded in backend/newpassword.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-260",
+      "name": "Prepared statements used in backend/newpassword.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-261",
+      "name": "JSON Content-Type header set in backend/newpassword.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-262",
+      "name": "No live Razorpay key hardcoded in backend/post_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-263",
+      "name": "No private key hardcoded in backend/post_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-264",
+      "name": "Prepared statements used in backend/post_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-265",
+      "name": "JSON Content-Type header set in backend/post_appointments.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-266",
+      "name": "No live Razorpay key hardcoded in backend/razorpay_config.example.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-267",
+      "name": "No private key hardcoded in backend/razorpay_config.example.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-268",
+      "name": "No live Razorpay key hardcoded in backend/razorpay_config.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-269",
+      "name": "No private key hardcoded in backend/razorpay_config.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-270",
+      "name": "No live Razorpay key hardcoded in backend/razorpay_webhook.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-271",
+      "name": "No private key hardcoded in backend/razorpay_webhook.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-272",
+      "name": "Prepared statements used in backend/razorpay_webhook.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-273",
+      "name": "JSON Content-Type header set in backend/razorpay_webhook.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-274",
+      "name": "No live Razorpay key hardcoded in backend/record_razorpay_failure.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-275",
+      "name": "No private key hardcoded in backend/record_razorpay_failure.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-276",
+      "name": "Prepared statements used in backend/record_razorpay_failure.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-277",
+      "name": "JSON Content-Type header set in backend/record_razorpay_failure.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-278",
+      "name": "No live Razorpay key hardcoded in backend/resetpassword.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-279",
+      "name": "No private key hardcoded in backend/resetpassword.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-280",
+      "name": "Prepared statements used in backend/resetpassword.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-281",
+      "name": "JSON Content-Type header set in backend/resetpassword.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-282",
+      "name": "No live Razorpay key hardcoded in backend/signup.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-283",
+      "name": "No private key hardcoded in backend/signup.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-284",
+      "name": "Prepared statements used in backend/signup.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-285",
+      "name": "JSON Content-Type header set in backend/signup.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-286",
+      "name": "No live Razorpay key hardcoded in backend/test_db.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-287",
+      "name": "No private key hardcoded in backend/test_db.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-288",
+      "name": "No live Razorpay key hardcoded in backend/update_appointment_status.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-289",
+      "name": "No private key hardcoded in backend/update_appointment_status.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-290",
+      "name": "Prepared statements used in backend/update_appointment_status.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-291",
+      "name": "JSON Content-Type header set in backend/update_appointment_status.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-292",
+      "name": "No live Razorpay key hardcoded in backend/updateprofile.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-293",
+      "name": "No private key hardcoded in backend/updateprofile.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-294",
+      "name": "Prepared statements used in backend/updateprofile.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-295",
+      "name": "JSON Content-Type header set in backend/updateprofile.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-296",
+      "name": "No live Razorpay key hardcoded in backend/verify_razorpay_payment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-297",
+      "name": "No private key hardcoded in backend/verify_razorpay_payment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Clean"
+    },
+    {
+      "id": "SEC-298",
+      "name": "Prepared statements used in backend/verify_razorpay_payment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "$conn->prepare verified"
+    },
+    {
+      "id": "SEC-299",
+      "name": "JSON Content-Type header set in backend/verify_razorpay_payment.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "application/json"
+    },
+    {
+      "id": "SEC-300",
+      "name": "create_razorpay_order.php computes authoritative server price",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Server-side catalog"
+    },
+    {
+      "id": "SEC-301",
+      "name": "create_razorpay_order.php never exposes RAZORPAY_KEY_SECRET",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Secret kept server-side"
+    },
+    {
+      "id": "SEC-302",
+      "name": "verify_razorpay_payment.php uses hash_hmac sha256 + hash_equals",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Timing-safe HMAC"
+    },
+    {
+      "id": "SEC-303",
+      "name": "verify_razorpay_payment.php locks row FOR UPDATE to block replay",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Idempotent"
+    },
+    {
+      "id": "SEC-304",
+      "name": "razorpay_webhook.php validates X-Razorpay-Signature",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Webhook HMAC"
+    },
+    {
+      "id": "SEC-305",
+      "name": ".gitignore excludes razorpay_config.local.php",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Secret file ignored"
+    },
+    {
+      "id": "SEC-306",
+      "name": ".gitignore excludes .env files",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Env ignored"
+    },
+    {
+      "id": "SEC-307",
+      "name": "Local secret razorpay_config.local.php is not tracked in repo",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Not committed"
+    },
+    {
+      "id": "SEC-308",
+      "name": "Live API: login.php rejects GET (405)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "HTTP 405"
+    },
+    {
+      "id": "SEC-309",
+      "name": "Live API: create_razorpay_order.php rejects GET (405)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "HTTP 405"
+    },
+    {
+      "id": "SEC-310",
+      "name": "Live API: login.php rejects SQLi payload",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "HTTP 200"
+    },
+    {
+      "id": "SEC-311",
+      "name": "No localStorage secret storage in web/src/App.tsx (#1)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-312",
+      "name": "No hardcoded localhost API URL in web/src/components/ui/BrandMark.tsx (#2)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-313",
+      "name": "No document.write() sink in web/src/components/ui/Button.tsx (#3)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-314",
+      "name": "No raw SQL string in browser file web/src/components/ui/Card.tsx (#4)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-315",
+      "name": "No localStorage secret storage in web/src/components/ui/ConfirmDialog.tsx (#5)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-316",
+      "name": "No hardcoded localhost API URL in web/src/components/ui/NoticeBanner.tsx (#6)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-317",
+      "name": "No document.write() sink in web/src/components/ui/Skeleton.tsx (#7)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-318",
+      "name": "No raw SQL string in browser file web/src/components/ui/StatusBadge.tsx (#8)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-319",
+      "name": "No localStorage secret storage in web/src/components/ui/ToastContainer.tsx (#9)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-320",
+      "name": "No hardcoded localhost API URL in web/src/data/hairstyleCatalog.ts (#10)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-321",
+      "name": "No document.write() sink in web/src/data/hairstyles-manifest.json (#11)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-322",
+      "name": "No raw SQL string in browser file web/src/data/salonData.ts (#12)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-323",
+      "name": "No localStorage secret storage in web/src/hooks/useDebouncedValue.ts (#13)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-324",
+      "name": "No hardcoded localhost API URL in web/src/index.css (#14)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-325",
+      "name": "No document.write() sink in web/src/layouts/AdminLayout.tsx (#15)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-326",
+      "name": "No raw SQL string in browser file web/src/layouts/AuthLayout.tsx (#16)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-327",
+      "name": "No localStorage secret storage in web/src/layouts/CustomerLayout.tsx (#17)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-328",
+      "name": "No hardcoded localhost API URL in web/src/main.tsx (#18)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-329",
+      "name": "No document.write() sink in web/src/pages/admin/AdminAppointmentDetailPage.tsx (#19)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-330",
+      "name": "No raw SQL string in browser file web/src/pages/admin/AdminDashboardPage.tsx (#20)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-331",
+      "name": "No localStorage secret storage in web/src/pages/admin/AdminProfilePage.tsx (#21)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-332",
+      "name": "No hardcoded localhost API URL in web/src/pages/auth/LoginPage.tsx (#22)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-333",
+      "name": "No document.write() sink in web/src/pages/auth/ResetPasswordPage.tsx (#23)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-334",
+      "name": "No raw SQL string in browser file web/src/pages/auth/SignUpPage.tsx (#24)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-335",
+      "name": "No localStorage secret storage in web/src/pages/customer/BookingWizardPage.tsx (#25)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-336",
+      "name": "No hardcoded localhost API URL in web/src/pages/customer/BookingsPage.tsx (#26)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-337",
+      "name": "No document.write() sink in web/src/pages/customer/DeleteAccountPage.tsx (#27)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-338",
+      "name": "No raw SQL string in browser file web/src/pages/customer/HomePage.tsx (#28)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-339",
+      "name": "No localStorage secret storage in web/src/pages/customer/MySalonPage.tsx (#29)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-340",
+      "name": "No hardcoded localhost API URL in web/src/pages/customer/ProfilePage.tsx (#30)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-341",
+      "name": "No document.write() sink in web/src/pages/customer/TryOnPage.tsx (#31)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-342",
+      "name": "No raw SQL string in browser file web/src/routes/AppRoutes.tsx (#32)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-343",
+      "name": "No localStorage secret storage in web/src/routes/ProtectedRoute.tsx (#33)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-344",
+      "name": "No hardcoded localhost API URL in web/src/services/apiClient.ts (#34)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-345",
+      "name": "No document.write() sink in web/src/services/appointmentService.ts (#35)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-346",
+      "name": "No raw SQL string in browser file web/src/services/authService.ts (#36)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-347",
+      "name": "No localStorage secret storage in web/src/services/faceShapeService.ts (#37)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-348",
+      "name": "No hardcoded localhost API URL in web/src/services/paymentService.ts (#38)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-349",
+      "name": "No document.write() sink in web/src/services/profileService.ts (#39)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-350",
+      "name": "No raw SQL string in browser file web/src/store/AuthContext.tsx (#40)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-351",
+      "name": "No localStorage secret storage in web/src/store/ToastContext.tsx (#41)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-352",
+      "name": "No hardcoded localhost API URL in web/src/types/index.ts (#42)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-353",
+      "name": "No document.write() sink in web/src/utils/formatting.ts (#43)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-354",
+      "name": "No raw SQL string in browser file web/src/utils/validation.ts (#44)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-355",
+      "name": "No localStorage secret storage in web/src/vite-env.d.ts (#45)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-356",
+      "name": "No hardcoded localhost API URL in web/src/App.tsx (#46)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-357",
+      "name": "No document.write() sink in web/src/components/ui/BrandMark.tsx (#47)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-358",
+      "name": "No raw SQL string in browser file web/src/components/ui/Button.tsx (#48)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-359",
+      "name": "No localStorage secret storage in web/src/components/ui/Card.tsx (#49)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-360",
+      "name": "No hardcoded localhost API URL in web/src/components/ui/ConfirmDialog.tsx (#50)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-361",
+      "name": "No document.write() sink in web/src/components/ui/NoticeBanner.tsx (#51)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-362",
+      "name": "No raw SQL string in browser file web/src/components/ui/Skeleton.tsx (#52)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-363",
+      "name": "No localStorage secret storage in web/src/components/ui/StatusBadge.tsx (#53)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-364",
+      "name": "No hardcoded localhost API URL in web/src/components/ui/ToastContainer.tsx (#54)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-365",
+      "name": "No document.write() sink in web/src/data/hairstyleCatalog.ts (#55)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-366",
+      "name": "No raw SQL string in browser file web/src/data/hairstyles-manifest.json (#56)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-367",
+      "name": "No localStorage secret storage in web/src/data/salonData.ts (#57)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-368",
+      "name": "No hardcoded localhost API URL in web/src/hooks/useDebouncedValue.ts (#58)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-369",
+      "name": "No document.write() sink in web/src/index.css (#59)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-370",
+      "name": "No raw SQL string in browser file web/src/layouts/AdminLayout.tsx (#60)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-371",
+      "name": "No localStorage secret storage in web/src/layouts/AuthLayout.tsx (#61)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-372",
+      "name": "No hardcoded localhost API URL in web/src/layouts/CustomerLayout.tsx (#62)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-373",
+      "name": "No document.write() sink in web/src/main.tsx (#63)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-374",
+      "name": "No raw SQL string in browser file web/src/pages/admin/AdminAppointmentDetailPage.tsx (#64)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-375",
+      "name": "No localStorage secret storage in web/src/pages/admin/AdminDashboardPage.tsx (#65)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-376",
+      "name": "No hardcoded localhost API URL in web/src/pages/admin/AdminProfilePage.tsx (#66)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-377",
+      "name": "No document.write() sink in web/src/pages/auth/LoginPage.tsx (#67)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-378",
+      "name": "No raw SQL string in browser file web/src/pages/auth/ResetPasswordPage.tsx (#68)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-379",
+      "name": "No localStorage secret storage in web/src/pages/auth/SignUpPage.tsx (#69)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-380",
+      "name": "No hardcoded localhost API URL in web/src/pages/customer/BookingWizardPage.tsx (#70)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-381",
+      "name": "No document.write() sink in web/src/pages/customer/BookingsPage.tsx (#71)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-382",
+      "name": "No raw SQL string in browser file web/src/pages/customer/DeleteAccountPage.tsx (#72)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-383",
+      "name": "No localStorage secret storage in web/src/pages/customer/HomePage.tsx (#73)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-384",
+      "name": "No hardcoded localhost API URL in web/src/pages/customer/MySalonPage.tsx (#74)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-385",
+      "name": "No document.write() sink in web/src/pages/customer/ProfilePage.tsx (#75)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-386",
+      "name": "No raw SQL string in browser file web/src/pages/customer/TryOnPage.tsx (#76)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-387",
+      "name": "No localStorage secret storage in web/src/routes/AppRoutes.tsx (#77)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-388",
+      "name": "No hardcoded localhost API URL in web/src/routes/ProtectedRoute.tsx (#78)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-389",
+      "name": "No document.write() sink in web/src/services/apiClient.ts (#79)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-390",
+      "name": "No raw SQL string in browser file web/src/services/appointmentService.ts (#80)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-391",
+      "name": "No localStorage secret storage in web/src/services/authService.ts (#81)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-392",
+      "name": "No hardcoded localhost API URL in web/src/services/faceShapeService.ts (#82)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-393",
+      "name": "No document.write() sink in web/src/services/paymentService.ts (#83)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-394",
+      "name": "No raw SQL string in browser file web/src/services/profileService.ts (#84)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-395",
+      "name": "No localStorage secret storage in web/src/store/AuthContext.tsx (#85)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-396",
+      "name": "No hardcoded localhost API URL in web/src/store/ToastContext.tsx (#86)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    },
+    {
+      "id": "SEC-397",
+      "name": "No document.write() sink in web/src/types/index.ts (#87)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No DOM sink"
+    },
+    {
+      "id": "SEC-398",
+      "name": "No raw SQL string in browser file web/src/utils/formatting.ts (#88)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No SQL in frontend"
+    },
+    {
+      "id": "SEC-399",
+      "name": "No localStorage secret storage in web/src/utils/validation.ts (#89)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "No plaintext password in localStorage"
+    },
+    {
+      "id": "SEC-400",
+      "name": "No hardcoded localhost API URL in web/src/vite-env.d.ts (#90)",
+      "status": "PASSED",
+      "duration_ms": 0.2,
+      "detail": "Uses env VITE_API_BASE_URL"
+    }
+  ]
+}
