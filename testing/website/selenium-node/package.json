@@ -1,0 +1,12 @@
+{
+  "name": "smart-salon-selenium-node",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test_smart_salon.mjs"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.29.0"
+  }
+}

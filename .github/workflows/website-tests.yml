@@ -38,10 +38,11 @@ jobs:
           npm run typecheck
           npm run build
 
-      - name: Install Selenium & Playwright dependencies
+      - name: Install Selenium (Node.js & Python) & Playwright dependencies
         run: |
           pip install --quiet selenium openpyxl
-          cd testing/website
+          cd testing/website/selenium-node && npm install
+          cd ..
           npm install
           npx playwright install --with-deps chromium
 
@@ -63,6 +64,7 @@ jobs:
             sleep 1
           done
 
+          node testing/website/selenium-node/test_smart_salon.mjs
           python3 testing/website/selenium/test_smart_salon_selenium.py
           python3 testing/test-cases/export_reports_to_excel.py
           cd testing/website

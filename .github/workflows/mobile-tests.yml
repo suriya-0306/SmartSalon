@@ -25,11 +25,15 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install Appium Python client
-        run: pip install --quiet Appium-Python-Client
+      - name: Install Appium Node.js (WebdriverIO) & Python dependencies
+        run: |
+          pip install --quiet Appium-Python-Client
+          cd testing/mobile/appium-node && npm install
 
-      - name: Run Appium capability & Swift UI locator suite
-        run: python3 testing/mobile/appium/appium_ios_suite.py
+      - name: Run Appium capability & Swift UI locator suites (Node.js & Python)
+        run: |
+          node testing/mobile/appium-node/test_smart_salon_appium.mjs
+          python3 testing/mobile/appium/appium_ios_suite.py
 
       - name: Publish Appium report summary
         if: always()

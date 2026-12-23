@@ -24,8 +24,11 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install Python testing dependencies
-        run: pip install --quiet selenium openpyxl Appium-Python-Client
+      - name: Install Python & Node.js testing dependencies
+        run: |
+          pip install --quiet selenium openpyxl Appium-Python-Client
+          cd testing/website/selenium-node && npm install
+          cd ../../mobile/appium-node && npm install
 
       - name: Build web app for Selenium & Load Testing
         working-directory: web
@@ -49,7 +52,9 @@ jobs:
             sleep 1
           done
 
+          node testing/mobile/appium-node/test_smart_salon_appium.mjs
           python3 testing/mobile/appium/appium_ios_suite.py
+          node testing/website/selenium-node/test_smart_salon.mjs
           python3 testing/website/selenium/test_smart_salon_selenium.py
           python3 testing/security/scanners/static_security_audit.py
           python3 testing/performance/scripts/run_benchmark.py

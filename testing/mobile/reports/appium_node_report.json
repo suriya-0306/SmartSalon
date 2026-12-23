@@ -1,0 +1,73 @@
+{
+  "framework": "Appium (Node.js WebdriverIO + XCUITest iOS)",
+  "mode": "Node.js Appium Capability & Swift Locator Verification",
+  "capabilities": {
+    "platformName": "iOS",
+    "appium:automationName": "XCUITest",
+    "appium:deviceName": "iPhone 17",
+    "appium:bundleId": "com.smartsalon.app",
+    "appium:noReset": true,
+    "appium:newCommandTimeout": 120
+  },
+  "executed_at": "2026-12-23T12:25:41.686Z",
+  "duration_seconds": 0.002,
+  "total": 9,
+  "passed": 9,
+  "failed": 0,
+  "results": [
+    {
+      "name": "NODE-APP-01 Appium XCUITest Capabilities Valid",
+      "status": "PASSED",
+      "duration_ms": 0.01,
+      "detail": "platform=iOS, driver=XCUITest"
+    },
+    {
+      "name": "NODE-APP-02 SplashScreen Brand Tagline",
+      "status": "PASSED",
+      "duration_ms": 0.38,
+      "detail": "Verified 'BEST STYLIST FOR YOU' in SplashScreen.swift"
+    },
+    {
+      "name": "NODE-APP-03 Login Screen CTA",
+      "status": "PASSED",
+      "duration_ms": 0.17,
+      "detail": "Verified 'Log In' in Login.swift"
+    },
+    {
+      "name": "NODE-APP-04 SignUp Create Account CTA",
+      "status": "PASSED",
+      "duration_ms": 0.17,
+      "detail": "Verified 'Create an Account' in SignUp.swift"
+    },
+    {
+      "name": "NODE-APP-05 MySalon Suriya Salon Title",
+      "status": "PASSED",
+      "duration_ms": 0.25,
+      "detail": "Verified 'Suriya Salon' in Customer/MySalon.swift"
+    },
+    {
+      "name": "NODE-APP-06 BookingCheckout View",
+      "status": "PASSED",
+      "duration_ms": 0.18,
+      "detail": "Verified 'BookingCheckout' in Customer/BookingCheckout.swift"
+    },
+    {
+      "name": "NODE-APP-07 Payment Cash on Delivery Option",
+      "status": "PASSED",
+      "duration_ms": 0.61,
+      "detail": "Verified 'Cash on Delivery' in Customer/Payment.swift"
+    },
+    {
+      "name": "NODE-APP-08 FaceShapeAnalyzer Classifications",
+      "status": "PASSED",
+      "duration_ms": 0.3,
+      "detail": "Verified 'Oval' in AI/FaceShapeAnalyzer.swift"
+    },
+    {
+      "name": "NODE-APP-09 Admin Dashboard View",
+      "status": "PASSED",
+      "duration_ms": 0.33,
+      "detail": "Verified 'Admin' in Admin/Admin.swift"
+    }
+  ]
+}
