@@ -5,6 +5,7 @@ on:
     paths:
       - 'web/**'
       - 'testing/website/**'
+      - 'testing/test-cases/**'
       - '.github/workflows/website-tests.yml'
   pull_request:
     paths:
@@ -39,7 +40,7 @@ jobs:
 
       - name: Install Selenium & Playwright dependencies
         run: |
-          pip install --quiet selenium
+          pip install --quiet selenium openpyxl
           cd testing/website
           npm install
           npx playwright install --with-deps chromium
@@ -63,6 +64,7 @@ jobs:
           done
 
           python3 testing/website/selenium/test_smart_salon_selenium.py
+          python3 testing/test-cases/export_reports_to_excel.py
           cd testing/website
           npm run test:smoke
 
@@ -86,4 +88,12 @@ jobs:
         with:
           name: website-selenium-playwright-reports
           path: testing/website/reports/
+          if-no-files-found: error
+
+      - name: Upload Complete Excel Test Suite (1,280 cases + Execution Reports)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: complete-testing-suite-excel
+          path: testing/test-cases/Complete_Software_Testing_Suite.xlsx
           if-no-files-found: error
