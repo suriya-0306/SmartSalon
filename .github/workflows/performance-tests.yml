@@ -1,12 +1,23 @@
 name: Load and Performance Testing
 
 on:
+  push:
+    paths:
+      - 'web/**'
+      - 'backend/**'
+      - 'testing/performance/**'
+      - '.github/workflows/performance-tests.yml'
+  pull_request:
+    paths:
+      - 'web/**'
+      - 'backend/**'
+      - 'testing/performance/**'
   workflow_dispatch:
     inputs:
       api_base_url:
-        description: 'Staging/local PHP API base URL (never unauthorized external hosts)'
-        required: true
-        default: 'http://127.0.0.1/smartsalon_api'
+        description: 'Optional staging PHP API base URL (never unauthorized external hosts)'
+        required: false
+        default: ''
       concurrency:
         description: 'Simulated virtual users (controlled)'
         required: false
@@ -17,35 +28,64 @@ on:
         default: '25'
 
 jobs:
-  controlled-benchmark:
-    name: Controlled Performance Benchmark
+  controlled-load-test:
+    name: Controlled Web & API Load Test
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Validate k6 and benchmark scripts
+      - name: Build web app for preview load test
+        working-directory: web
         run: |
-          python3 -m py_compile testing/performance/scripts/run_benchmark.py
-          echo "Target configured: ${{ github.event.inputs.api_base_url }}" >> "$GITHUB_STEP_SUMMARY"
+          npm ci
+          npm run build
 
-      - name: Run controlled benchmark (when target is reachable from runner)
-        continue-on-error: true
+      - name: Run controlled load test against preview server
         env:
+          WEB_BASE_URL: http://127.0.0.1:4173
           API_BASE_URL: ${{ github.event.inputs.api_base_url }}
-          PERF_CONCURRENCY: ${{ github.event.inputs.concurrency }}
-          PERF_ITERATIONS: ${{ github.event.inputs.iterations }}
-        run: python3 testing/performance/scripts/run_benchmark.py
+          PERF_CONCURRENCY: ${{ github.event.inputs.concurrency || '5' }}
+          PERF_ITERATIONS: ${{ github.event.inputs.iterations || '25' }}
+        run: |
+          nohup npm --prefix web run preview -- --host 127.0.0.1 --port 4173 >/tmp/vite-perf.log 2>&1 &
+          PREVIEW_PID=$!
+          trap "kill $PREVIEW_PID 2>/dev/null || true" EXIT
+          for i in $(seq 1 30); do
+            if curl -sSf http://127.0.0.1:4173/ >/dev/null 2>&1; then
+              break
+            fi
+            sleep 1
+          done
+          python3 testing/performance/scripts/run_benchmark.py
 
-      - name: Upload performance reports
+      - name: Publish Load Test summary
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          data = json.load(open("testing/performance/reports/performance_benchmark.json"))
+          print("## Load & Performance Testing Report")
+          print("\n| Target | Requests | VUs | Avg (ms) | p95 (ms) | Throughput (req/s) | Error Rate |")
+          print("| --- | --- | --- | --- | --- | --- | --- |")
+          for r in data["results"]:
+              print(f"| {r['target']} | {r['requests']} | {r['concurrency']} | {r['avg_ms']} | {r['p95_ms']} | {r['throughput_rps']} | {r['error_rate_pct']}% |")
+          PY
+
+      - name: Upload load testing reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: performance-reports
+          name: performance-load-reports
           path: testing/performance/reports/
-          if-no-files-found: ignore
+          if-no-files-found: error

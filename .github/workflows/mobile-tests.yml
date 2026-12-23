@@ -1,10 +1,11 @@
-name: Mobile Application Automated Testing
+name: Mobile Application Automated Testing (Appium)
 
 on:
   push:
     paths:
       - 'app/**'
       - 'testing/mobile/**'
+      - '.github/workflows/mobile-tests.yml'
   pull_request:
     paths:
       - 'app/**'
@@ -12,39 +13,44 @@ on:
   workflow_dispatch:
 
 jobs:
-  ios-xcuitest:
-    name: iOS Build & XCUITest Verification
-    runs-on: macos-15
+  appium-mobile-suite:
+    name: Appium Capabilities & Swift Locator Verification
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Verify Swift test files syntax
-        run: |
-          swiftc -parse testing/mobile/pages/SmartSalonPages.swift
-          swiftc -parse testing/mobile/tests/SmartSalonMobileUITests.swift
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
-      - name: Install CocoaPods dependencies (if Podfile present)
-        working-directory: app
-        run: |
-          if [ -f Podfile ]; then
-            pod install --repo-update
-          fi
+      - name: Install Appium Python client
+        run: pip install --quiet Appium-Python-Client
 
-      - name: Build for iOS Simulator testing
-        run: bash testing/mobile/config/run_mobile_tests.sh
+      - name: Run Appium capability & Swift UI locator suite
+        run: python3 testing/mobile/appium/appium_ios_suite.py
 
-      - name: Write workflow summary
+      - name: Publish Appium report summary
         if: always()
         run: |
-          echo "### Mobile Application Testing (iOS XCUITest)" >> "$GITHUB_STEP_SUMMARY"
-          echo "- **Framework:** XCUITest (Swift)" >> "$GITHUB_STEP_SUMMARY"
-          echo "- **Note:** Physical camera (TryHairstyles.swift) and live Razorpay sheet require physical iOS hardware or sandboxed mocks." >> "$GITHUB_STEP_SUMMARY"
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          data = json.load(open("testing/mobile/reports/appium_report.json"))
+          print("## Mobile Application Testing (Appium / XCUITest)")
+          print(f"- **Mode:** {data['mode']}")
+          print(f"- **Result:** {data['passed']}/{data['total']} passed in {data['duration_seconds']}s")
+          print("\n| Check | Status | Details |")
+          print("| --- | --- | --- |")
+          for r in data["results"]:
+              print(f"| {r['name']} | {r['status']} | {r['detail']} |")
+          print("\n> Note: Live iOS Simulator UI execution requires macOS + Xcode + `pod install` + running Appium server (`APPIUM_SERVER_URL`).")
+          PY
 
-      - name: Upload mobile test reports
+      - name: Upload Appium & mobile test reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: mobile-test-reports
+          name: mobile-appium-reports
           path: testing/mobile/reports/
-          if-no-files-found: ignore
+          if-no-files-found: error

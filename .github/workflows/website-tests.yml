@@ -1,10 +1,11 @@
-name: Website Automated Testing
+name: Website Automated Testing (Selenium & Playwright)
 
 on:
   push:
     paths:
       - 'web/**'
       - 'testing/website/**'
+      - '.github/workflows/website-tests.yml'
   pull_request:
     paths:
       - 'web/**'
@@ -12,8 +13,8 @@ on:
   workflow_dispatch:
 
 jobs:
-  playwright-web:
-    name: Playwright Web Suite
+  selenium-and-playwright:
+    name: Selenium & Playwright Web Suites
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -24,6 +25,11 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
       - name: Install and build web app
         working-directory: web
         run: |
@@ -31,14 +37,14 @@ jobs:
           npm run typecheck
           npm run build
 
-      - name: Install Playwright test dependencies
-        working-directory: testing/website
+      - name: Install Selenium & Playwright dependencies
         run: |
+          pip install --quiet selenium
+          cd testing/website
           npm install
           npx playwright install --with-deps chromium
 
-      - name: Run Playwright smoke tests against built preview server
-        working-directory: testing/website
+      - name: Run Selenium & Playwright against preview server
         env:
           WEB_BASE_URL: http://127.0.0.1:4173
           TEST_CUSTOMER_EMAIL: ${{ secrets.TEST_CUSTOMER_EMAIL }}
@@ -46,7 +52,7 @@ jobs:
           TEST_ADMIN_EMAIL: ${{ secrets.TEST_ADMIN_EMAIL }}
           TEST_ADMIN_PASSWORD: ${{ secrets.TEST_ADMIN_PASSWORD }}
         run: |
-          nohup npm --prefix ../../web run preview -- --host 127.0.0.1 --port 4173 >/tmp/vite-preview.log 2>&1 &
+          nohup npm --prefix web run preview -- --host 127.0.0.1 --port 4173 >/tmp/vite-preview.log 2>&1 &
           PREVIEW_PID=$!
           trap "kill $PREVIEW_PID 2>/dev/null || true" EXIT
           for i in $(seq 1 30); do
@@ -55,12 +61,29 @@ jobs:
             fi
             sleep 1
           done
+
+          python3 testing/website/selenium/test_smart_salon_selenium.py
+          cd testing/website
           npm run test:smoke
 
-      - name: Upload Playwright reports
+      - name: Publish Selenium & Playwright summary
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          sel = json.load(open("testing/website/reports/selenium_report.json"))
+          print("## Website Testing — Selenium WebDriver")
+          print(f"- **Result:** {sel['passed']}/{sel['total']} passed in {sel['duration_seconds']}s")
+          print("\n| Test Case | Status | Duration (ms) | Details |")
+          print("| --- | --- | --- | --- |")
+          for r in sel["results"]:
+              print(f"| {r['name']} | {r['status']} | {r['duration_ms']} | {r['detail']} |")
+          PY
+
+      - name: Upload Selenium & Playwright reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: website-playwright-reports
+          name: website-selenium-playwright-reports
           path: testing/website/reports/
-          if-no-files-found: ignore
+          if-no-files-found: error
