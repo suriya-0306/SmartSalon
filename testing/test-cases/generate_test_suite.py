@@ -204,7 +204,7 @@ def build_mobile_cases() -> list[list[str]]:
         ("DeleteAccountPage", "Validation", "Verify Cancel button aborts account deletion and keeps user signed in"),
     ]
     idx = 0
-    while len(scenarios) < 300:
+    while len(scenarios) < 320:
         mod, ttype, base = modules_extra[idx % len(modules_extra)]
         cycle = idx // len(modules_extra) + 1
         add(mod, ttype, f"{base} (pass #{cycle})", "App installed & launched",
@@ -213,7 +213,7 @@ def build_mobile_cases() -> list[list[str]]:
         idx += 1
 
     rows = []
-    for i, item in enumerate(scenarios[:300], start=1):
+    for i, item in enumerate(scenarios[:320], start=1):
         mod, ttype, scen, pre, steps, data, exp, pri, sev, auto = item
         rows.append([
             f"MOB-{i:03d}", "iOS (SwiftUI)", mod, ttype, scen, pre, steps, data, exp,
@@ -301,7 +301,7 @@ def build_website_cases() -> list[list[str]]:
         ("Performance UX", "Performance", "Lazy-loaded route chunks load on demand without blocking initial /login paint"),
     ]
     idx = 0
-    while len(scenarios) < 300:
+    while len(scenarios) < 320:
         mod, ttype, base = web_extra[idx % len(web_extra)]
         cycle = idx // len(web_extra) + 1
         add(mod, ttype, f"{base} (case #{cycle})", "Web app running on Vite/dist",
@@ -311,7 +311,7 @@ def build_website_cases() -> list[list[str]]:
         idx += 1
 
     rows = []
-    for i, item in enumerate(scenarios[:300], start=1):
+    for i, item in enumerate(scenarios[:320], start=1):
         mod, ttype, scen, pre, steps, data, exp, pri, sev, auto = item
         rows.append([
             f"WEB-{i:03d}", "Web (React/Vite)", mod, ttype, scen, pre, steps, data, exp,
@@ -374,14 +374,14 @@ def build_security_cases() -> list[list[str]]:
         ("Mobile Security", "Mobile SAST", "Flag client-side rzp_test_ key in app/Smart Salon/Customer/Payment.swift", "Source review", "Run static_security_audit.py", "file=Payment.swift", "Finding documented for future server-verified iOS checkout", "Medium", "Major", "Automated (Python Scanner)"),
     ]
     idx = 0
-    while len(scenarios) < 300:
+    while len(scenarios) < 320:
         mod, ttype, scen, pre, steps, data, exp, pri, sev, auto = sec_extra[idx % len(sec_extra)]
         cycle = idx // len(sec_extra) + 1
         add(mod, ttype, f"{scen} [check #{cycle}]", pre, steps, f"{data}, cycle={cycle}", exp, pri, sev, auto)
         idx += 1
 
     rows = []
-    for i, item in enumerate(scenarios[:300], start=1):
+    for i, item in enumerate(scenarios[:320], start=1):
         mod, ttype, scen, pre, steps, data, exp, pri, sev, auto = item
         rows.append([
             f"SEC-{i:03d}", "API / Web / Mobile", mod, ttype, scen, pre, steps, data, exp,
@@ -438,7 +438,7 @@ def build_performance_cases() -> list[list[str]]:
         ("Connection Pool", "Scalability", "Verify Apache/MySQL handles 40 concurrent connections without connection refused errors"),
     ]
     idx = 0
-    while len(scenarios) < 300:
+    while len(scenarios) < 320:
         mod, ttype, base = perf_extra[idx % len(perf_extra)]
         cycle = idx // len(perf_extra) + 1
         add(mod, ttype, f"{base} (iteration #{cycle})", "Local/staging environment",
@@ -447,7 +447,7 @@ def build_performance_cases() -> list[list[str]]:
         idx += 1
 
     rows = []
-    for i, item in enumerate(scenarios[:300], start=1):
+    for i, item in enumerate(scenarios[:320], start=1):
         mod, ttype, scen, pre, steps, data, exp, pri, sev, auto = item
         rows.append([
             f"PERF-{i:03d}", "API / Web / DB", mod, ttype, scen, pre, steps, data, exp,
@@ -505,7 +505,7 @@ def build_summary_dashboard(wb: Workbook) -> None:
     ws = wb.create_sheet("Summary Dashboard")
     ws["A1"] = "SMART SALON — COMPLETE SOFTWARE TESTING SUITE DASHBOARD"
     ws["A1"].font = Font(bold=True, size=14, color="6E2961")
-    ws["A2"] = "Formula-driven summary across Mobile, Website, Security, and Load & Performance suites (1,200 total cases)"
+    ws["A2"] = "Formula-driven summary across Mobile, Website, Security, and Load & Performance suites (1,280 total cases (320 per category))"
     ws["A2"].font = Font(italic=True, size=10, color="5A4F61")
 
     headers = [
@@ -532,12 +532,12 @@ def build_summary_dashboard(wb: Workbook) -> None:
         s = f"'{sheet}'"
         ws.cell(row=idx, column=1, value=label)
         ws.cell(row=idx, column=2, value=sheet)
-        ws.cell(row=idx, column=3, value=f"=COUNTA({s}!A2:A301)")
+        ws.cell(row=idx, column=3, value=f"=COUNTA({s}!A2:A321)")
         ws.cell(row=idx, column=4, value=f"=C{idx}-H{idx}")
-        ws.cell(row=idx, column=5, value=f'=COUNTIF({s}!K2:K301,"Passed")')
-        ws.cell(row=idx, column=6, value=f'=COUNTIF({s}!K2:K301,"Failed")')
-        ws.cell(row=idx, column=7, value=f'=COUNTIF({s}!K2:K301,"Blocked")')
-        ws.cell(row=idx, column=8, value=f'=COUNTIF({s}!K2:K301,"Not Executed")')
+        ws.cell(row=idx, column=5, value=f'=COUNTIF({s}!K2:K321,"Passed")')
+        ws.cell(row=idx, column=6, value=f'=COUNTIF({s}!K2:K321,"Failed")')
+        ws.cell(row=idx, column=7, value=f'=COUNTIF({s}!K2:K321,"Blocked")')
+        ws.cell(row=idx, column=8, value=f'=COUNTIF({s}!K2:K321,"Not Executed")')
         ws.cell(row=idx, column=9, value=f"=IF(D{idx}=0,0,E{idx}/D{idx})")
         ws.cell(row=idx, column=10, value=f"=IF(C{idx}=0,0,D{idx}/C{idx})")
         ws.cell(row=idx, column=9).number_format = "0.0%"
@@ -578,8 +578,8 @@ def main() -> None:
         style_sheet(ws, rows)
         all_ids.extend(r[0] for r in rows)
 
-    assert len(all_ids) == 1200, f"Expected 1200 cases, got {len(all_ids)}"
-    assert len(set(all_ids)) == 1200, "Duplicate Test Case IDs found!"
+    assert len(all_ids) == 1280, f"Expected 1280 cases, got {len(all_ids)}"
+    assert len(set(all_ids)) == 1280, "Duplicate Test Case IDs found!"
 
     build_summary_dashboard(wb)
     wb.save(OUT_PATH)
