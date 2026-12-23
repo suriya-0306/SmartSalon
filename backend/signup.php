@@ -1,25 +1,21 @@
 <?php
 
-ini_set('display_errors', 1);
-error_reporting(E_ALL);
+header("Content-Type: application/json; charset=UTF-8");
 
+require_once __DIR__ . "/config.php";
 
-header("Content-Type: application/json");
-
-// DATABASE CONNECTION
-include("config.php");
-
-$conn = new mysqli($host, $user, $pass, $db);
-if ($conn->connect_error) {
+// config.php must create the MySQLi connection in $conn.
+if (!isset($conn) || !($conn instanceof mysqli)) {
+    http_response_code(500);
     echo json_encode([
         "status" => false,
-        "message" => "Database connection failed"
+        "message" => "Database connection is not configured"
     ]);
     exit;
 }
 
-// ALLOW ONLY POST
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
+    http_response_code(405);
     echo json_encode([
         "status" => false,
         "message" => "Invalid request method"
@@ -27,21 +23,15 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     exit;
 }
 
-// READ FORM DATA
-$role     = $_POST['role']     ?? '';
-$username = $_POST['username'] ?? '';
-$email    = $_POST['email']    ?? '';
-$phone    = $_POST['phone']    ?? '';
-$password = $_POST['password'] ?? '';
+$role = trim($_POST["role"] ?? "");
+$username = trim($_POST["username"] ?? "");
+$email = trim($_POST["email"] ?? "");
+$phone = trim($_POST["phone"] ?? "");
+$password = $_POST["password"] ?? "";
 
-// VALIDATION
-if (
-    empty($role) ||
-    empty($username) ||
-    empty($email) ||
-    empty($phone) ||
-    empty($password)
-) {
+if ($role === "" || $username === "" || $email === "" ||
+    $phone === "" || $password === "") {
+    http_response_code(400);
     echo json_encode([
         "status" => false,
         "message" => "All fields are required"
@@ -49,50 +39,64 @@ if (
     exit;
 }
 
-// CHECK EMAIL EXISTS
-$check = $conn->prepare("SELECT id FROM users WHERE email = ?");
-$check->bind_param("s", $email);
-$check->execute();
-$check->store_result();
-
-if ($check->num_rows > 0) {
+if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    http_response_code(400);
     echo json_encode([
         "status" => false,
-        "message" => "Email already registered"
+        "message" => "Enter a valid email address"
     ]);
     exit;
 }
 
-// ❌ NO PASSWORD HASHING (as requested)
-$plainPassword = $password;
+try {
+    $check = $conn->prepare("SELECT id FROM users WHERE email = ?");
+    $check->bind_param("s", $email);
+    $check->execute();
+    $check->store_result();
 
-// INSERT USER
-$stmt = $conn->prepare(
-    "INSERT INTO users (role, username, email, phone, password)
-     VALUES (?, ?, ?, ?, ?)"
-);
+    if ($check->num_rows > 0) {
+        $check->close();
+        echo json_encode([
+            "status" => false,
+            "message" => "Email already registered"
+        ]);
+        exit;
+    }
+    $check->close();
 
-$stmt->bind_param(
-    "sssss",
-    $role,
-    $username,
-    $email,
-    $phone,
-    $plainPassword
-);
+    // Store a password hash, not the original password.
+    $passwordHash = password_hash($password, PASSWORD_DEFAULT);
 
-if ($stmt->execute()) {
+    $stmt = $conn->prepare(
+        "INSERT INTO users (role, username, email, phone, password)
+         VALUES (?, ?, ?, ?, ?)"
+    );
+    $stmt->bind_param(
+        "sssss",
+        $role,
+        $username,
+        $email,
+        $phone,
+        $passwordHash
+    );
+    $stmt->execute();
+
     echo json_encode([
         "status" => true,
-        "message" => "Signup successful"
+        "message" => "Signup successful",
+        "user_id" => $stmt->insert_id
     ]);
-} else {
+
+    $stmt->close();
+} catch (Throwable $error) {
+    http_response_code(500);
+    error_log("Signup error: " . $error->getMessage());
+
     echo json_encode([
         "status" => false,
-        "message" => "Signup failed"
+        "message" => "Signup failed. Check the PHP error log."
     ]);
 }
 
-$stmt->close();
 $conn->close();
 ?>
