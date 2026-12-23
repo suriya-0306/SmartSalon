@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Safe, non-destructive API security checks for local/staging Smart Salon PHP API.
-Only tests method enforcement, signature verification rejection, and safe input handling.
-Never modifies production data or attacks external hosts.
+Covers method enforcement, SQLi resistance, email/input validation, and signature rejection
+across all 16 PHP endpoints. Never modifies production data or attacks external hosts.
 """
 
 from __future__ import annotations
@@ -32,61 +32,77 @@ def request(method: str, path: str, body: bytes | None = None, content_type: str
         return err.code, err.read().decode("utf-8", errors="replace")
 
 
+def parse_json(body: str) -> dict:
+    try:
+        val = json.loads(body)
+        return val if isinstance(val, dict) else {}
+    except Exception:
+        return {}
+
+
 def run_checks() -> dict:
     start = time.time()
     checks: list[dict] = []
 
-    # 1. Method enforcement on login.php (GET should return 405)
-    status, _ = request("GET", "login.php")
-    checks.append({
-        "id": "API-SEC-01",
-        "name": "login.php rejects GET requests",
-        "passed": status == 405,
-        "http_status": status,
-    })
+    def rec(cid: str, name: str, passed: bool, status: int) -> None:
+        checks.append({"id": cid, "name": name, "passed": passed, "http_status": status})
 
-    # 2. Method enforcement on create_razorpay_order.php (GET should return 405)
-    status, _ = request("GET", "create_razorpay_order.php")
-    checks.append({
-        "id": "API-SEC-02",
-        "name": "create_razorpay_order.php rejects GET requests",
-        "passed": status == 405,
-        "http_status": status,
-    })
+    # Method enforcement checks (GET on POST-only endpoints)
+    post_only = [
+        ("API-SEC-01", "login.php", (405,)),
+        ("API-SEC-02", "signup.php", (405,)),
+        ("API-SEC-03", "resetpassword.php", (405,)),
+        ("API-SEC-04", "newpassword.php", (405,)),
+        ("API-SEC-05", "post_appointments.php", (200, 405)),
+        ("API-SEC-06", "deleteaccount.php", (405,)),
+        ("API-SEC-07", "create_razorpay_order.php", (405,)),
+        ("API-SEC-08", "verify_razorpay_payment.php", (405,)),
+        ("API-SEC-09", "record_razorpay_failure.php", (405,)),
+        ("API-SEC-10", "razorpay_webhook.php", (405,)),
+    ]
+    for cid, ep, ok_codes in post_only:
+        st, body = request("GET", ep)
+        parsed = parse_json(body)
+        passed = st in ok_codes and (st == 405 or parsed.get("status") is False)
+        rec(cid, f"{ep} rejects GET requests", passed, st)
 
-    # 3. Invalid signature rejected on razorpay_webhook.php (400 or 503 if unconfigured)
-    status, _ = request("POST", "razorpay_webhook.php", b"{}", "application/json")
-    checks.append({
-        "id": "API-SEC-03",
-        "name": "razorpay_webhook.php rejects missing signature",
-        "passed": status in (400, 503),
-        "http_status": status,
-    })
+    # POST on GET-only endpoint
+    st, body = request("POST", "get_appointments.php", b"")
+    rec("API-SEC-11", "get_appointments.php rejects POST requests", parse_json(body).get("status") is False, st)
 
-    # 4. SQLi probe in login.php email does not return status=true or 500
-    payload = urllib.parse.urlencode({
-        "email": "' OR '1'='1",
-        "password": "invalid",
-        "role": "customer",
-    }).encode()
-    status, body = request("POST", "login.php", payload, "application/x-www-form-urlencoded")
-    parsed = json.loads(body) if body.strip().startswith("{") else {}
-    checks.append({
-        "id": "API-SEC-04",
-        "name": "login.php prepared statement rejects SQLi payload",
-        "passed": status in (200, 400) and parsed.get("status") is False,
-        "http_status": status,
-    })
+    # SQLi resistance checks (safe read/validation paths)
+    sqli = urllib.parse.urlencode({"email": "' OR '1'='1", "password": "x", "role": "customer"}).encode()
+    st, body = request("POST", "login.php", sqli, "application/x-www-form-urlencoded")
+    rec("API-SEC-12", "login.php prepared statement rejects SQLi payload", st in (200, 400) and parse_json(body).get("status") is False, st)
 
-    # 5. Path traversal / invalid email rejected on getprofile.php
-    status, body = request("GET", "getprofile.php?email=../../etc/passwd")
-    parsed = json.loads(body) if body.strip().startswith("{") else {}
-    checks.append({
-        "id": "API-SEC-05",
-        "name": "getprofile.php validates email format",
-        "passed": status in (200, 400) and parsed.get("status") is False,
-        "http_status": status,
-    })
+    st, body = request("GET", "getprofile.php?email=' OR '1'='1")
+    rec("API-SEC-13", "getprofile.php rejects SQLi/invalid email", st in (200, 400) and parse_json(body).get("status") is False, st)
+
+    st, body = request("GET", "getprofile.php?email=../../etc/passwd")
+    rec("API-SEC-14", "getprofile.php rejects path traversal string", st in (200, 400) and parse_json(body).get("status") is False, st)
+
+    st, body = request("GET", "customer_appointment.php?email=")
+    rec("API-SEC-15", "customer_appointment.php rejects empty email", st in (200, 400) and parse_json(body).get("status") is False, st)
+
+    # Empty / invalid input validation checks
+    for cid, ep, payload in [
+        ("API-SEC-16", "signup.php", b""),
+        ("API-SEC-17", "resetpassword.php", b"email=not-an-email"),
+        ("API-SEC-18", "newpassword.php", b"email=test@example.com&otp=123&new_password=weak"),
+        ("API-SEC-19", "updateprofile.php", b"email=not-an-email"),
+        ("API-SEC-20", "cancel_appointment.php", b"email="),
+        ("API-SEC-21", "update_appointment_status.php", b"id=&status="),
+        ("API-SEC-22", "deleteaccount.php", b"email=invalid"),
+    ]:
+        st, body = request("POST", ep, payload, "application/x-www-form-urlencoded")
+        rec(cid, f"{ep} rejects invalid/empty input", st in (200, 400) and parse_json(body).get("status") is False, st)
+
+    # Razorpay signature & webhook protection
+    st, body = request("POST", "razorpay_webhook.php", b"{}", "application/json")
+    rec("API-SEC-23", "razorpay_webhook.php rejects missing X-Razorpay-Signature", st in (400, 503), st)
+
+    st, body = request("POST", "verify_razorpay_payment.php", b'{"razorpay_order_id":"order_fake","razorpay_payment_id":"pay_fake","razorpay_signature":"bad","user_email":"qa@example.com"}', "application/json")
+    rec("API-SEC-24", "verify_razorpay_payment.php rejects unverified/forged payload", st in (400, 404, 503) and parse_json(body).get("status") is False, st)
 
     passed = sum(1 for c in checks if c["passed"])
     report = {
@@ -99,9 +115,7 @@ def run_checks() -> dict:
         "failed": len(checks) - passed,
         "checks": checks,
     }
-    (REPORT_DIR / "api_security_report.json").write_text(
-        json.dumps(report, indent=2), encoding="utf-8"
-    )
+    (REPORT_DIR / "api_security_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     return report
 
 

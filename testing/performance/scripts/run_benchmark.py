@@ -79,11 +79,20 @@ def main() -> int:
     targets: list[tuple[str, str]] = []
 
     if WEB_BASE_URL and is_reachable(f"{WEB_BASE_URL}/login"):
-        targets.extend([
-            ("Web App: /login", f"{WEB_BASE_URL}/login"),
-            ("Web App: /signup", f"{WEB_BASE_URL}/signup"),
-            ("Web App: /assets/models/face_landmarker.task", f"{WEB_BASE_URL}/assets/models/face_landmarker.task"),
-        ])
+        for route in [
+            "/login",
+            "/signup",
+            "/reset-password",
+            "/customer/home",
+            "/customer/salon",
+            "/customer/book",
+            "/customer/bookings",
+            "/customer/try-on",
+            "/customer/profile",
+            "/admin/dashboard",
+            "/assets/models/face_landmarker.task",
+        ]:
+            targets.append((f"Web App: {route}", f"{WEB_BASE_URL}{route}"))
 
     if API_BASE_URL and is_reachable(f"{API_BASE_URL}/get_appointments.php"):
         targets.extend([

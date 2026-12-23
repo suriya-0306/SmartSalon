@@ -134,12 +134,28 @@ def main() -> None:
 
     appium = load_json(ROOT / "testing/mobile/reports/appium_report.json") or {}
     selenium = load_json(ROOT / "testing/website/reports/selenium_report.json") or {}
+    playwright = load_json(ROOT / "testing/website/reports/results.json") or {}
     sec_api = load_json(ROOT / "testing/security/reports/api_security_report.json") or {}
     sec_static = load_json(ROOT / "testing/security/reports/static_security_report.json") or {}
     perf = load_json(ROOT / "testing/performance/reports/performance_benchmark.json") or {}
 
     mob_rows = [[r["name"], r["status"], r["duration_ms"], r["detail"]] for r in appium.get("results", [])]
     web_rows = [[r["name"], r["status"], r["duration_ms"], r["detail"]] for r in selenium.get("results", [])]
+
+    def walk_pw(suite: dict) -> None:
+        for spec in suite.get("specs", []):
+            title = spec.get("title", "")
+            for t in spec.get("tests", []):
+                proj = t.get("projectName", "")
+                res = (t.get("results") or [{}])[-1]
+                st = res.get("status", "skipped")
+                if st in ("passed", "failed"):
+                    web_rows.append([f"[{proj}] {title}", "PASSED" if st == "passed" else "FAILED", res.get("duration", 0), "Playwright E2E"])
+        for child in suite.get("suites", []):
+            walk_pw(child)
+
+    for s in playwright.get("suites", []):
+        walk_pw(s)
 
     sec_rows = [[c["id"], "API Security", "PASS" if c["passed"] else "FAIL", f"HTTP {c['http_status']} — {c['name']}"] for c in sec_api.get("checks", [])]
     sec_rows.extend([[f["id"], f"Static ({f['area']})", f["severity"], f"{f['file']}: {f['finding']}"] for f in sec_static.get("findings", [])])
