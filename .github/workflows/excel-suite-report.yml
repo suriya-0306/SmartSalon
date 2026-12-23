@@ -54,6 +54,7 @@ jobs:
           python3 testing/security/scanners/static_security_audit.py
           python3 testing/performance/scripts/run_benchmark.py
           python3 testing/test-cases/export_reports_to_excel.py
+          python3 testing/test-cases/export_separate_excels.py
 
       - name: Publish Consolidated Excel Summary
         if: always()
@@ -81,4 +82,12 @@ jobs:
         with:
           name: complete-testing-suite-excel
           path: testing/test-cases/Complete_Software_Testing_Suite.xlsx
+          if-no-files-found: error
+
+      - name: Upload 4 Separate Excel Reports (Mobile, Web, Security, Load)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: separate-excel-reports
+          path: testing/test-cases/reports/
           if-no-files-found: error
