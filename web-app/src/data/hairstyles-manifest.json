@@ -1,0 +1,200 @@
+{
+  "Diamond": [
+    {
+      "key": "fringe",
+      "file": "/assets/hairstyles/Diamond/fringe.jpeg"
+    },
+    {
+      "key": "fringe2",
+      "file": "/assets/hairstyles/Diamond/fringe2.jpeg"
+    },
+    {
+      "key": "fringe3",
+      "file": "/assets/hairstyles/Diamond/fringe3.jpeg"
+    },
+    {
+      "key": "Taper-Fade",
+      "file": "/assets/hairstyles/Diamond/taper-fade.jpeg"
+    },
+    {
+      "key": "Taper-Fade2",
+      "file": "/assets/hairstyles/Diamond/taper-fade2.jpeg"
+    },
+    {
+      "key": "Taper-Fade3",
+      "file": "/assets/hairstyles/Diamond/taper-fade3.jpeg"
+    },
+    {
+      "key": "textured crop",
+      "file": "/assets/hairstyles/Diamond/textured-crop.jpeg"
+    },
+    {
+      "key": "textured crop2",
+      "file": "/assets/hairstyles/Diamond/textured-crop2.jpeg"
+    },
+    {
+      "key": "textured crop3",
+      "file": "/assets/hairstyles/Diamond/textured-crop3.jpeg"
+    }
+  ],
+  "Heart": [
+    {
+      "key": "heartfringe",
+      "file": "/assets/hairstyles/Heart/heartfringe.jpeg"
+    },
+    {
+      "key": "heartfringe2",
+      "file": "/assets/hairstyles/Heart/heartfringe2.jpeg"
+    },
+    {
+      "key": "heartfringe3",
+      "file": "/assets/hairstyles/Heart/heartfringe3.jpeg"
+    },
+    {
+      "key": "MediumLength",
+      "file": "/assets/hairstyles/Heart/mediumlength.jpeg"
+    },
+    {
+      "key": "MediumLength2",
+      "file": "/assets/hairstyles/Heart/mediumlength2.jpeg"
+    },
+    {
+      "key": "MediumLength3",
+      "file": "/assets/hairstyles/Heart/mediumlength3.jpeg"
+    },
+    {
+      "key": "Side Swept",
+      "file": "/assets/hairstyles/Heart/side-swept.jpg"
+    },
+    {
+      "key": "Side Swept2",
+      "file": "/assets/hairstyles/Heart/side-swept2.jpg"
+    },
+    {
+      "key": "Side Swept3",
+      "file": "/assets/hairstyles/Heart/side-swept3.jpg"
+    }
+  ],
+  "Oval": [
+    {
+      "key": "bhuzz cut",
+      "file": "/assets/hairstyles/Oval/bhuzz-cut.jpeg"
+    },
+    {
+      "key": "bhuzz cut2",
+      "file": "/assets/hairstyles/Oval/bhuzz-cut2.jpeg"
+    },
+    {
+      "key": "bhuzz cut3",
+      "file": "/assets/hairstyles/Oval/bhuzz-cut3.jpeg"
+    },
+    {
+      "key": "Pompadour",
+      "file": "/assets/hairstyles/Oval/pompadour.jpeg"
+    },
+    {
+      "key": "Pompadour2",
+      "file": "/assets/hairstyles/Oval/pompadour2.jpeg"
+    },
+    {
+      "key": "Pompadour3",
+      "file": "/assets/hairstyles/Oval/pompadour3.jpeg"
+    },
+    {
+      "key": "Quiff-Cut",
+      "file": "/assets/hairstyles/Oval/quiff-cut.jpeg"
+    },
+    {
+      "key": "Quiff-Cut2",
+      "file": "/assets/hairstyles/Oval/quiff-cut2.jpeg"
+    },
+    {
+      "key": "Quiff-Cut3",
+      "file": "/assets/hairstyles/Oval/quiff-cut3.jpeg"
+    },
+    {
+      "key": "side part",
+      "file": "/assets/hairstyles/Oval/side-part.jpeg"
+    },
+    {
+      "key": "side part2",
+      "file": "/assets/hairstyles/Oval/side-part2.jpeg"
+    },
+    {
+      "key": "side part3",
+      "file": "/assets/hairstyles/Oval/side-part3.jpeg"
+    }
+  ],
+  "Round": [
+    {
+      "key": "Faux-hawk_Fade2",
+      "file": "/assets/hairstyles/Round/faux-hawk-fade2.jpeg"
+    },
+    {
+      "key": "Faux-Hawk-Fade3",
+      "file": "/assets/hairstyles/Round/faux-hawk-fade3.jpeg"
+    },
+    {
+      "key": "High Fade",
+      "file": "/assets/hairstyles/Round/high-fade.jpeg"
+    },
+    {
+      "key": "High Fade2",
+      "file": "/assets/hairstyles/Round/high-fade2.jpeg"
+    },
+    {
+      "key": "High Fade3",
+      "file": "/assets/hairstyles/Round/high-fade3.jpeg"
+    },
+    {
+      "key": "Undercut-Fade",
+      "file": "/assets/hairstyles/Round/undercut-fade.jpeg"
+    },
+    {
+      "key": "Undercut-Fade2",
+      "file": "/assets/hairstyles/Round/undercut-fade2.jpeg"
+    },
+    {
+      "key": "Undercut-Fade3",
+      "file": "/assets/hairstyles/Round/undercut-fade3.jpeg"
+    }
+  ],
+  "Square": [
+    {
+      "key": "Crew-Cut-Quiff",
+      "file": "/assets/hairstyles/Square/crew-cut-quiff.jpeg"
+    },
+    {
+      "key": "Crew-Cut-Quiff2",
+      "file": "/assets/hairstyles/Square/crew-cut-quiff2.jpeg"
+    },
+    {
+      "key": "Crew-Cut-Quiff3",
+      "file": "/assets/hairstyles/Square/crew-cut-quiff3.jpeg"
+    },
+    {
+      "key": "squarebhuzzcut",
+      "file": "/assets/hairstyles/Square/squarebhuzzcut.jpeg"
+    },
+    {
+      "key": "squarebhuzzcut2",
+      "file": "/assets/hairstyles/Square/squarebhuzzcut2.jpeg"
+    },
+    {
+      "key": "squarebhuzzcut3",
+      "file": "/assets/hairstyles/Square/squarebhuzzcut3.jpeg"
+    },
+    {
+      "key": "squaretexturedcrop",
+      "file": "/assets/hairstyles/Square/squaretexturedcrop.jpeg"
+    },
+    {
+      "key": "squaretexturedcrop2",
+      "file": "/assets/hairstyles/Square/squaretexturedcrop2.jpeg"
+    },
+    {
+      "key": "squaretexturedcrop3",
+      "file": "/assets/hairstyles/Square/squaretexturedcrop3.jpeg"
+    }
+  ]
+}

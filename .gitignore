@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+dist/
+.env
+.env.local
+razorpay_config.local.php
+Pods/
+xcuserdata/
+vendor/
+composer.phar
+uploads/

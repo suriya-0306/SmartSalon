@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  /* Smart Salon brand tokens from SwiftUI source */
+  --color-salon-pink-light: #ffc2e0;
+  --color-salon-pink-mid: #fa99c7;
+  --color-salon-pink-deep: #f26ba6;
+  --color-salon-pink-soft: #fff0f7;
+  --color-salon-plum: #6e2961;
+  --color-salon-berry: #ad3375;
+  --color-salon-navy: #121733;
+  --color-salon-navy-light: #262e59;
+  --color-salon-gold-light: #ffe685;
+  --color-salon-gold: #f2ad2e;
+  --color-salon-ink: #12101a;
+  --color-salon-ink-muted: #5a4f61;
+
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif-brand: "Playfair Display", Georgia, serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-salon-ink);
+    background-color: #fff6fa;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #fff6fa;
+  }
+
+  *:focus-visible {
+    outline: 2.5px solid var(--color-salon-plum);
+    outline-offset: 2px;
+  }
+}
+
+/* Signature Smart Salon pink gradient backdrop */
+.salon-gradient {
+  background: linear-gradient(150deg, #ffc2e0 0%, #fa99c7 48%, #f26ba6 100%);
+}
+
+/* Subtle blush workspace background for desktop dashboard shell */
+.salon-workspace-bg {
+  background:
+    radial-gradient(circle at 8% 12%, rgba(255, 194, 224, 0.55) 0%, transparent 40%),
+    radial-gradient(circle at 92% 4%, rgba(242, 107, 166, 0.28) 0%, transparent 38%),
+    linear-gradient(180deg, #fff5fa 0%, #fce8f2 100%);
+}
+
+/* Plum-to-berry card gradient */
+.salon-plum-gradient {
+  background: linear-gradient(135deg, #6e2961 0%, #ad3375 100%);
+}
+
+/* Soft glass surface for floating cards on pink gradient */
+.salon-glass {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Gold monogram text gradient */
+.gold-monogram {
+  font-family: var(--font-serif-brand);
+  font-style: italic;
+  font-weight: 900;
+  background: linear-gradient(135deg, #ffe685 0%, #f2ad2e 55%, #ffe685 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.24s ease-out backwards;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #f3e4ec 25%, #faeef4 50%, #f3e4ec 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .skeleton-shimmer {
+    animation: none;
+  }
+}
