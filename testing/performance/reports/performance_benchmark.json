@@ -1,6 +1,6 @@
 {
   "runner": "python_concurrent_benchmark",
-  "executed_at": "2026-12-23T08:05:30Z",
+  "executed_at": "2026-12-23T10:00:30Z",
   "results": [
     {
       "target": "Web App: /login",
@@ -9,11 +9,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 1928.91,
-      "min_ms": 1.66,
-      "avg_ms": 2.3,
-      "p95_ms": 3.1,
-      "max_ms": 3.48
+      "throughput_rps": 1854.13,
+      "min_ms": 1.62,
+      "avg_ms": 2.46,
+      "p95_ms": 4.03,
+      "max_ms": 4.11
     },
     {
       "target": "Web App: /signup",
@@ -22,11 +22,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 2671.4,
-      "min_ms": 1.29,
-      "avg_ms": 1.62,
-      "p95_ms": 1.94,
-      "max_ms": 2.12
+      "throughput_rps": 2550.87,
+      "min_ms": 1.35,
+      "avg_ms": 1.77,
+      "p95_ms": 2.46,
+      "max_ms": 2.53
     },
     {
       "target": "Web App: /reset-password",
@@ -35,11 +35,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 2868.8,
-      "min_ms": 0.99,
-      "avg_ms": 1.55,
-      "p95_ms": 1.83,
-      "max_ms": 2.07
+      "throughput_rps": 2711.01,
+      "min_ms": 1.12,
+      "avg_ms": 1.66,
+      "p95_ms": 1.95,
+      "max_ms": 2.09
     },
     {
       "target": "Web App: /customer/home",
@@ -48,11 +48,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 3262.22,
-      "min_ms": 1.13,
-      "avg_ms": 1.35,
-      "p95_ms": 1.59,
-      "max_ms": 1.69
+      "throughput_rps": 2940.83,
+      "min_ms": 0.74,
+      "avg_ms": 1.54,
+      "p95_ms": 2.2,
+      "max_ms": 2.27
     },
     {
       "target": "Web App: /customer/salon",
@@ -61,11 +61,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 2663.22,
-      "min_ms": 1.04,
-      "avg_ms": 1.62,
-      "p95_ms": 2.72,
-      "max_ms": 2.79
+      "throughput_rps": 2685.52,
+      "min_ms": 0.93,
+      "avg_ms": 1.59,
+      "p95_ms": 2.75,
+      "max_ms": 2.76
     },
     {
       "target": "Web App: /customer/book",
@@ -74,11 +74,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 3761.94,
-      "min_ms": 0.86,
-      "avg_ms": 1.16,
-      "p95_ms": 1.35,
-      "max_ms": 1.45
+      "throughput_rps": 2897.35,
+      "min_ms": 0.96,
+      "avg_ms": 1.52,
+      "p95_ms": 2.15,
+      "max_ms": 2.8
     },
     {
       "target": "Web App: /customer/bookings",
@@ -87,11 +87,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 3633.88,
-      "min_ms": 0.98,
-      "avg_ms": 1.21,
-      "p95_ms": 1.49,
-      "max_ms": 1.62
+      "throughput_rps": 3901.32,
+      "min_ms": 0.69,
+      "avg_ms": 1.14,
+      "p95_ms": 1.28,
+      "max_ms": 1.33
     },
     {
       "target": "Web App: /customer/try-on",
@@ -100,11 +100,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 3927.27,
-      "min_ms": 0.87,
-      "avg_ms": 1.12,
-      "p95_ms": 1.37,
-      "max_ms": 1.38
+      "throughput_rps": 3584.49,
+      "min_ms": 0.82,
+      "avg_ms": 1.24,
+      "p95_ms": 1.59,
+      "max_ms": 1.7
     },
     {
       "target": "Web App: /customer/profile",
@@ -113,11 +113,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 3688.43,
-      "min_ms": 0.82,
-      "avg_ms": 1.19,
-      "p95_ms": 1.6,
-      "max_ms": 1.77
+      "throughput_rps": 3786.06,
+      "min_ms": 0.95,
+      "avg_ms": 1.18,
+      "p95_ms": 1.53,
+      "max_ms": 1.56
     },
     {
       "target": "Web App: /admin/dashboard",
@@ -126,11 +126,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 3849.76,
-      "min_ms": 0.76,
-      "avg_ms": 1.15,
-      "p95_ms": 1.32,
-      "max_ms": 1.33
+      "throughput_rps": 4267.43,
+      "min_ms": 0.61,
+      "avg_ms": 1.03,
+      "p95_ms": 1.2,
+      "max_ms": 1.35
     },
     {
       "target": "Web App: /assets/models/face_landmarker.task",
@@ -139,11 +139,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 640.26,
-      "min_ms": 4.48,
-      "avg_ms": 7.66,
-      "p95_ms": 10.59,
-      "max_ms": 11.08
+      "throughput_rps": 437.59,
+      "min_ms": 7.85,
+      "avg_ms": 11.27,
+      "p95_ms": 19.01,
+      "max_ms": 20.15
     },
     {
       "target": "PHP API: get_appointments.php",
@@ -152,11 +152,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 711.85,
-      "min_ms": 2.06,
-      "avg_ms": 6.7,
-      "p95_ms": 20.46,
-      "max_ms": 20.47
+      "throughput_rps": 736.61,
+      "min_ms": 2.54,
+      "avg_ms": 6.23,
+      "p95_ms": 11.45,
+      "max_ms": 11.63
     },
     {
       "target": "PHP API: test_db.php",
@@ -165,11 +165,11 @@
       "requests": 25,
       "success_count": 25,
       "error_rate_pct": 0.0,
-      "throughput_rps": 2706.35,
-      "min_ms": 0.92,
-      "avg_ms": 1.73,
-      "p95_ms": 3.52,
-      "max_ms": 3.7
+      "throughput_rps": 2823.76,
+      "min_ms": 1.18,
+      "avg_ms": 1.68,
+      "p95_ms": 2.33,
+      "max_ms": 2.4
     }
   ]
 }
