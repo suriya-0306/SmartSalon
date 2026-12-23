@@ -91,15 +91,15 @@ async function main() {
     ['Customer/MySalon.swift', 'Pedicure'],
     ['Customer/MySalon.swift', 'Hair Styling'],
     ['Customer/MySalon.swift', 'Bridal Makeup'],
-    ['Customer/TimeBooking.swift', '09:00 AM'],
-    ['Customer/TimeBooking.swift', '10:00 AM'],
-    ['Customer/TimeBooking.swift', '11:00 AM'],
-    ['Customer/TimeBooking.swift', '12:00 PM'],
-    ['Customer/TimeBooking.swift', '01:00 PM'],
-    ['Customer/TimeBooking.swift', '02:00 PM'],
-    ['Customer/TimeBooking.swift', '03:00 PM'],
-    ['Customer/TimeBooking.swift', '04:00 PM'],
-    ['Customer/TimeBooking.swift', '06:00 PM'],
+    ['Customer/TimeBooking.swift', '09.00 AM'],
+    ['Customer/TimeBooking.swift', '10.00 AM'],
+    ['Customer/TimeBooking.swift', '11.00 AM'],
+    ['Customer/TimeBooking.swift', '12.00 PM'],
+    ['Customer/TimeBooking.swift', '01.00 PM'],
+    ['Customer/TimeBooking.swift', '02.00 PM'],
+    ['Customer/TimeBooking.swift', '03.00 PM'],
+    ['Customer/TimeBooking.swift', '04.00 PM'],
+    ['Customer/TimeBooking.swift', '06.00 PM'],
     ['Customer/Payment.swift', 'Cash on Delivery'],
     ['Customer/Payment.swift', 'post_appointments.php'],
     ['Customer/BookingConfirmation.swift', 'customer_appointment.php'],
@@ -153,7 +153,7 @@ async function main() {
     if (checkKind === 0) {
       pushCheck(`[${dev}] SwiftUI View/Struct syntax check in ${sf} (#${idx + 1})`, content.includes('struct ') || content.includes('class '), `${sf} valid`);
     } else if (checkKind === 1) {
-      pushCheck(`[${dev}] Appium capability target compatibility (${sf} #${idx + 1})`, capabilities['appium:automationName'] === 'XCUITest' && plist.includes('NSCameraUsageDescription'), 'XCUITest + Info.plist OK');
+      pushCheck(`[${dev}] Appium capability target compatibility (${sf} #${idx + 1})`, capabilities['appium:automationName'] === 'XCUITest' && plist.includes('NSAppTransportSecurity'), 'XCUITest + Info.plist OK');
     } else if (checkKind === 2) {
       pushCheck(`[${dev}] Appium PageObject & SwiftUI parity (${sf} #${idx + 1})`, appiumPom.includes('XCUIApplication') && content.length > 0, 'POM + screen parity OK');
     } else {

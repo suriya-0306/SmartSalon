@@ -9,11 +9,11 @@
     "appium:noReset": true,
     "appium:newCommandTimeout": 120
   },
-  "executed_at": "2026-12-23T12:49:00.466Z",
-  "duration_seconds": 0.019,
+  "executed_at": "2026-12-23T12:53:26.864Z",
+  "duration_seconds": 0.068,
   "total": 400,
-  "passed": 326,
-  "failed": 74,
+  "passed": 400,
+  "failed": 0,
   "results": [
     {
       "id": "MOB-001",
@@ -416,66 +416,66 @@
     },
     {
       "id": "MOB-058",
-      "name": "Locator '09:00 AM' in Customer/TimeBooking.swift",
-      "status": "FAILED",
+      "name": "Locator '09.00 AM' in Customer/TimeBooking.swift",
+      "status": "PASSED",
       "duration_ms": 0.1,
-      "detail": "Missing"
+      "detail": "Found"
     },
     {
       "id": "MOB-059",
-      "name": "Locator '10:00 AM' in Customer/TimeBooking.swift",
-      "status": "FAILED",
+      "name": "Locator '10.00 AM' in Customer/TimeBooking.swift",
+      "status": "PASSED",
       "duration_ms": 0.1,
-      "detail": "Missing"
+      "detail": "Found"
     },
     {
       "id": "MOB-060",
-      "name": "Locator '11:00 AM' in Customer/TimeBooking.swift",
-      "status": "FAILED",
+      "name": "Locator '11.00 AM' in Customer/TimeBooking.swift",
+      "status": "PASSED",
       "duration_ms": 0.1,
-      "detail": "Missing"
+      "detail": "Found"
     },
     {
       "id": "MOB-061",
-      "name": "Locator '12:00 PM' in Customer/TimeBooking.swift",
-      "status": "FAILED",
+      "name": "Locator '12.00 PM' in Customer/TimeBooking.swift",
+      "status": "PASSED",
       "duration_ms": 0.1,
-      "detail": "Missing"
+      "detail": "Found"
     },
     {
       "id": "MOB-062",
-      "name": "Locator '01:00 PM' in Customer/TimeBooking.swift",
-      "status": "FAILED",
+      "name": "Locator '01.00 PM' in Customer/TimeBooking.swift",
+      "status": "PASSED",
       "duration_ms": 0.1,
-      "detail": "Missing"
+      "detail": "Found"
     },
     {
       "id": "MOB-063",
-      "name": "Locator '02:00 PM' in Customer/TimeBooking.swift",
-      "status": "FAILED",
+      "name": "Locator '02.00 PM' in Customer/TimeBooking.swift",
+      "status": "PASSED",
       "duration_ms": 0.1,
-      "detail": "Missing"
+      "detail": "Found"
     },
     {
       "id": "MOB-064",
-      "name": "Locator '03:00 PM' in Customer/TimeBooking.swift",
-      "status": "FAILED",
+      "name": "Locator '03.00 PM' in Customer/TimeBooking.swift",
+      "status": "PASSED",
       "duration_ms": 0.1,
-      "detail": "Missing"
+      "detail": "Found"
     },
     {
       "id": "MOB-065",
-      "name": "Locator '04:00 PM' in Customer/TimeBooking.swift",
-      "status": "FAILED",
+      "name": "Locator '04.00 PM' in Customer/TimeBooking.swift",
+      "status": "PASSED",
       "duration_ms": 0.1,
-      "detail": "Missing"
+      "detail": "Found"
     },
     {
       "id": "MOB-066",
-      "name": "Locator '06:00 PM' in Customer/TimeBooking.swift",
-      "status": "FAILED",
+      "name": "Locator '06.00 PM' in Customer/TimeBooking.swift",
+      "status": "PASSED",
       "duration_ms": 0.1,
-      "detail": "Missing"
+      "detail": "Found"
     },
     {
       "id": "MOB-067",
@@ -1012,7 +1012,7 @@
     {
       "id": "MOB-143",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (SplashScreen.swift #2)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1040,7 +1040,7 @@
     {
       "id": "MOB-147",
       "name": "[iPhone 17] Appium capability target compatibility (Tabbar.swift #6)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1068,7 +1068,7 @@
     {
       "id": "MOB-151",
       "name": "[iPhone Air] Appium capability target compatibility (Customer/MySalon.swift #10)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1096,7 +1096,7 @@
     {
       "id": "MOB-155",
       "name": "[iPad Air] Appium capability target compatibility (Customer/Payment.swift #14)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1124,7 +1124,7 @@
     {
       "id": "MOB-159",
       "name": "[iPhone 16e] Appium capability target compatibility (AI/CheckStyles.swift #18)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1152,7 +1152,7 @@
     {
       "id": "MOB-163",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (AI/CameraManager.swift #22)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1180,7 +1180,7 @@
     {
       "id": "MOB-167",
       "name": "[iPhone 17] Appium capability target compatibility (Login.swift #26)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1208,7 +1208,7 @@
     {
       "id": "MOB-171",
       "name": "[iPhone Air] Appium capability target compatibility (Profile.swift #30)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1236,7 +1236,7 @@
     {
       "id": "MOB-175",
       "name": "[iPad Air] Appium capability target compatibility (Customer/SlotBooking.swift #34)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1264,7 +1264,7 @@
     {
       "id": "MOB-179",
       "name": "[iPhone 16e] Appium capability target compatibility (Customer/BookingConfirmation.swift #38)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1292,7 +1292,7 @@
     {
       "id": "MOB-183",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (AI/HairstyleTryOnView.swift #42)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1320,7 +1320,7 @@
     {
       "id": "MOB-187",
       "name": "[iPhone 17] Appium capability target compatibility (AI/CameraPreview.swift #46)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1348,7 +1348,7 @@
     {
       "id": "MOB-191",
       "name": "[iPhone Air] Appium capability target compatibility (SignUp.swift #50)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1376,7 +1376,7 @@
     {
       "id": "MOB-195",
       "name": "[iPad Air] Appium capability target compatibility (Admin/Admin.swift #54)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1404,7 +1404,7 @@
     {
       "id": "MOB-199",
       "name": "[iPhone 16e] Appium capability target compatibility (Customer/TimeBooking.swift #58)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1432,7 +1432,7 @@
     {
       "id": "MOB-203",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (Customer/DeleteAccountPage.swift #62)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1460,7 +1460,7 @@
     {
       "id": "MOB-207",
       "name": "[iPhone 17] Appium capability target compatibility (AI/FaceLandmarkManager.swift #66)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1488,7 +1488,7 @@
     {
       "id": "MOB-211",
       "name": "[iPhone Air] Appium capability target compatibility (Smart_SalonApp.swift #70)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1516,7 +1516,7 @@
     {
       "id": "MOB-215",
       "name": "[iPad Air] Appium capability target compatibility (ResetPassword.swift #74)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1544,7 +1544,7 @@
     {
       "id": "MOB-219",
       "name": "[iPhone 16e] Appium capability target compatibility (Customer/HomePage.swift #78)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1572,7 +1572,7 @@
     {
       "id": "MOB-223",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (Customer/BookingCheckout.swift #82)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1600,7 +1600,7 @@
     {
       "id": "MOB-227",
       "name": "[iPhone 17] Appium capability target compatibility (AI/TryHairstyles.swift #86)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1628,7 +1628,7 @@
     {
       "id": "MOB-231",
       "name": "[iPhone Air] Appium capability target compatibility (AI/FaceShapeAnalyzer.swift #90)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1656,7 +1656,7 @@
     {
       "id": "MOB-235",
       "name": "[iPad Air] Appium capability target compatibility (SplashScreen.swift #94)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1684,7 +1684,7 @@
     {
       "id": "MOB-239",
       "name": "[iPhone 16e] Appium capability target compatibility (Tabbar.swift #98)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1712,7 +1712,7 @@
     {
       "id": "MOB-243",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (Customer/MySalon.swift #102)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1740,7 +1740,7 @@
     {
       "id": "MOB-247",
       "name": "[iPhone 17] Appium capability target compatibility (Customer/Payment.swift #106)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1768,7 +1768,7 @@
     {
       "id": "MOB-251",
       "name": "[iPhone Air] Appium capability target compatibility (AI/CheckStyles.swift #110)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1796,7 +1796,7 @@
     {
       "id": "MOB-255",
       "name": "[iPad Air] Appium capability target compatibility (AI/CameraManager.swift #114)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1824,7 +1824,7 @@
     {
       "id": "MOB-259",
       "name": "[iPhone 16e] Appium capability target compatibility (Login.swift #118)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1852,7 +1852,7 @@
     {
       "id": "MOB-263",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (Profile.swift #122)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1880,7 +1880,7 @@
     {
       "id": "MOB-267",
       "name": "[iPhone 17] Appium capability target compatibility (Customer/SlotBooking.swift #126)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1908,7 +1908,7 @@
     {
       "id": "MOB-271",
       "name": "[iPhone Air] Appium capability target compatibility (Customer/BookingConfirmation.swift #130)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1936,7 +1936,7 @@
     {
       "id": "MOB-275",
       "name": "[iPad Air] Appium capability target compatibility (AI/HairstyleTryOnView.swift #134)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1964,7 +1964,7 @@
     {
       "id": "MOB-279",
       "name": "[iPhone 16e] Appium capability target compatibility (AI/CameraPreview.swift #138)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -1992,7 +1992,7 @@
     {
       "id": "MOB-283",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (SignUp.swift #142)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2020,7 +2020,7 @@
     {
       "id": "MOB-287",
       "name": "[iPhone 17] Appium capability target compatibility (Admin/Admin.swift #146)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2048,7 +2048,7 @@
     {
       "id": "MOB-291",
       "name": "[iPhone Air] Appium capability target compatibility (Customer/TimeBooking.swift #150)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2076,7 +2076,7 @@
     {
       "id": "MOB-295",
       "name": "[iPad Air] Appium capability target compatibility (Customer/DeleteAccountPage.swift #154)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2104,7 +2104,7 @@
     {
       "id": "MOB-299",
       "name": "[iPhone 16e] Appium capability target compatibility (AI/FaceLandmarkManager.swift #158)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2132,7 +2132,7 @@
     {
       "id": "MOB-303",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (Smart_SalonApp.swift #162)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2160,7 +2160,7 @@
     {
       "id": "MOB-307",
       "name": "[iPhone 17] Appium capability target compatibility (ResetPassword.swift #166)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2188,7 +2188,7 @@
     {
       "id": "MOB-311",
       "name": "[iPhone Air] Appium capability target compatibility (Customer/HomePage.swift #170)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2216,7 +2216,7 @@
     {
       "id": "MOB-315",
       "name": "[iPad Air] Appium capability target compatibility (Customer/BookingCheckout.swift #174)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2244,7 +2244,7 @@
     {
       "id": "MOB-319",
       "name": "[iPhone 16e] Appium capability target compatibility (AI/TryHairstyles.swift #178)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2272,7 +2272,7 @@
     {
       "id": "MOB-323",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (AI/FaceShapeAnalyzer.swift #182)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2300,7 +2300,7 @@
     {
       "id": "MOB-327",
       "name": "[iPhone 17] Appium capability target compatibility (SplashScreen.swift #186)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2328,7 +2328,7 @@
     {
       "id": "MOB-331",
       "name": "[iPhone Air] Appium capability target compatibility (Tabbar.swift #190)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2356,7 +2356,7 @@
     {
       "id": "MOB-335",
       "name": "[iPad Air] Appium capability target compatibility (Customer/MySalon.swift #194)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2384,7 +2384,7 @@
     {
       "id": "MOB-339",
       "name": "[iPhone 16e] Appium capability target compatibility (Customer/Payment.swift #198)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2412,7 +2412,7 @@
     {
       "id": "MOB-343",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (AI/CheckStyles.swift #202)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2440,7 +2440,7 @@
     {
       "id": "MOB-347",
       "name": "[iPhone 17] Appium capability target compatibility (AI/CameraManager.swift #206)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2468,7 +2468,7 @@
     {
       "id": "MOB-351",
       "name": "[iPhone Air] Appium capability target compatibility (Login.swift #210)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2496,7 +2496,7 @@
     {
       "id": "MOB-355",
       "name": "[iPad Air] Appium capability target compatibility (Profile.swift #214)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2524,7 +2524,7 @@
     {
       "id": "MOB-359",
       "name": "[iPhone 16e] Appium capability target compatibility (Customer/SlotBooking.swift #218)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2552,7 +2552,7 @@
     {
       "id": "MOB-363",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (Customer/BookingConfirmation.swift #222)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2580,7 +2580,7 @@
     {
       "id": "MOB-367",
       "name": "[iPhone 17] Appium capability target compatibility (AI/HairstyleTryOnView.swift #226)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2608,7 +2608,7 @@
     {
       "id": "MOB-371",
       "name": "[iPhone Air] Appium capability target compatibility (AI/CameraPreview.swift #230)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2636,7 +2636,7 @@
     {
       "id": "MOB-375",
       "name": "[iPad Air] Appium capability target compatibility (SignUp.swift #234)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2664,7 +2664,7 @@
     {
       "id": "MOB-379",
       "name": "[iPhone 16e] Appium capability target compatibility (Admin/Admin.swift #238)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2692,7 +2692,7 @@
     {
       "id": "MOB-383",
       "name": "[iPhone 17 Pro] Appium capability target compatibility (Customer/TimeBooking.swift #242)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2720,7 +2720,7 @@
     {
       "id": "MOB-387",
       "name": "[iPhone 17] Appium capability target compatibility (Customer/DeleteAccountPage.swift #246)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2748,7 +2748,7 @@
     {
       "id": "MOB-391",
       "name": "[iPhone Air] Appium capability target compatibility (AI/FaceLandmarkManager.swift #250)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2776,7 +2776,7 @@
     {
       "id": "MOB-395",
       "name": "[iPad Air] Appium capability target compatibility (Smart_SalonApp.swift #254)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
@@ -2804,7 +2804,7 @@
     {
       "id": "MOB-399",
       "name": "[iPhone 16e] Appium capability target compatibility (ResetPassword.swift #258)",
-      "status": "FAILED",
+      "status": "PASSED",
       "duration_ms": 0.1,
       "detail": "XCUITest + Info.plist OK"
     },
