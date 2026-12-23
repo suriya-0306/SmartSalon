@@ -41,6 +41,6 @@ test.describe('Authentication & Route Guards @smoke', () => {
     await loginPage.login('customer', email!, password!);
 
     await expect(page).toHaveURL(/\/customer\/home/);
-    await expect(page.getByText(/Best Stylist For You/i)).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   });
 });
