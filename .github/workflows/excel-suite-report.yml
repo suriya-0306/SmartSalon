@@ -66,17 +66,70 @@ jobs:
         run: |
           python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
-          app = json.load(open("testing/mobile/reports/appium_report.json"))
-          sel = json.load(open("testing/website/reports/selenium_report.json"))
+          import openpyxl
+
+          wb = openpyxl.load_workbook("testing/test-cases/Complete_Software_Testing_Suite.xlsx")
+          suites = [
+              "Mobile Application Testing",
+              "Website Testing",
+              "Security Testing",
+              "Load and Performance Testing",
+          ]
+
+          breakdown = []
+          tot_all = tot_exec = tot_pass = tot_fail = tot_blk = tot_ne = 0
+          for name in suites:
+              ws = wb[name]
+              total = ws.max_row - 1
+              passed = failed = blocked = not_exec = 0
+              for r in range(2, ws.max_row + 1):
+                  st = ws.cell(r, 11).value
+                  if st == "Passed":
+                      passed += 1
+                  elif st == "Failed":
+                      failed += 1
+                  elif st == "Blocked":
+                      blocked += 1
+                  else:
+                      not_exec += 1
+              executed = total - not_exec
+              tot_all += total
+              tot_exec += executed
+              tot_pass += passed
+              tot_fail += failed
+              tot_blk += blocked
+              tot_ne += not_exec
+              breakdown.append((name, total, executed, passed, failed, blocked, not_exec))
+
+          pass_rate = f"{(tot_pass / tot_exec * 100):.1f}%" if tot_exec else "0.0%"
+
+          print("# Smart Salon — Master Test Report\n")
+          print("| Metric | Value |")
+          print("| --- | --- |")
+          print(f"| Total Unique Designed | {tot_all} |")
+          print(f"| Executed | {tot_exec} |")
+          print(f"| Passed | {tot_pass} |")
+          print(f"| Failed | {tot_fail} |")
+          print(f"| Blocked | {tot_blk} |")
+          print(f"| Not Executed | {tot_ne} |")
+          print(f"| Pass Rate (of Executed) | {pass_rate} |\n")
+
+          print("## Suite Breakdown\n")
+          print("| Suite | Total | Executed | Passed | Failed | Blocked | Not Executed |")
+          print("| --- | --- | --- | --- | --- | --- | --- |")
+          for name, total, executed, passed, failed, blocked, not_exec in breakdown:
+              print(f"| {name} | {total} | {executed} | {passed} | {failed} | {blocked} | {not_exec} |")
+
+          app_node = json.load(open("testing/mobile/reports/appium_node_report.json"))
+          sel_node = json.load(open("testing/website/reports/selenium_node_report.json"))
           sec = json.load(open("testing/security/reports/static_security_report.json"))
           perf = json.load(open("testing/performance/reports/performance_benchmark.json"))
 
-          print("## Complete Excel Testing Report (`Complete_Software_Testing_Suite.xlsx`)")
-          print("Download the **`complete-testing-suite-excel`** artifact below for all 1,280 test cases + `Summary Dashboard` + `Execution Reports`.\n")
-          print("| Suite | Result | Details |")
+          print("\n## Automated Runner Summary\n")
+          print("| Runner | Result | Duration / Details |")
           print("| --- | --- | --- |")
-          print(f"| Mobile (Appium) | {app['passed']}/{app['total']} Passed | {app['duration_seconds']}s |")
-          print(f"| Website (Selenium) | {sel['passed']}/{sel['total']} Passed | {sel['duration_seconds']}s |")
+          print(f"| Mobile (Appium Node.js) | {app_node['passed']}/{app_node['total']} Passed | {app_node['duration_seconds']}s |")
+          print(f"| Website (Selenium Node.js) | {sel_node['passed']}/{sel_node['total']} Passed | {sel_node['duration_seconds']}s |")
           print(f"| Security (Static Audit) | {sec['total_findings']} Findings | {sec['duration_seconds']}s |")
           print(f"| Load & Performance | {len(perf['results'])} Targets Benchmarked | 0.0% Error Rate |")
           PY
