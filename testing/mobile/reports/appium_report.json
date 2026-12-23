@@ -9,8 +9,8 @@
     "appium:noReset": true,
     "appium:newCommandTimeout": 120
   },
-  "executed_at": "2026-12-23T04:38:03Z",
-  "duration_seconds": 0.0,
+  "executed_at": "2026-12-23T04:44:32Z",
+  "duration_seconds": 0.001,
   "total": 9,
   "passed": 9,
   "failed": 0,
@@ -24,49 +24,49 @@
     {
       "name": "APP-02 SplashScreen Brand Text",
       "status": "PASSED",
-      "duration_ms": 0.07,
+      "duration_ms": 0.27,
       "detail": "Verified 'BEST STYLIST FOR YOU' in SplashScreen.swift"
     },
     {
       "name": "APP-03 Login Screen Fields & Button",
       "status": "PASSED",
-      "duration_ms": 0.05,
+      "duration_ms": 0.15,
       "detail": "Verified 'Log In' in Login.swift"
     },
     {
       "name": "APP-04 SignUp Screen Create Account",
       "status": "PASSED",
-      "duration_ms": 0.04,
+      "duration_ms": 0.15,
       "detail": "Verified 'Create an Account' in SignUp.swift"
     },
     {
       "name": "APP-05 MySalon Suriya Salon Title",
       "status": "PASSED",
-      "duration_ms": 0.04,
+      "duration_ms": 0.22,
       "detail": "Verified 'Suriya Salon' in Customer/MySalon.swift"
     },
     {
       "name": "APP-06 BookingCheckout Review Flow",
       "status": "PASSED",
-      "duration_ms": 0.03,
+      "duration_ms": 0.12,
       "detail": "Verified 'BookingCheckout' in Customer/BookingCheckout.swift"
     },
     {
       "name": "APP-07 Payment Screen Options",
       "status": "PASSED",
-      "duration_ms": 0.04,
+      "duration_ms": 0.12,
       "detail": "Verified 'Cash on Delivery' in Customer/Payment.swift"
     },
     {
       "name": "APP-08 TryHairstyles Face Shape Analyzer",
       "status": "PASSED",
-      "duration_ms": 0.03,
+      "duration_ms": 0.23,
       "detail": "Verified 'Oval' in AI/FaceShapeAnalyzer.swift"
     },
     {
       "name": "APP-09 Admin Dashboard View",
       "status": "PASSED",
-      "duration_ms": 0.04,
+      "duration_ms": 0.16,
       "detail": "Verified 'Admin' in Admin/Admin.swift"
     }
   ]

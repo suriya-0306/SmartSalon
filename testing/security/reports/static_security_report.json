@@ -1,7 +1,7 @@
 {
   "scanner": "static_security_audit",
-  "executed_at": "2026-12-23T04:09:31Z",
-  "duration_seconds": 0.014,
+  "executed_at": "2026-12-23T04:44:32Z",
+  "duration_seconds": 0.012,
   "total_findings": 16,
   "findings": [
     {

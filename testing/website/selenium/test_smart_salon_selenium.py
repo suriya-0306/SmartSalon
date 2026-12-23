@@ -108,7 +108,7 @@ def main() -> int:
     try:
         def tc_launch():
             driver.get(f"{BASE_URL}/login")
-            h = wait.until(EC.visibility_of_element_located((By.XPATH, "//h1[contains(.,'Welcome back')]")))
+            h = wait.until(EC.visibility_of_element_located((By.XPATH, "//*[self::h1 or self::h2][contains(.,'Welcome back')]")))
             assert "Welcome back" in h.text
             return "Login heading rendered"
 
@@ -125,7 +125,7 @@ def main() -> int:
             link = wait.until(EC.element_to_be_clickable((By.LINK_TEXT, "Sign Up")))
             link.click()
             wait.until(EC.url_contains("/signup"))
-            wait.until(EC.visibility_of_element_located((By.XPATH, "//h1[contains(.,'Create an Account')]")))
+            wait.until(EC.visibility_of_element_located((By.XPATH, "//*[self::h1 or self::h2][contains(.,'Create an Account')]")))
             return "Navigated to /signup"
 
         def tc_reset_route():

@@ -1,3 +1,6 @@
 target,url,concurrency,requests,success_count,error_rate_pct,throughput_rps,min_ms,avg_ms,p95_ms,max_ms
-PHP API: get_appointments.php,http://localhost/smartsalon_api/get_appointments.php,5,25,25,0.0,802.7,3.2,5.91,11.76,12.32
-PHP API: test_db.php,http://localhost/smartsalon_api/test_db.php,5,25,25,0.0,2579.06,1.23,1.78,2.39,2.54
+Web App: /login,http://127.0.0.1:4173/login,5,25,25,0.0,4428.04,0.5,0.94,1.53,2.01
+Web App: /signup,http://127.0.0.1:4173/signup,5,25,25,0.0,5235.28,0.59,0.83,1.16,1.18
+Web App: /assets/models/face_landmarker.task,http://127.0.0.1:4173/assets/models/face_landmarker.task,5,25,25,0.0,561.98,5.21,8.76,13.21,13.28
+PHP API: get_appointments.php,http://localhost/smartsalon_api/get_appointments.php,5,25,25,0.0,910.48,3.44,5.1,8.81,9.14
+PHP API: test_db.php,http://localhost/smartsalon_api/test_db.php,5,25,25,0.0,2915.66,1.03,1.62,2.31,2.37

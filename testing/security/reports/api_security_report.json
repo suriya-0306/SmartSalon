@@ -1,8 +1,8 @@
 {
   "scanner": "api_security_checks",
   "target": "http://localhost/smartsalon_api",
-  "executed_at": "2026-12-23T04:10:05Z",
-  "duration_seconds": 0.022,
+  "executed_at": "2026-12-23T04:44:32Z",
+  "duration_seconds": 0.222,
   "total": 5,
   "passed": 5,
   "failed": 0,
