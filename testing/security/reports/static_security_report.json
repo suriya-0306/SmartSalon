@@ -1,0 +1,120 @@
+{
+  "scanner": "static_security_audit",
+  "executed_at": "2026-12-23T04:09:31Z",
+  "duration_seconds": 0.014,
+  "total_findings": 16,
+  "findings": [
+    {
+      "id": "SEC-STATIC-001",
+      "severity": "MEDIUM",
+      "area": "backend",
+      "file": "backend/composer-setup.php",
+      "finding": "display_errors enabled in PHP script (dev-only setting)."
+    },
+    {
+      "id": "SEC-STATIC-002",
+      "severity": "HIGH",
+      "area": "backend",
+      "file": "backend/customer_appointment.php",
+      "finding": "Endpoint does not verify a server-side session or bearer token."
+    },
+    {
+      "id": "SEC-STATIC-003",
+      "severity": "HIGH",
+      "area": "backend",
+      "file": "backend/deleteaccount.php",
+      "finding": "Endpoint does not verify a server-side session or bearer token."
+    },
+    {
+      "id": "SEC-STATIC-004",
+      "severity": "MEDIUM",
+      "area": "backend",
+      "file": "backend/get_appointments.php",
+      "finding": "display_errors enabled in PHP script (dev-only setting)."
+    },
+    {
+      "id": "SEC-STATIC-005",
+      "severity": "LOW",
+      "area": "backend",
+      "file": "backend/get_appointments.php",
+      "finding": "Wildcard CORS header (Access-Control-Allow-Origin: *) present."
+    },
+    {
+      "id": "SEC-STATIC-006",
+      "severity": "HIGH",
+      "area": "backend",
+      "file": "backend/get_appointments.php",
+      "finding": "Endpoint does not verify a server-side session or bearer token."
+    },
+    {
+      "id": "SEC-STATIC-007",
+      "severity": "MEDIUM",
+      "area": "backend",
+      "file": "backend/getprofile.php",
+      "finding": "display_errors enabled in PHP script (dev-only setting)."
+    },
+    {
+      "id": "SEC-STATIC-008",
+      "severity": "LOW",
+      "area": "backend",
+      "file": "backend/getprofile.php",
+      "finding": "Wildcard CORS header (Access-Control-Allow-Origin: *) present."
+    },
+    {
+      "id": "SEC-STATIC-009",
+      "severity": "HIGH",
+      "area": "backend",
+      "file": "backend/getprofile.php",
+      "finding": "Endpoint does not verify a server-side session or bearer token."
+    },
+    {
+      "id": "SEC-STATIC-010",
+      "severity": "MEDIUM",
+      "area": "backend",
+      "file": "backend/post_appointments.php",
+      "finding": "display_errors enabled in PHP script (dev-only setting)."
+    },
+    {
+      "id": "SEC-STATIC-011",
+      "severity": "LOW",
+      "area": "backend",
+      "file": "backend/post_appointments.php",
+      "finding": "Wildcard CORS header (Access-Control-Allow-Origin: *) present."
+    },
+    {
+      "id": "SEC-STATIC-012",
+      "severity": "HIGH",
+      "area": "backend",
+      "file": "backend/update_appointment_status.php",
+      "finding": "Endpoint does not verify a server-side session or bearer token."
+    },
+    {
+      "id": "SEC-STATIC-013",
+      "severity": "MEDIUM",
+      "area": "backend",
+      "file": "backend/updateprofile.php",
+      "finding": "display_errors enabled in PHP script (dev-only setting)."
+    },
+    {
+      "id": "SEC-STATIC-014",
+      "severity": "LOW",
+      "area": "backend",
+      "file": "backend/updateprofile.php",
+      "finding": "Wildcard CORS header (Access-Control-Allow-Origin: *) present."
+    },
+    {
+      "id": "SEC-STATIC-015",
+      "severity": "HIGH",
+      "area": "backend",
+      "file": "backend/updateprofile.php",
+      "finding": "Endpoint does not verify a server-side session or bearer token."
+    },
+    {
+      "id": "SEC-STATIC-016",
+      "severity": "MEDIUM",
+      "area": "app",
+      "file": "app/Smart Salon/Customer/Payment.swift",
+      "finding": "iOS app embeds client-side Razorpay test key without server-side signature verification."
+    }
+  ]
+}

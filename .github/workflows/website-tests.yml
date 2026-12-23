@@ -1,0 +1,59 @@
+name: Website Automated Testing
+
+on:
+  push:
+    paths:
+      - 'web/**'
+      - 'testing/website/**'
+  pull_request:
+    paths:
+      - 'web/**'
+      - 'testing/website/**'
+  workflow_dispatch:
+
+jobs:
+  playwright-web:
+    name: Playwright Web Suite
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install and build web app
+        working-directory: web
+        run: |
+          npm ci
+          npm run typecheck
+          npm run build
+
+      - name: Install Playwright test dependencies
+        working-directory: testing/website
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+
+      - name: Run Playwright smoke tests against built preview server
+        working-directory: testing/website
+        env:
+          WEB_BASE_URL: http://127.0.0.1:4173
+          TEST_CUSTOMER_EMAIL: ${{ secrets.TEST_CUSTOMER_EMAIL }}
+          TEST_CUSTOMER_PASSWORD: ${{ secrets.TEST_CUSTOMER_PASSWORD }}
+          TEST_ADMIN_EMAIL: ${{ secrets.TEST_ADMIN_EMAIL }}
+          TEST_ADMIN_PASSWORD: ${{ secrets.TEST_ADMIN_PASSWORD }}
+        run: |
+          (cd ../../web && npm run preview -- --host 127.0.0.1 --port 4173 &)
+          sleep 3
+          npm run test:smoke
+
+      - name: Upload Playwright reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: website-playwright-reports
+          path: testing/website/reports/
+          if-no-files-found: ignore

@@ -1,0 +1,20 @@
+rules:
+  - id: php-display-errors-enabled
+    patterns:
+      - pattern: ini_set('display_errors', 1);
+    message: "PHP display_errors is enabled; disable in production to prevent stack/path disclosure."
+    languages: [php]
+    severity: WARNING
+
+  - id: php-wildcard-cors
+    patterns:
+      - pattern: header("Access-Control-Allow-Origin: *");
+    message: "Wildcard CORS header detected; restrict to explicit allowed origins in production."
+    languages: [php]
+    severity: WARNING
+
+  - id: frontend-hardcoded-razorpay-live-key
+    pattern-regex: "rzp_live_[A-Za-z0-9]{10,}"
+    message: "Live Razorpay key detected in source code."
+    languages: [typescript, javascript, swift]
+    severity: ERROR

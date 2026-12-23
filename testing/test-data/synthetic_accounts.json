@@ -1,0 +1,26 @@
+{
+  "note": "Synthetic test accounts ONLY. Never store production user data or real passwords.",
+  "customer": {
+    "role": "customer",
+    "username": "QA Synthetic Customer",
+    "email_env": "TEST_CUSTOMER_EMAIL",
+    "password_env": "TEST_CUSTOMER_PASSWORD",
+    "phone": "9000000001"
+  },
+  "admin": {
+    "role": "admin",
+    "username": "QA Synthetic Admin",
+    "email_env": "TEST_ADMIN_EMAIL",
+    "password_env": "TEST_ADMIN_PASSWORD",
+    "phone": "9000000002"
+  },
+  "booking_fixture": {
+    "service": "Haircut",
+    "expected_price_inr": 300,
+    "expected_discount_inr": 30,
+    "expected_total_inr": 270,
+    "appointment_time": "10:00:00",
+    "address": "No:209, Chennai–Bangalore Highway, Thandalam",
+    "payment_option": "Cash on Delivery"
+  }
+}

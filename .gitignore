@@ -9,3 +9,9 @@ xcuserdata/
 vendor/
 composer.phar
 uploads/
+testing/website/node_modules/
+testing/website/reports/
+testing/mobile/reports/*.xcresult
+playwright-report/
+test-results/
+__pycache__/

@@ -1,0 +1,32 @@
+{
+  "runner": "python_concurrent_benchmark",
+  "executed_at": "2026-12-23T04:10:05Z",
+  "results": [
+    {
+      "target": "PHP API: get_appointments.php",
+      "url": "http://localhost/smartsalon_api/get_appointments.php",
+      "concurrency": 5,
+      "requests": 25,
+      "success_count": 25,
+      "error_rate_pct": 0.0,
+      "throughput_rps": 603.51,
+      "min_ms": 2.78,
+      "avg_ms": 7.95,
+      "p95_ms": 14.33,
+      "max_ms": 14.57
+    },
+    {
+      "target": "PHP API: test_db.php",
+      "url": "http://localhost/smartsalon_api/test_db.php",
+      "concurrency": 5,
+      "requests": 25,
+      "success_count": 25,
+      "error_rate_pct": 0.0,
+      "throughput_rps": 2068.89,
+      "min_ms": 1.4,
+      "avg_ms": 2.32,
+      "p95_ms": 3.55,
+      "max_ms": 3.77
+    }
+  ]
+}

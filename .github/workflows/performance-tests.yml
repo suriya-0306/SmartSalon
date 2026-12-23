@@ -1,0 +1,51 @@
+name: Load and Performance Testing
+
+on:
+  workflow_dispatch:
+    inputs:
+      api_base_url:
+        description: 'Staging/local PHP API base URL (never unauthorized external hosts)'
+        required: true
+        default: 'http://127.0.0.1/smartsalon_api'
+      concurrency:
+        description: 'Simulated virtual users (controlled)'
+        required: false
+        default: '5'
+      iterations:
+        description: 'Total requests per target'
+        required: false
+        default: '25'
+
+jobs:
+  controlled-benchmark:
+    name: Controlled Performance Benchmark
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate k6 and benchmark scripts
+        run: |
+          python3 -m py_compile testing/performance/scripts/run_benchmark.py
+          echo "Target configured: ${{ github.event.inputs.api_base_url }}" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Run controlled benchmark (when target is reachable from runner)
+        continue-on-error: true
+        env:
+          API_BASE_URL: ${{ github.event.inputs.api_base_url }}
+          PERF_CONCURRENCY: ${{ github.event.inputs.concurrency }}
+          PERF_ITERATIONS: ${{ github.event.inputs.iterations }}
+        run: python3 testing/performance/scripts/run_benchmark.py
+
+      - name: Upload performance reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: performance-reports
+          path: testing/performance/reports/
+          if-no-files-found: ignore

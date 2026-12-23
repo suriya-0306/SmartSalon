@@ -1,0 +1,50 @@
+name: Mobile Application Automated Testing
+
+on:
+  push:
+    paths:
+      - 'app/**'
+      - 'testing/mobile/**'
+  pull_request:
+    paths:
+      - 'app/**'
+      - 'testing/mobile/**'
+  workflow_dispatch:
+
+jobs:
+  ios-xcuitest:
+    name: iOS Build & XCUITest Verification
+    runs-on: macos-15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Swift test files syntax
+        run: |
+          swiftc -parse testing/mobile/pages/SmartSalonPages.swift
+          swiftc -parse testing/mobile/tests/SmartSalonMobileUITests.swift
+
+      - name: Install CocoaPods dependencies (if Podfile present)
+        working-directory: app
+        run: |
+          if [ -f Podfile ]; then
+            pod install --repo-update
+          fi
+
+      - name: Build for iOS Simulator testing
+        run: bash testing/mobile/config/run_mobile_tests.sh
+
+      - name: Write workflow summary
+        if: always()
+        run: |
+          echo "### Mobile Application Testing (iOS XCUITest)" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Framework:** XCUITest (Swift)" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Note:** Physical camera (TryHairstyles.swift) and live Razorpay sheet require physical iOS hardware or sandboxed mocks." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload mobile test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobile-test-reports
+          path: testing/mobile/reports/
+          if-no-files-found: ignore

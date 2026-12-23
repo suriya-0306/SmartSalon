@@ -1,0 +1,41 @@
+{
+  "scanner": "api_security_checks",
+  "target": "http://localhost/smartsalon_api",
+  "executed_at": "2026-12-23T04:10:05Z",
+  "duration_seconds": 0.022,
+  "total": 5,
+  "passed": 5,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "API-SEC-01",
+      "name": "login.php rejects GET requests",
+      "passed": true,
+      "http_status": 405
+    },
+    {
+      "id": "API-SEC-02",
+      "name": "create_razorpay_order.php rejects GET requests",
+      "passed": true,
+      "http_status": 405
+    },
+    {
+      "id": "API-SEC-03",
+      "name": "razorpay_webhook.php rejects missing signature",
+      "passed": true,
+      "http_status": 400
+    },
+    {
+      "id": "API-SEC-04",
+      "name": "login.php prepared statement rejects SQLi payload",
+      "passed": true,
+      "http_status": 200
+    },
+    {
+      "id": "API-SEC-05",
+      "name": "getprofile.php validates email format",
+      "passed": true,
+      "http_status": 400
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "framework": "XCUITest",
+  "workspace": "app/Smart Salon.xcworkspace",
+  "scheme": "Smart Salon",
+  "bundle_identifier": "com.smartsalon.app",
+  "default_simulator": "platform=iOS Simulator,name=iPhone 16",
+  "test_timeout_seconds": 120,
+  "requires_cocoapods": true,
+  "notes": [
+    "Isolated in testing/mobile/ so app/ source and Xcode project remain unmodified.",
+    "Physical camera (TryHairstyles.swift) and Razorpay live modal require hardware or sandboxed simulator mocks."
+  ]
+}

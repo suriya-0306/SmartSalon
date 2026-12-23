@@ -1,0 +1,11 @@
+{
+  "environment": "local_or_staging_only",
+  "note": "Virtual users (VUs) are simulated concurrent HTTP clients, distinct from real registered accounts in smartsalon_db.",
+  "profiles": {
+    "smoke": { "vus": 3, "duration": "10s", "p95_threshold_ms": 500 },
+    "baseline": { "vus": 10, "duration": "30s", "p95_threshold_ms": 600 },
+    "stress_ramp": { "stages": ["5@15s", "15@30s", "25@30s", "0@15s"], "p95_threshold_ms": 1000 },
+    "spike": { "stages": ["5@10s", "40@15s", "5@10s"], "p95_threshold_ms": 1500 },
+    "endurance": { "vus": 15, "duration": "5m", "p95_threshold_ms": 800 }
+  }
+}

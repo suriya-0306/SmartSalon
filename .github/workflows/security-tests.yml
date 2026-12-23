@@ -1,0 +1,45 @@
+name: Security and Vulnerability Testing
+
+on:
+  push:
+    paths:
+      - 'backend/**'
+      - 'web/**'
+      - 'app/**'
+      - 'testing/security/**'
+  pull_request:
+    paths:
+      - 'backend/**'
+      - 'web/**'
+      - 'app/**'
+      - 'testing/security/**'
+  workflow_dispatch:
+
+jobs:
+  static-security-audit:
+    name: Static Security & Dependency Audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Smart Salon static security audit
+        run: python3 testing/security/scanners/static_security_audit.py
+
+      - name: Run npm audit (web dependencies)
+        working-directory: web
+        continue-on-error: true
+        run: npm audit --audit-level=high
+
+      - name: Upload security reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: security-audit-reports
+          path: testing/security/reports/
+          if-no-files-found: ignore
