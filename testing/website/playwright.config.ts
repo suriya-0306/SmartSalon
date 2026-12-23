@@ -30,8 +30,12 @@ export default defineConfig({
       use: { ...devices['Desktop Chrome'], viewport: { width: 1280, height: 800 } },
     },
     {
-      name: 'Mobile Safari Viewport',
-      use: { ...devices['iPhone 14'] },
+      name: 'Mobile Viewport',
+      use: {
+        viewport: { width: 390, height: 844 },
+        isMobile: true,
+        hasTouch: true,
+      },
     },
   ],
 });
